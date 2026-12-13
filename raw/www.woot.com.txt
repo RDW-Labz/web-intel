@@ -1,37 +1,60 @@
 URL: https://www.woot.com/
-FETCHED_AT: 2026-12-13T11:33:10-06:00
-METHOD: playwright-render(12000ms)
-SHA256: 6f85e1dd8ed3d8caf7dd6b09f69f66cc48aa34a8c0168955bde059e787747d84
+FETCHED_AT: 2026-12-13T15:12:29-06:00
+METHOD: http
+SHA256: a439d3cb931029de2f879be235cd655a0f4cc6947c9108f33626b39786beb41e
 
 Free shipping for Prime members. Learn more
+
 X
+
 Free shipping for Prime members on Woot!
 
 Woot! customers who are Amazon Prime members can enjoy special shipping benefits on Woot!, including:
 
 Free Standard shipping on Woot! orders
+
 Free Express shipping on Shirt.Woot orders
 
 Amazon Prime membership required. See individual offer pages for shipping details and restrictions. Not valid for international shipping addresses.
 
 Get started by logging in with Amazon or try a 30-day free trial of Amazon Prime*
-
-Login with Amazon
-Try a 30-day free trial of Amazon Prime
-
+Login with AmazonTry a 30-day free trial of Amazon Prime
 *Re-login required on Woot! for benefits to take effect
 
+Back to Amazon.com
+
 Forums
+
 Account
-0
+
+Sign in
+
+New to Woot? - Sign up
+
+Your Account
+
+Stuff You Bought
+
+Customer Service
+
+Feedback
+
 All Deals
+
 Home & Kitchen
+
 Electronics
+
 Computers
+
 Tools & Garden
+
 Sports & Outdoors
+
 Shirt
+
 Grocery & Household
+
 Clearance
 
 Don't work to find deals.
@@ -40,509 +63,68 @@ Let the deals find you.
 
 Log in and get deals straight to your inbox.
 
+Get deals
+
+straight to your inbox.
+
 Nah, maybe later
 
-$
-35
-99
--
-$
-108
-99
-OLIGHT & DEWALT Flashlights!!
-This product has not been rated yet
-12 hours left to buy or until sold out
-Use code FLASH10 at checkout for an extra 10% off items. NEW TO WOOT? New customers get an extra 15% off items in this sale! Limit one coupon use per customer, while supplies last. Valid through 12/23/26 at 11:58pm CT. See terms and conditions.
-Shop now
-1
-2
-3
-4
-Daily Deals
-Our deepest discounts, one day only.
-$
-6
-99
--
-$
-129
-99
-Kitchen Gadgets!
-$
-89
-99
--
-$
-583
-99
-Apple iPhones & Watches Last Minute Christmas Gifts
-$
-649
-99
-HP 24" OmniStudio All-in-One Desktop
-$
-3
-99
--
-$
-349
-99
-A Very Milwaukee Holiday!
-$
-219
-99
--
-$
-349
-99
-Solo Stoves
-$
-15
-00
--
-$
-32
-00
-Rest Is Pro-duck-tive
-$
-11
-99
--
-$
-116
-99
-The Roast Must Go On
-$
-5
-99
-$29.90 Reference Price
-Amazon Essentials Women High-Rise Wide Leg Jean
-Best Sellers
-The people have spoken!
-Shop all Best Sellers
-$
-5
-99
-$29.90 Reference Price
-Amazon Essentials Women High-Rise Wide Leg Jean
-$
-1
-99
-$20.00 Reference Price
-Oral B Glide Unflavored Dental Floss 50m
-$
-69
-99
-$79.99 Reference Price
-Grand Theft Auto VI - PlayStation 5 (Digital Code)
-$
-0
-99
-$1.97 Reference Price
-Honeywell HotHands Foot Warmer, 1 Pair
-$
-0
-74
-$6.81 Reference Price
-ACCO Jumbo Paper Clips Smooth 100 Ct
-$
-8
-99
-$21.99 Reference Price
-Goliath Hyper Burst Jump Strike Playset
-$
-67
-99
-$87.99 Reference Price
-Melissa & Doug Wooden Vending Machine Play Set
-$
-14
-99
-Olympia Tools 85-010 Grand Pack-N-Roll Portable Tools Carrier
-$
-3
-48
-Scotch Magic Tape, 3 Dispensered Rolls,
-$
-39
-99
-Playstation 5 DualSense Wireless Controller - White (Grade A Refurbished)
-$
-6
-99
-$29.90 Reference Price
-Amazon Essentials Women High-Rise Wide Leg Jeans
-$
-199
-99
-$379.99 Reference Price
-Pearl eRoadshow Electronic Drum Set
-$
-1
-99
-$3.97 Reference Price
-Gillette TGS Series Shave Gel
-$
-1
-99
-$8.99 Reference Price
-Cantu Sulfate-Free Cleansing Cream Shampoo 13.5 oz
-$
-5
-99
-$29.90 Reference Price
-Amazon Essentials Women Stretch Slim-fit Leg Jean
-$
-9
-99
-$34.99 Reference Price
-(BUNDLE) OtterBox 20W USB-C Wall Charger & OtterBox USB-C Cable
-$
-5
-99
-$22.00 Reference Price
-Amazon Essentials Men Straight-fit Jogger Pant
-$
-27
-22
-Nerf Star Wars The Mandalorian Blaster
-$
-12
-49
-Melissa & Doug Sticker Wow! Paw Patrol Skye
-$
-13
-24
-Disney Frozen ICY Magic Phone with Phone Case
-$
-49
-99
-JAKKS Pacific Stitch Kids Table & Chairs Set
-$
-26
-24
-Mattel Brick Shop Masters of the Universe Eternia Flight
-$
-15
-99
-Fisher-Price Wood Permanence Box
-$
-23
-74
-Taco vs Burrito Collectors Tin
-$
-349
-99
-$749.99 Reference Price
-Bowers & Wilkins Px8 Over-Ear Wireless Headphones
-Last Chance
-Deals expiring soon!
-Shop all Last Chance
-$
-12
-99
-$29.00 Reference Price
-Apple AirTag Loop
-12 hours left to buy
-$
-7
-69
-$17.99 Reference Price
-53B Shaver Head for Braun Series 5 and 6 Black
-12 hours left to buy
-$
-99
-99
-Hoover FH52023V Professional Smartwash Cleaner
-12 hours left to buy
-$
-18
-99
-$65.99 Reference Price
-Lipper International Acacia Wave Serving Bowl 
-12 hours left to buy
-$
-3
-99
-$7.22 Reference Price
-Premier Super Moleskin 3 Sheets
-12 hours left to buy
-$
-9
-09
-$22.34 Reference Price
-Loreal Hydra-Renewal Moisture Cream 1.7 oz 2 Pack
-12 hours left to buy
-$
-10
-99
-$17.99 Reference Price
-Lofysoon Rechargeable Ear and Nose Trimmer Black
-12 hours left to buy
-$
-11
-99
-$19.98 Reference Price
-Cordless IPX7 Hair Clippers with LCD Black
-12 hours left to buy
-$
-12
-59
-$29.99 Reference Price
-Sejoy All in 1 Womens Facial Hair Trimmer Pink
-12 hours left to buy
-$
-5
-59
-$13.94 Reference Price
-Darling 2X Spring Twist Crochet Hair 24 In No 1
-12 hours left to buy
-$
-11
-41
-$29.90 Reference Price
-AE x Sofia Grainge Modal Pajama Set, Blue, M
-12 hours left to buy
-$
-259
-99
-$299.99 Reference Price
-LEGO 75409 Star Wars Jango Fett's Starship
-12 hours left to buy
-$
-16
-36
-$27.88 Reference Price
-Scotch Felt Pads Value Pack, 648 Pcs, Beige
-12 hours left to buy
-$
-7
-13
-$19.90 Reference Price
-Amazon Ess Women Microfiber Panty 6-Pk, Black, L
-12 hours left to buy
-$
-6
-29
-$14.99 Reference Price
-Adult Thermometer White
-12 hours left to buy
-$
-4
-99
-$7.99 Reference Price
-100 Cotton Balls and 100 Round Cotton Pads
-12 hours left to buy
-$
-44
-27
-$110.00 Reference Price
-Amazon Basics Counter Bar Stool 24", Black, 2-Set
-12 hours left to buy
-$
-21
-41
-$54.95 Reference Price
-Lenox Butterfly Meadow Beehive Covered Butter Dish
-12 hours left to buy
-$
-8
-56
-$30.90 Reference Price
-Amazon Ess Women Slip-On Loafer, Navy Suede, 8.5
-12 hours left to buy
-$
-8
-56
-$21.90 Reference Price
-Amazon Ess Men Slim Utility Shirt, Indigo, XXL
-12 hours left to buy
-$
-4
-89
-$11.69 Reference Price
-Nads Natural Brazilian and Bikini Wax 4.9 oz
-12 hours left to buy
-$
-24
-99
-$99.99 Reference Price
-JLab Buds Talk USB Gaming Streaming Microphone
-12 hours left to buy
-$
-23
-99
-$32.51 Reference Price
-Mind Reader Chair Mat, Clear
-12 hours left to buy
-$
-22
-99
-FurReal Sally The Silly Hippo Interactive Plush
-12 hours left to buy
-$
-12
-59
-$29.99 Reference Price
-Kemei KM-2299 Cordless Hair Clippers Black
-12 hours left to buy
-New Today
-They even have that "new deal" smell!
-Shop all New Today
-$
-98
-99
-$197.44 Reference Price
-American Standard Aspirations Pull Dow 5961A
-$
-89
-99
-$178.91 Reference Price
-American Standard Aspirations Pull Down Bar Sink Faucet
-$
-74
-99
-$149.10 Reference Price
-DELTA FAUCET RP47648SS, Stainless
-$
-99
-99
-$198.85 Reference Price
-DELTA FAUCET RP54318 1900 Conversion
-$
-72
-99
-$145.50 Reference Price
-DELTA FAUCET T11994, Chrome
-$
-73
-99
-$147.30 Reference Price
-DELTA FAUCET T13120-LTS, 7.00 x 7.00 x
-$
-90
-99
-$180.29 Reference Price
-DELTA FAUCET T14094-RB, 9.00 x 8.00 x
-$
-99
-99
-$199.90 Reference Price
-DELTA FAUCET Tetra 14 Series
-$
-82
-99
-$164.90 Reference Price
-Delta Faucet 1/2" x 3/8" Angled Supply
-$
-77
-99
-$154.90 Reference Price
-Delta Faucet 1/2" x 3/8" Straight Supply Stop Valve
-$
-93
-99
-$187.55 Reference Price
-Delta Faucet 17 Series Galeon Dual
-$
-97
-99
-$194.90 Reference Price
-Delta Faucet 36-Inch Linear Shower
-$
-77
-99
-$155.35 Reference Price
-Delta Faucet Ara 3-Setting Shower
-$
-89
-99
-$179.35 Reference Price
-Delta Faucet PTT14423-BN Westchester
-$
-90
-99
-$181.25 Reference Price
-Delta Faucet RP34353RB Escutcheon for
-$
-100
-99
-$201.25 Reference Price
-Delta Faucet RP34353SS Escutcheon for
-$
-86
-99
-$173.00 Reference Price
-Delta Faucet RP46978 Talbott Wand
-$
-88
-99
-$177.50 Reference Price
-Delta Faucet RP47148 Uptown Wand
-$
-92
-99
-$184.55 Reference Price
-Delta Faucet RP49264RB Innovations
-$
-83
-99
-$167.10 Reference Price
-Delta Faucet RP54537 Leland, Spout
-$
-95
-99
-$191.05 Reference Price
-Delta Faucet RP78736PN Tesla
-$
-85
-99
-$170.54 Reference Price
-Delta Faucet T11876 Three Function Trim
-$
-89
-99
-$178.71 Reference Price
-Delta Faucet T11976 Six Function Trim
-$
-87
-99
-$174.90 Reference Price
-Delta Faucet Tetra Chrome 6-Setting
-$
-92
-99
-$185.22 Reference Price
-Elements of Design EB235KL Tub and
-What's Up with Woot!
-We're more than just deals, you know...
+x
+
 Company Info
+
 About Us
+
 Careers
+
 FAQ
+
 Feedback
+
 Customer Care
+
 Customer Service
+
 Woot's Return Policy
+
 Product Warranty
+
 Product Recall Notices
+
 Write Us
+
 Community
+
 Facebook
+
 Twitter
+
 Forums
+
 Everything But Woot
+
 Developer Portal
+
 Boring Stuff
+
 Woot Affiliates
+
 Terms and Conditions
+
 Prop 65
+
 Privacy Policy
+
 Vendor Resources
+
 The Fine Print
 
-Woot.com is operated by Woot.com LLC. Products on Woot.com are sold by Woot.com LLC. Product narratives are for entertainment purposes and frequently employ literary point of view; the narratives do not express Woot's editorial opinion. Aside from literary abuse, your use of this site also subjects you to Woot's terms of use and privacy policy.
+Woot.com is operated by Woot.com LLC.
 
-WOOT LOGOS, SITE DESIGN, & CONTENT © WOOT.COM LLC 2004-2026. ALL RIGHTS RESERVED.
+Products on Woot.com are sold by Woot.com LLC.
+Product narratives are for entertainment purposes and frequently employ literary point of view; the narratives do not express Woot's editorial opinion.
+Aside from literary abuse, your use of this site also subjects you to Woot's terms of use and privacy policy.
+
+Woot logos, site design, & content © Woot.com LLC 2004-2026. All Rights Reserved.
 
 Your Ads Privacy Choices

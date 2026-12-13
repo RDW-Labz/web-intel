@@ -1,0 +1,21 @@
+URL: https://nanospatial.ai/sitemap.xml
+FETCHED_AT: 2026-12-13T15:15:55-06:00
+METHOD: feed-xml
+SHA256: 1677cff672983fd18685950e52def97a0d3d8c1955eb6f7be1bdf62a0cd7441c
+
+Feed XML, 755 bytes
+https://nanospatial.ai/
+weekly
+1.0
+https://nanospatial.ai/registry.html
+weekly
+0.8
+https://nanospatial.ai/playground
+weekly
+0.9
+https://nanospatial.ai/scan
+weekly
+0.9
+https://nanospatial.ai/request.html
+monthly
+0.9

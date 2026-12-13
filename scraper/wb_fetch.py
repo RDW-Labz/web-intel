@@ -139,8 +139,17 @@ def robots_verdict(url: str, timeout: int = 10) -> dict:
             rec["robots_status"] = r.status
     except urllib.error.HTTPError as e:
         rec["robots_status"] = e.code
-        rec["allowed"] = e.code == 404  # no robots.txt == no restriction
-        rec["note"] = "no robots.txt" if e.code == 404 else f"robots HTTP {e.code}"
+        if e.code == 404:
+            rec["allowed"] = True          # no robots.txt == no restriction
+            rec["note"] = "no robots.txt"
+        elif e.code == 403:
+            rec["allowed"] = False         # the site is refusing crawlers outright
+            rec["note"] = "robots HTTP 403 - site refuses crawlers"
+        else:
+            # RFC 9309: a 4xx robots.txt is "unavailable" - the crawler may
+            # proceed, and we record that we did so on an unknown rule.
+            rec["allowed"] = None
+            rec["note"] = f"robots HTTP {e.code} - unavailable (RFC 9309 allows; rule unknown)"
         return rec
     except Exception as e:
         rec["robots_status"] = None
@@ -268,6 +277,16 @@ def json_summary(body: str, sample: int = 3, cap: int = 6000) -> tuple[str, str,
     return "\n".join(lines)[:cap], "", {"license_links": [], "meta": {}}
 
 
+def _feed_text(body: str, cap: int = 6000) -> str:
+    """An XML feed as readable text: one line per element, tags collapsed."""
+    s = re.sub(r">\s*<", ">\n<", body).strip()
+    s = re.sub(r"<(script|style)[^>]*>.*?</\1>", "", s, flags=re.S | re.I)
+    lines = [re.sub(r"<[^>]+>", "", l).strip() for l in s.split("\n")]
+    out = [l for l in lines if l]
+    head = f"Feed XML, {len(body)} bytes"
+    return (head + "\n" + "\n".join(out))[:cap]
+
+
 LICENCE_PATTERNS = [
     (r"apache[- ]?2\.0|apache license,? version 2\.0", "Apache-2.0"),
     (r"\bmit license\b|\blicensed? under (the )?mit\b", "MIT"),
@@ -367,28 +386,59 @@ def _site_note(url: str, rec: dict) -> None:
     s["methods"][m] = s["methods"].get(m, 0) + 1
     rb = rec.get("robots") or {}
     s["robots"] = {"allowed": rb.get("allowed"), "rule": rb.get("matched_rule"),
+                   "note": rb.get("note"), "status": rb.get("robots_status"),
                    "checked_at": rec["fetched_at"]}
     json.dump(sites, open(SITES, "w"), indent=1, sort_keys=True)
 
 
+FEED_HINTS = ('<?xml', '<rss', '<feed', '<urlset', '<sitemapindex')
+
+
+def looks_like_feed(headers: dict, body: bytes) -> bool:
+    """A site's own machine-readable feed: XML/RSS/Atom/sitemap or a JSON API."""
+    ctype = (headers.get("Content-Type") or "").lower()
+    if "json" in ctype:
+        return True
+    if any(t in ctype for t in ("xml", "rss", "atom")):
+        return True
+    head = body[:400].decode("utf-8", "replace").lstrip().lower()
+    return head.startswith(FEED_HINTS)
+
+
 def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = False,
               must_quote: str | None = None, budget_ms: int = 12000,
-              exact_line: bool = False) -> dict:
+              exact_line: bool = False, honour_robots: bool = True) -> dict:
     t0 = time.time()
     rec: dict = {"url": url, "fetched_at": now_ct(), "ua": UA}
     rec["robots"] = robots_verdict(url)
 
+    # Standing rule: a disallowed path is never fetched, rendered or challenged.
+    if honour_robots and rec["robots"].get("allowed") is False:
+        rec.update(status=None, method="robots-guard",
+                   error=f"robots disallowed: {rec['robots'].get('matched_rule') or rec['robots'].get('note')}",
+                   elapsed_ms=int((time.time() - t0) * 1000))
+        _site_note(url, rec)
+        _append_record(rec)
+        return rec
+
     method, html, status, nbytes, headers = None, "", None, 0, {}
     json_body = None
+    feed_body = None
     rendered_text = None
 
     if not force_render:
         try:
             status, body, headers = http_fetch(url)
             nbytes = len(body)
-            if "json" in headers.get("Content-Type", ""):
+            ctype = (headers.get("Content-Type") or "").lower()
+            if "json" in ctype:
                 json_body = body.decode("utf-8", "replace")
                 method = "http-json"
+            elif looks_like_feed(headers, body):
+                # the site's own XML feed: rss/atom/sitemap. Kept as text, not parsed
+                # into a DOM so the record stays greppable.
+                feed_body = body.decode(_charset(headers), "replace")
+                method = "feed-xml"
             else:
                 html = body.decode(_charset(headers), "replace")
                 method = "http"
@@ -427,6 +477,8 @@ def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = Fa
 
     if json_body is not None:
         text, title, meta = json_summary(json_body)
+    elif feed_body is not None:
+        text, title, meta = _feed_text(feed_body), "", {"license_links": [], "meta": {}}
     else:
         text, title, meta = html_to_text(html)
         if not force_render and len(text) < 400 and "<script" in html.lower():
@@ -441,10 +493,13 @@ def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = Fa
         elif rendered_text and len(rendered_text.strip()) > len(text) * 0.5:
             text = rendered_text.strip()
 
-    sha = hashlib.sha256((json_body if json_body is not None else text).encode()).hexdigest()
+    sha = hashlib.sha256((json_body if json_body is not None else
+                          feed_body if feed_body is not None else text).encode()).hexdigest()
     lic, lic_why = detect_licence(text, meta)
     if (method or "").startswith("http-json"):
         lic, lic_why = "N/A (API response)", "machine-readable API payload; per-item licences are inside the data"
+    elif (method or "").startswith("feed-xml"):
+        lic, lic_why = "N/A (feed response)", "the site's own feed; the licence of the linked items applies"
     if licence_hint and licence_hint.upper() != "UNVERIFIED":
         lic, lic_why = licence_hint, f"caller-supplied: {licence_hint}"
     quote = pick_quote(text, must_quote, exact_line=exact_line)

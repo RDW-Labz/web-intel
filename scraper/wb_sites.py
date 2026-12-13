@@ -31,7 +31,7 @@ def main() -> int:
         methods = ", ".join(f"{k} x{v}" for k, v in sorted(s.get("methods", {}).items()))
         rb = s.get("robots", {})
         verdict = "allow" if rb.get("allowed") is True else ("DISALLOW" if rb.get("allowed") is False else "unknown")
-        rule = (rb.get("rule") or "no rule")[:70].replace("|", "/")
+        rule = (rb.get("rule") or rb.get("note") or "no rule")[:70].replace("|", "/")
         last = (s.get("failures") or [""])[-1][:90].replace("|", "/")
         lines.append(f"| {host} | {s.get('fetches', 0)} | {s.get('ok', 0)} | {s.get('failed', 0)} | "
                      f"{methods} | {verdict} ({rule}) | {last} |")
@@ -50,6 +50,19 @@ def main() -> int:
         "  /home/ /kids/ /sellout/ /shirt/ /sport/ /tech/ /tools/ /wine/. Every product page the",
         "  PORF desk would want sits under one of those. Ask for the API/licence route or use",
         "  Amazon's Product Advertising API. Do not fetch them with a browser.",
+        "- api.woot.com: robots.txt answers 403, so the guard refuses it. Measured 2026-12-13:",
+        "  api.woot.com 403, www.woot.com/feed 404, /feed.xml 404, /rss 404. Woot is feed/API only",
+        "  and it has no public feed yet; the daily cycle lists it as an optional skip, not a pass.",
+        "",
+        "## Content signals (checked 2026-12-13)",
+        "",
+        "- cluerholdings.com and game.cluerholdings.com serve Cloudflare's managed robots with",
+        "  `Content-Signal: search=yes,ai-train=no,use=reference`. Fetching and citing is inside",
+        "  `use=reference`; feeding those pages into training data is not. Keep them out of corpora.",
+        "- nanospatial.ai allows every AI crawler on public pages and publishes its sitemap.",
+        "- scattermind.app answers robots.txt with 401 `{\"error\":\"sign-in required\"}`; RFC 9309",
+        "  treats a 4xx robots as unavailable, so the fetch proceeds and the record says the rule",
+        "  was unknown. The page itself is public.",
         "",
     ]
     out = os.path.join(W.ROOT, "SITES.md")

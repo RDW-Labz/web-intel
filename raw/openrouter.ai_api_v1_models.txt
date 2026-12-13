@@ -1,9 +1,9 @@
 URL: https://openrouter.ai/api/v1/models
-FETCHED_AT: 2026-12-13T11:27:28-06:00
+FETCHED_AT: 2026-12-13T15:15:54-06:00
 METHOD: http-json
-SHA256: dbd84b90506523cb0a5ae37d9a964031c31a6a5d9d8eb9eef1eea2c88ce67723
+SHA256: 84cb82b64cf33ca56aa649893b059127a77d8a43b494d0ec465454c4ab1fa051
 
-API JSON, 928216 bytes parsed
+API JSON, 928222 bytes parsed
 top-level: data(466), total_count(466), links(1)
 
 first 3 of data:

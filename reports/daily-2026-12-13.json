@@ -1,0 +1,243 @@
+{
+ "started_at": "2026-12-13T15:15:51-06:00",
+ "finished_at": "2026-12-13T15:16:17-06:00",
+ "host": "Dev5",
+ "python": "3.14.8",
+ "plan_version": 2,
+ "counts": {
+  "sites": 10,
+  "required": 9,
+  "passed": 9,
+  "failed": 0,
+  "optional": 1,
+  "optional_passed": 0,
+  "sites_wired": 9
+ },
+ "ocr": {
+  "ok": true,
+  "passed": 24,
+  "n": 24,
+  "fails": [],
+  "ms_total": 171.3,
+  "note": "24/24 read case-insensitively from the labelled corpus"
+ },
+ "sites": [
+  {
+   "id": "gh-api-org-repos",
+   "name": "GitHub API - RDW-Labz org repos",
+   "url": "https://api.github.com/orgs/RDW-Labz/repos?per_page=100",
+   "scope": "own org, public API",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "feed-api",
+     "ok": true,
+     "detail": "http-json 200 2773c lic=N/A (API response)",
+     "fetched_at": "2026-12-13T15:15:51-06:00",
+     "ms": 639
+    }
+   ],
+   "ok": true,
+   "route_used": "feed-api",
+   "detail": "http-json 200 2773c lic=N/A (API response)",
+   "challenge": [],
+   "sha256": "891f7b4885df1f7b",
+   "robots": "no robots.txt"
+  },
+  {
+   "id": "hf-api-model",
+   "name": "Hugging Face model API - Qwen3-Coder-30B-A3B",
+   "url": "https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+   "scope": "public API",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "feed-api",
+     "ok": true,
+     "detail": "http-json 200 1197c lic=N/A (API response)",
+     "fetched_at": "2026-12-13T15:15:52-06:00",
+     "ms": 242
+    }
+   ],
+   "ok": true,
+   "route_used": "feed-api",
+   "detail": "http-json 200 1197c lic=N/A (API response)",
+   "challenge": [],
+   "sha256": "d9dab35a5aab8b32",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "openrouter-api-models",
+   "name": "OpenRouter model list (API)",
+   "url": "https://openrouter.ai/api/v1/models",
+   "scope": "public API, terms allow",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "feed-api",
+     "ok": true,
+     "detail": "http-json 200 2821c lic=N/A (API response)",
+     "fetched_at": "2026-12-13T15:15:54-06:00",
+     "ms": 347
+    }
+   ],
+   "ok": true,
+   "route_used": "feed-api",
+   "detail": "http-json 200 2821c lic=N/A (API response)",
+   "challenge": [],
+   "sha256": "84cb82b64cf33ca5",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "nanospatial-sitemap",
+   "name": "nanospatial.ai sitemap",
+   "url": "https://nanospatial.ai/sitemap.xml",
+   "scope": "ours",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "feed-api",
+     "ok": true,
+     "detail": "feed-xml 200 234c lic=N/A (feed response)",
+     "fetched_at": "2026-12-13T15:15:55-06:00",
+     "ms": 309
+    }
+   ],
+   "ok": true,
+   "route_used": "feed-api",
+   "detail": "feed-xml 200 234c lic=N/A (feed response)",
+   "challenge": [],
+   "sha256": "1677cff672983fd1",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "nanospatial-home",
+   "name": "nanospatial.ai home",
+   "url": "https://nanospatial.ai/",
+   "scope": "ours",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "plain-http",
+     "ok": true,
+     "detail": "http 200 1703c lic=UNVERIFIED",
+     "fetched_at": "2026-12-13T15:15:56-06:00",
+     "ms": 366
+    }
+   ],
+   "ok": true,
+   "route_used": "plain-http",
+   "detail": "http 200 1703c lic=UNVERIFIED",
+   "challenge": [],
+   "sha256": "322a11762aa3942a",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "cluerholdings-home",
+   "name": "cluerholdings.com home",
+   "url": "https://cluerholdings.com/",
+   "scope": "ours",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "plain-http",
+     "ok": true,
+     "detail": "http 200 655c lic=UNVERIFIED",
+     "fetched_at": "2026-12-13T15:15:58-06:00",
+     "ms": 441
+    }
+   ],
+   "ok": true,
+   "route_used": "plain-http",
+   "detail": "http 200 655c lic=UNVERIFIED",
+   "challenge": [],
+   "sha256": "9f94b7dcaca8b75e",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "game-home",
+   "name": "game.cluerholdings.com library",
+   "url": "https://game.cluerholdings.com/",
+   "scope": "ours",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "plain-http",
+     "ok": true,
+     "detail": "http 200 3389c lic=UNVERIFIED",
+     "fetched_at": "2026-12-13T15:15:59-06:00",
+     "ms": 331
+    }
+   ],
+   "ok": true,
+   "route_used": "plain-http",
+   "detail": "http 200 3389c lic=UNVERIFIED",
+   "challenge": [],
+   "sha256": "ffe28368a03e4a14",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "scattermind-health",
+   "name": "scattermind.app healthz",
+   "url": "https://scattermind.app/healthz",
+   "scope": "ours",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "plain-http",
+     "ok": true,
+     "detail": "http 200 2c lic=UNVERIFIED",
+     "fetched_at": "2026-12-13T15:16:00-06:00",
+     "ms": 323
+    }
+   ],
+   "ok": true,
+   "route_used": "plain-http",
+   "detail": "http 200 2c lic=UNVERIFIED",
+   "challenge": [],
+   "sha256": "2689367b205c16ce",
+   "robots": "robots HTTP 401 - unavailable (RFC 9309 allows; rule unknown)"
+  },
+  {
+   "id": "openrouter-models-js",
+   "name": "OpenRouter models page (JS shell)",
+   "url": "https://openrouter.ai/models",
+   "scope": "terms allow",
+   "optional": false,
+   "attempts": [
+    {
+     "route": "render-js",
+     "ok": true,
+     "detail": "playwright-render(12000ms) 200 9281c lic=UNVERIFIED",
+     "fetched_at": "2026-12-13T15:16:02-06:00",
+     "ms": 12737
+    }
+   ],
+   "ok": true,
+   "route_used": "render-js",
+   "detail": "playwright-render(12000ms) 200 9281c lic=UNVERIFIED",
+   "challenge": [],
+   "sha256": "294c178f2c8915a9",
+   "robots": "ALLOW / (group *)"
+  },
+  {
+   "id": "woot-feed",
+   "name": "Woot (feed/API only)",
+   "url": "https://api.woot.com/v1/deals",
+   "scope": "feed/API only - never rendered, never a product path",
+   "optional": true,
+   "attempts": [
+    {
+     "route": "feed-api",
+     "ok": false,
+     "detail": "error: robots disallowed: robots HTTP 403 - site refuses crawlers",
+     "fetched_at": "2026-12-13T15:16:15-06:00",
+     "ms": 140
+    }
+   ],
+   "ok": false,
+   "route_used": null,
+   "detail": "error: robots disallowed: robots HTTP 403 - site refuses crawlers"
+  }
+ ]
+}

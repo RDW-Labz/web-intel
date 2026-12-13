@@ -1,0 +1,12 @@
+[Unit]
+Description=web-intel daily scrape, 06:20 America/Chicago
+
+[Timer]
+OnCalendar=*-*-* 06:20:00 America/Chicago
+# A missed run (box asleep or rebooting) runs once when it comes back.
+Persistent=true
+RandomizedDelaySec=120
+Unit=webintel-daily-scrape.service
+
+[Install]
+WantedBy=timers.target

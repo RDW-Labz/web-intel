@@ -34,17 +34,41 @@
  "api.github.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 6,
+  "fetches": 10,
   "first_seen": "2026-12-13T11:27:30-06:00",
-  "last_seen": "2026-12-13T12:38:04-06:00",
+  "last_seen": "2026-12-13T15:15:51-06:00",
   "methods": {
-   "http-json": 6
+   "http-json": 10
   },
-  "ok": 6,
+  "ok": 10,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T12:38:04-06:00",
-   "rule": null
+   "checked_at": "2026-12-13T15:15:51-06:00",
+   "note": "no robots.txt",
+   "rule": null,
+   "status": 404
+  }
+ },
+ "api.woot.com": {
+  "failed": 3,
+  "failures": [
+   "2026-12-13T15:13:21-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers",
+   "2026-12-13T15:13:58-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers",
+   "2026-12-13T15:16:15-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers"
+  ],
+  "fetches": 3,
+  "first_seen": "2026-12-13T15:13:21-06:00",
+  "last_seen": "2026-12-13T15:16:15-06:00",
+  "methods": {
+   "robots-guard": 3
+  },
+  "ok": 0,
+  "robots": {
+   "allowed": false,
+   "checked_at": "2026-12-13T15:16:15-06:00",
+   "note": "robots HTTP 403 - site refuses crawlers",
+   "rule": null,
+   "status": 403
   }
  },
  "capmonster.cloud": {
@@ -61,6 +85,24 @@
    "allowed": true,
    "checked_at": "2026-12-13T11:27:46-06:00",
    "rule": null
+  }
+ },
+ "cluerholdings.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 3,
+  "first_seen": "2026-12-13T15:13:03-06:00",
+  "last_seen": "2026-12-13T15:15:58-06:00",
+  "methods": {
+   "http": 3
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T15:15:58-06:00",
+   "note": "ALLOW / (group *)",
+   "rule": "ALLOW / (group *)",
+   "status": 200
   }
  },
  "creativecommons.org": {
@@ -111,6 +153,24 @@
    "rule": null
   }
  },
+ "game.cluerholdings.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 3,
+  "first_seen": "2026-12-13T15:13:04-06:00",
+  "last_seen": "2026-12-13T15:15:59-06:00",
+  "methods": {
+   "http": 3
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T15:15:59-06:00",
+   "note": "ALLOW / (group *)",
+   "rule": "ALLOW / (group *)",
+   "status": 200
+  }
+ },
  "github.com": {
   "failed": 0,
   "failures": [],
@@ -130,51 +190,79 @@
  "huggingface.co": {
   "failed": 0,
   "failures": [],
-  "fetches": 4,
+  "fetches": 7,
   "first_seen": "2026-12-13T11:27:19-06:00",
-  "last_seen": "2026-12-13T11:27:25-06:00",
+  "last_seen": "2026-12-13T15:15:52-06:00",
   "methods": {
    "http": 3,
-   "http-json": 1
+   "http-json": 4
   },
-  "ok": 4,
+  "ok": 7,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:27:25-06:00",
-   "rule": "ALLOW / (group *)"
+   "checked_at": "2026-12-13T15:15:52-06:00",
+   "note": "ALLOW / (group *)",
+   "rule": "ALLOW / (group *)",
+   "status": 200
   }
  },
  "nanospatial.ai": {
   "failed": 0,
   "failures": [],
-  "fetches": 1,
+  "fetches": 8,
   "first_seen": "2026-12-13T12:36:08-06:00",
-  "last_seen": "2026-12-13T12:36:08-06:00",
+  "last_seen": "2026-12-13T15:15:56-06:00",
   "methods": {
-   "http": 1
+   "feed-xml": 4,
+   "http": 4
   },
-  "ok": 1,
+  "ok": 8,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T12:36:08-06:00",
-   "rule": "ALLOW / (group *)"
+   "checked_at": "2026-12-13T15:15:56-06:00",
+   "note": "ALLOW / (group *)",
+   "rule": "ALLOW / (group *)",
+   "status": 200
   }
  },
  "openrouter.ai": {
   "failed": 0,
   "failures": [],
-  "fetches": 2,
+  "fetches": 8,
   "first_seen": "2026-12-13T11:27:28-06:00",
-  "last_seen": "2026-12-13T11:28:01-06:00",
+  "last_seen": "2026-12-13T15:16:02-06:00",
   "methods": {
-   "http-json": 1,
-   "playwright-render(12000ms)": 1
+   "http-json": 4,
+   "playwright-render(12000ms)": 4
   },
-  "ok": 2,
+  "ok": 8,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:28:01-06:00",
-   "rule": "ALLOW / (group *)"
+   "checked_at": "2026-12-13T15:16:02-06:00",
+   "note": "ALLOW / (group *)",
+   "rule": "ALLOW / (group *)",
+   "status": 200
+  }
+ },
+ "scattermind.app": {
+  "failed": 1,
+  "failures": [
+   "2026-12-13T15:12:28-06:00 robots disallowed: robots HTTP 401"
+  ],
+  "fetches": 4,
+  "first_seen": "2026-12-13T15:12:28-06:00",
+  "last_seen": "2026-12-13T15:16:00-06:00",
+  "methods": {
+   "http": 3,
+   "robots-guard": 1
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": null,
+   "checked_at": "2026-12-13T15:16:00-06:00",
+   "note": "robots HTTP 401 - unavailable (RFC 9309 allows; rule unknown)",
+   "rule": null,
+   "status": 401
   }
  },
  "www.apache.org": {
@@ -212,17 +300,17 @@
  "www.woot.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 4,
+  "fetches": 5,
   "first_seen": "2026-12-13T11:27:27-06:00",
-  "last_seen": "2026-12-13T11:33:10-06:00",
+  "last_seen": "2026-12-13T15:12:29-06:00",
   "methods": {
-   "http": 1,
+   "http": 2,
    "playwright-render(12000ms)": 3
   },
-  "ok": 4,
+  "ok": 5,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:33:10-06:00",
+   "checked_at": "2026-12-13T15:12:29-06:00",
    "rule": null
   }
  }

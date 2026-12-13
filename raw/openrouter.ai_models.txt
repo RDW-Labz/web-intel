@@ -1,7 +1,7 @@
-URL: https://openrouter.ai/models?order=newest
-FETCHED_AT: 2026-12-13T11:28:01-06:00
+URL: https://openrouter.ai/models
+FETCHED_AT: 2026-12-13T15:16:02-06:00
 METHOD: playwright-render(12000ms)
-SHA256: 00f46ce425c9f75ed05dea5afa44c6567764aeb4d1f039c3384b71ab55ff1f8f
+SHA256: 294c178f2c8915a903bbf37755d298b81aa259662f63c5fb09d201a4d38f342b
 
 Skip to content
 Search
@@ -68,7 +68,7 @@ Rerank
 14
 More
 Cloudflare: Clef 2
-1.56B tokens
+1.61B tokens
 
 Clef 2 is Cloudflare's multimodal decision model, served on Workers AI. It turns a state plus a schema of typed questions into decisions, returning a probability for every allowed option of every question in a single pass instead of generating tokens. The state can be text, structured JSON, or up to 32 images. Use it for classification, routing, scoring, and guardrails through the Decisions API.
 
@@ -77,7 +77,7 @@ Dec 11, 2026
 $0.24/M input tokens
 $0/M output tokens
 OpenAI: GPT-6.3 Astra (batch)
-43.5M tokens
+46.2M tokens
 
 GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work, with stronger visual understanding and better collaboration on long projects. OpenAI reports new highs on Terminal-Bench 4.1 and Vals Code Migration, and faster standard and fast modes than GPT-6.2 Astra at the same price.
 
@@ -87,7 +87,7 @@ Dec 11, 2026
 $4/M input tokens
 $20/M output tokens
 OpenAI: GPT-6.3 Astra
-189B tokens
+212B tokens
 
 GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work, with stronger visual understanding and better collaboration on long projects. OpenAI reports new highs on Terminal-Bench 4.1 and Vals Code Migration, and faster standard and fast modes than GPT-6.2 Astra at the same price.
 
@@ -98,7 +98,7 @@ $8/M input tokens
 $40/M output tokens
 Black Forest Labs: FLUX 3.1 Video
 50% off
-9 hours
+10 hours
 
 FLUX 3.1 Video is Black Forest Labs' video generation model. It supports text-to-video, image-to-video from a first frame, and multimodal generation from up to 8 mixed image, video and audio references, at resolutions from 720p to 4K with a selectable aspect ratio. Every video includes a generated audio track.  It has two modes, chosen with the quality parameter. low selects fast mode, which costs less and is built for high volume. high (the default) selects quality mode. Pricing is per second of output, set by mode and resolution, with a higher rate when references are supplied.
 
@@ -106,7 +106,7 @@ by black-forest-labs
 Dec 9, 2026
 from $0.05/second
 Google: Nano Banana 3
-4.74B tokens
+4.9B tokens
 
 Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text. It adds native alpha transparency for PNG output, layer decomposition that splits an image into transparent layers plus a clean background, and object segmentation onto a transparent background. It supports 1K, 2K, and 4K output plus extended aspect ratios via the image_config API Parameter.
 
@@ -116,7 +116,7 @@ Dec 8, 2026
 $1.50/M input tokens
 $30/M output tokens
 Meta: Muse Ember 1.1 (free)
-13.6T tokens
+14.1T tokens
 Finance (#41)
 Legal (#17)
 Programming (#16)
@@ -131,7 +131,7 @@ Dec 8, 2026
 $0/M input tokens
 $0/M output tokens
 Cohere: Transcribe 2 Nano
-106M characters
+107M characters
 
 Transcribe 2 Nano is a small, fast speech-to-text model from Cohere. It transcribes audio in FLAC, MP3, OGG, and WAV into text, with word-level timestamps, automatic language detection, and a choice of verbatim or cleaned-up transcripts.
 
@@ -147,7 +147,7 @@ by cohere
 Dec 8, 2026
 $0.000025/second
 Qwen: Qwen-Audio-3.1-ASR Flash Filetrans
-7.44M characters
+7.48M characters
 
 Qwen-Audio-3.1-ASR Flash Filetrans is the file transcription variant of Alibaba's Qwen-Audio-3.1-ASR Flash. It runs as an asynchronous provider job suited to longer recordings, and OpenRouter returns the finished transcript in a single response.
 
@@ -156,7 +156,7 @@ Dec 7, 2026
 $0.15/M input tokens
 $0.47/M output tokens
 Qwen: Qwen-Audio-3.1-ASR Flash
-22.3M characters
+23.1M characters
 
 Qwen-Audio-3.1-ASR Flash is a fast, low-cost speech recognition model from Alibaba's Qwen team. It transcribes a complete audio file in a single request, with optional language and context hints to bias recognition toward names and domain terms.
 
@@ -165,7 +165,7 @@ Dec 7, 2026
 $0.15/M input tokens
 $0.47/M output tokens
 Qwen: Qwen-Audio-3.1-TTS Next
-19.7M tokens
+20.1M tokens
 
 Qwen-Audio-3.1-TTS Next is a prompt-driven text-to-speech model from Alibaba's Qwen team. Instead of choosing from a fixed voice catalog, you describe the speaker, tone, and delivery in the input text along with the line to speak, and the model generates matching speech. Suited to narration and to character voices you describe in the input text.
 
@@ -174,7 +174,7 @@ Dec 7, 2026
 $0.93/M input tokens
 $1.87/M output tokens
 Alibaba: HappyWan Prime
-16 hours
+17 hours
 
 HappyWan Prime is the fast version of HappyWan from Alibaba. It has the same capabilities and finishes generation tasks faster.
 
@@ -182,7 +182,7 @@ by alibaba
 Dec 7, 2026
 from $0.068/second
 Alibaba: HappyWan
-65 hours
+67 hours
 
 HappyWan is an all-in-one video generation model from Alibaba. It covers text-to-video, image-to-video from a first frame, a last frame, or both, and reference-to-video generation guided by up to 50 images, 10 video clips, and 10 audio clips. It generates clips of up to 45 seconds at 24 fps.
 
@@ -190,7 +190,7 @@ by alibaba
 Dec 7, 2026
 from $0.05/second
 AssemblyAI: TTS 1.1
-261K tokens
+263K tokens
 
 AssemblyAI TTS 1.1 is AssemblyAI's text-to-speech model with improved prosody and naturalness over TTS 1. It supports 25 languages with cross-lingual synthesis (any voice can speak any supported language) and draws on a library of thousands of voices, including ~6,900 newly recorded voices across the 19 newly added languages. Voices are selected by slug or ID, and the spoken language follows the chosen voice or can be set explicitly through the language provider option.
 
@@ -198,7 +198,7 @@ by assemblyai
 Dec 7, 2026
 $15/M characters
 Qwen: Qwen4 35B A3B
-1.74T tokens
+1.78T tokens
 Academia (#36)
 Finance (#21)
 Health (#20)
@@ -214,7 +214,7 @@ Dec 4, 2026
 $0.024/M input tokens
 $0.144/M output tokens
 Qwen: Qwen4 35B A3B (TEE)
-9.25B tokens
+9.85B tokens
 
 Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family.  Reasoning is on by default and can be set to low, high, or xhigh, or turned off.
 

@@ -28,6 +28,9 @@ Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
 | `scraper/free_routes/render_session.py` | Persistent-profile Playwright / patchright session: a real browser clears Turnstile and reCAPTCHA with no solver and no key. |
 | `scraper/free_routes/challenge.py` | Challenge detection: a 200 that is really an interstitial or a widget is reported as a failed fetch. |
 | `scraper/test_routes.py` | The route proof — feed/API, plain HTTP, robots guard, render, image OCR, Turnstile, reCAPTCHA — N of N with CT timestamps → `reports/free-routes-<date>.{json,md}`. |
+| `scraper/daily_scrape.py` | The scheduled cycle: runs `scraper/data/daily-sites.json` through the route ladder, fails a site on a challenge page, and writes `reports/daily-<date>.{json,md}` + `reports/daily-latest.md`. |
+| `scraper/data/daily-sites.json` | Which sites the daily cycle visits and in what route order. Scope is in each entry: ours, public API, terms-allow, or Woot feed-only. |
+| `deploy/webintel-daily-scrape.{service,timer}` | The systemd user units: daily at 06:20 America/Chicago on dev5, `Persistent=true`, installed to `~/.config/systemd/user/`. |
 | `scraper/gen_captcha_corpus.py` | Draws the 24-image captcha corpus we test against (`data/captcha-corpus/`), labels included. |
 | `scraper/testpages/` | Pages we serve ourselves for the widget tests, using Cloudflare's and Google's published test keys. |
 | `scraper/requirements.txt` | The free-route engines, pinned, every one MIT or Apache-2.0. |
@@ -77,6 +80,32 @@ newest record wins (`wb_verify.py` and `wb_report.py` both dedupe that way).
 
 `--quote-line` cites the whole line containing `--must` instead of a 220-char span.
 Use it on pages whose neighbouring text moves (woot.com's hourly countdown).
+
+## Daily cycle (scheduled)
+
+`deploy/webintel-daily-scrape.timer` runs `scraper/daily_scrape.py` at 06:20
+America/Chicago on dev5 (`Persistent=true`, so a missed run catches up):
+
+```bash
+systemctl --user start webintel-daily-scrape.service      # forced run now
+systemctl --user list-timers webintel-daily-scrape.timer  # next run
+journalctl --user -u webintel-daily-scrape.service -n 40  # per-site result
+```
+
+Order of attack is enforced per site by the plan, not by hand:
+
+| route | when | what would make it fail |
+|---|---|---|
+| `feed-api` | the site publishes JSON or an XML feed | body is not a feed, or expected text missing |
+| `plain-http` | everything else, robots.txt first | robots disallow, 4xx/5xx, < `min_chars`, challenge page |
+| `render-js` | the page is a JS shell or carries a widget | challenge that does not clear, < `min_chars` |
+| `image-ocr` | a captcha image is served | OCR reads nothing |
+
+A 200 that is an interstitial fails the site (`challenge_blocked`), so a
+Cloudflare "Just a moment" page can never be recorded as a pass. Optional
+entries (Woot's missing feed) are reported as SKIP and never fail the cycle.
+Results land in `reports/daily-<date>.{json,md}` and, for bots that want one
+stable path, `reports/daily-latest.md`.
 
 ## Rules for the knowledge file
 
