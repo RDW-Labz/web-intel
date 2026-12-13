@@ -1,0 +1,13 @@
+[Unit]
+Description=web-intel daily scrape - feed/API first, plain HTTP with robots guard, render only where JS is needed
+Documentation=file:///home/cluer/Projects/web-intel/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/cluer/Projects/web-intel
+ExecStart=/home/cluer/Projects/web-intel/.venv/bin/python /home/cluer/Projects/web-intel/scraper/daily_scrape.py
+Nice=10
+# A failed site is a real exit 1; the journal keeps the per-site detail.
+TimeoutStartSec=900

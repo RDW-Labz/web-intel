@@ -1,10 +1,10 @@
 URL: https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct
-FETCHED_AT: 2026-12-13T11:27:21-06:00
+FETCHED_AT: 2026-12-13T15:15:52-06:00
 METHOD: http-json
-SHA256: 746dc0338308942e29924430f02e78736a55084bbef6eebce379b6e7631a32f9
+SHA256: d9dab35a5aab8b3290621704a2d0c867359052a2525184b92a4d81f03f49da98
 
 API JSON, 18934 bytes parsed
-top-level: _id(str), id(str), private(False), pipeline_tag(str), library_name(str), tags(11), downloads(1740361), likes(1369), modelId(str), author(str), sha(str), lastModified(str), gated(False), disabled(False), widgetData(4), model-index(NoneType), config(6), cardData(4), transformersInfo(3), siblings(28), spaces(100), createdAt(str), safetensors(2), inference(str), usedStorage(61066575656)
+top-level: _id(str), id(str), private(False), pipeline_tag(str), library_name(str), tags(11), downloads(1740361), likes(1371), modelId(str), author(str), sha(str), lastModified(str), gated(False), disabled(False), widgetData(4), model-index(NoneType), config(6), cardData(4), transformersInfo(3), siblings(28), spaces(100), createdAt(str), safetensors(2), inference(str), usedStorage(61066575656)
 
 first 3 of tags:
 "transformers"

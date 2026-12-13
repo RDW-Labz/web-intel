@@ -1,10 +1,10 @@
 URL: https://api.github.com/orgs/RDW-Labz/repos?per_page=100
-FETCHED_AT: 2026-12-13T11:27:31-06:00
+FETCHED_AT: 2026-12-13T15:15:51-06:00
 METHOD: http-json
-SHA256: 53107c65ec1b2fa7d7ce7dbde73fa611cc0f2884a02b63ea98fddf315de45539
+SHA256: 891f7b4885df1f7b633f1c923591ddc25b7a8299cf5940ad7b042234af6817a0
 
-API JSON, 54329 bytes parsed
-top-level: <list>(9)
+API JSON, 60208 bytes parsed
+top-level: <list>(10)
 
 first 3 of <list>:
 {"id": 1373524272, "node_id": "R_kgDOUd5RMA", "name": "project-swarm", "full_name": "RDW-Labz/project-swarm", "private": false, "owner": {"login": "RDW-Labz", "id": 323003348, "node_id": "O_kgDOE0Cj1A", "gravatar_id": "", "url": "https://api.github.com/users/RDW-Labz", "html_url": "https://github.com/RDW-Labz", "type": "Organization", "user_view_type": "public", "site_admin": false}, "html_url": "https://github.com/RDW-Labz/project-swarm", "description": "Coordinate Claude, Hermes, Qwen and API workers with scoped tasks, up to 32 concurrent jobs, and reviewed integration.", "fork": false, "url": "https://api.github.com/repos/RDW-Labz/project-swarm", "created_at": "2026-09-16T19:02:47Z", "updated_at": "2026-12-03T11:41:40Z", "pushed_at": "2026-12-02T19:56:00Z", "homepage": null, "size": 70470, "stargazers_count": 1, "watchers_count": 1, "language": "JavaScript", "has_issues": true, "has_p

@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "updated": "2026-12-13T15:40:00-06:00",
+  "rate_limit_s": 1.0,
+  "notes": "Scope: sites we own, or whose robots.txt/terms permit automation. Woot stays feed/API only. No paid solver is reachable from this plan.",
+  "sites": [
+    {
+      "id": "gh-api-org-repos",
+      "name": "GitHub API - RDW-Labz org repos",
+      "url": "https://api.github.com/orgs/RDW-Labz/repos?per_page=100",
+      "routes": [
+        "feed-api"
+      ],
+      "expect": [
+        "full_name"
+      ],
+      "min_chars": 200,
+      "scope": "own org, public API"
+    },
+    {
+      "id": "hf-api-model",
+      "name": "Hugging Face model API - Qwen3-Coder-30B-A3B",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+      "routes": [
+        "feed-api"
+      ],
+      "expect": [
+        "modelId"
+      ],
+      "min_chars": 100,
+      "scope": "public API"
+    },
+    {
+      "id": "openrouter-api-models",
+      "name": "OpenRouter model list (API)",
+      "url": "https://openrouter.ai/api/v1/models",
+      "routes": [
+        "feed-api"
+      ],
+      "expect": [
+        "data"
+      ],
+      "min_chars": 1000,
+      "scope": "public API, terms allow"
+    },
+    {
+      "id": "nanospatial-sitemap",
+      "name": "nanospatial.ai sitemap",
+      "url": "https://nanospatial.ai/sitemap.xml",
+      "routes": [
+        "feed-api"
+      ],
+      "expect": [
+        "https://nanospatial.ai/"
+      ],
+      "min_chars": 100,
+      "scope": "ours"
+    },
+    {
+      "id": "nanospatial-home",
+      "name": "nanospatial.ai home",
+      "url": "https://nanospatial.ai/",
+      "routes": [
+        "plain-http"
+      ],
+      "min_chars": 400,
+      "scope": "ours"
+    },
+    {
+      "id": "cluerholdings-home",
+      "name": "cluerholdings.com home",
+      "url": "https://cluerholdings.com/",
+      "routes": [
+        "plain-http"
+      ],
+      "min_chars": 200,
+      "scope": "ours"
+    },
+    {
+      "id": "game-home",
+      "name": "game.cluerholdings.com library",
+      "url": "https://game.cluerholdings.com/",
+      "routes": [
+        "plain-http"
+      ],
+      "min_chars": 500,
+      "scope": "ours"
+    },
+    {
+      "id": "scattermind-health",
+      "name": "scattermind.app healthz",
+      "url": "https://scattermind.app/healthz",
+      "routes": [
+        "plain-http"
+      ],
+      "min_chars": 1,
+      "scope": "ours"
+    },
+    {
+      "id": "openrouter-models-js",
+      "name": "OpenRouter models page (JS shell)",
+      "url": "https://openrouter.ai/models",
+      "routes": [
+        "render-js"
+      ],
+      "min_chars": 1500,
+      "budget_ms": 12000,
+      "scope": "terms allow"
+    },
+    {
+      "id": "woot-feed",
+      "name": "Woot (feed/API only)",
+      "url": "https://api.woot.com/v1/deals",
+      "routes": [
+        "feed-api"
+      ],
+      "min_chars": 50,
+      "scope": "feed/API only - never rendered, never a product path",
+      "optional": true,
+      "note": "No public feed endpoint as of 2026-12-13: api.woot.com 403, /feed 404, /feed.xml 404, /rss 404. Stays unwired until Woot publishes one."
+    }
+  ]
+}

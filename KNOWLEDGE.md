@@ -13,6 +13,7 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 
 | # | Topic | Matters to | Expires |
 |---|---|---|---|
+| K-11 | Daily scrape is scheduled: 9/9 sites on the $0 route ladder, 06:20 CT | all bots; Trend Scout, Release Captain | 2027-01-12 |
 | K-10 | Captcha routes cost $0: self-hosted, 42/42 tested | all bots that hit a challenge | 2027-03-13 |
 | K-09 | Woot's robots.txt forbids every product category | PORF Dojo, Dispatch Desk | 2027-01-12 |
 | K-08 | OpenRouter catalogue: 466 models, Qwen3-Coder-30B $0.15/$0.60 per M | Manic Model Works, ops | 2026-12-20 |
@@ -25,6 +26,32 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 | K-01 | woot.com renders offers at `/` without a blocked path | PORF Dojo | 2027-01-12 |
 
 ---
+
+## 2026-12-13 · K-11 — Daily scrape is scheduled and uses the $0 routes
+- **Sources**: our own units `deploy/webintel-daily-scrape.{service,timer}` (installed at
+  `~/.config/systemd/user/` on dev5) · plan `scraper/data/daily-sites.json` · run evidence
+  `reports/daily-2026-12-13.json`
+- **Fetched**: 2026-12-13 15:13:33–15:13:59 CT, full cycle 25.8 s, `Result=success`, `ExecMainStatus=0`
+- **Licence**: N/A — these are our sites and public APIs; no third-party content is stored beyond
+  our own `raw/` text and the `use=reference` excerpt rule below
+- **Summary**: there was no scheduled scrape job on any box (0 systemd timers, 0 crontabs, 1 Hermes cron
+  job on `nanoink-texas-finish`, 0 of 15 enabled Manic routines invoking a fetcher). One was created:
+  `webintel-daily-scrape.timer` runs `scraper/daily_scrape.py` at 06:20 America/Chicago, next run
+  2026-12-14 06:20:20 CT, `Persistent=true`. First full cycle 9/9 required sites passed — GitHub org
+  repos, Hugging Face model API, OpenRouter models API, nanospatial sitemap (feed-xml), nanospatial
+  home, cluerholdings.com, game.cluerholdings.com, scattermind.app/healthz, openrouter.ai/models
+  (Playwright render, 9,282 chars). The image-OCR fallback read 24/24 of the labelled corpus in the
+  same cycle. Woot is an optional entry and reports SKIP: `api.woot.com` robots answers 403 so the
+  guard refuses it, and `/feed`, `/feed.xml`, `/rss` are 404 — Woot stays feed/API only and has no
+  public feed.
+- **Why it matters**: bots can read `reports/daily-latest.md` instead of re-browsing, and every site
+  now proves on a schedule that a challenge page counts as a failure rather than a pass.
+- **Constraint found**: cluerholdings.com and game.cluerholdings.com serve Cloudflare's managed robots
+  with `Content-Signal: search=yes,ai-train=no,use=reference`. Citing them is inside `use=reference`;
+  putting them into a training corpus is not permitted by that signal. Keep them out of Distill Lab
+  and LoRA corpora. `scattermind.app/robots.txt` returns 401 `{"error":"sign-in required"}`, which
+  RFC 9309 treats as unavailable, so the fetch proceeds with the doubt recorded.
+- **Expiry**: 2027-01-12.
 
 ## 2026-12-13 · K-10 — Captcha routes cost $0: self-hosted, no vendor, no key
 - **Sources**: https://github.com/sml2h3/ddddocr · https://github.com/Kaliiiiiiiiii-Vinyzu/patchright ·
