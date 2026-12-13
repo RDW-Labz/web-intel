@@ -1,0 +1,9 @@
+URL: https://api.github.com/repos/Kaliiiiiiiiii-Vinyzu/patchright/license
+FETCHED_AT: 2026-12-13T12:36:43-06:00
+METHOD: http-json
+SHA256: ab8c5c016b2079275b16a15ae4b6cd8914b21c8deec19cffbf808d4880c8619a
+
+API JSON, 16736 bytes parsed
+top-level: name(str), path(str), sha(str), size(11336), url(str), html_url(str), git_url(str), download_url(str), type(str), content(str), encoding(str), _links(3), license(5)
+_links: {"self": "https://api.github.com/repos/Kaliiiiiiiiii-Vinyzu/patchright/contents/LICENSE?ref=main", "git": "https://api.github.com/repos/Kaliiiiiiiiii-Vinyzu/patchright/git/blobs/30bf7f8bb34d055ac95702081f850398d6ebaaab", "html": "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright/blob/main/LICENSE"}
+license: {"key": "apache-2.0", "name": "Apache License 2.0", "spdx_id": "Apache-2.0", "url": "https://api.github.com/licenses/apache-2.0", "node_id": "MDc6TGljZW5zZTI="}

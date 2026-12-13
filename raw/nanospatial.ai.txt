@@ -1,0 +1,79 @@
+URL: https://nanospatial.ai/
+FETCHED_AT: 2026-12-13T12:36:08-06:00
+METHOD: http
+SHA256: 322a11762aa3942a160d18cdcae7e63b3d1e1daec9e91e3729384c8ae3e0d17a
+
+nanospatialWhat it makesPlaygroundScanPlansStudioAgentsSign in with Google
+
+Game assets from plain words.
+
+Say what you need and the studio makes it on its own GPUs:
+stills, 3D models from a photo, and whole matching packs.
+A piece is charged only when it is finished.
+
+Forge interior, as a stillPack of six army menWooden barrelStone watchtower
+
+Free to look. Nothing is charged until you press Make it.
+
+One brief, one pack. Six matching pieces, made together.Made here
+
+What it makes
+
+In the order the studio has proven it. A piece that is not ready is never sold;
+it says so before you spend anything.
+
+Loading the catalogue…
+
+Fresh off the shelf
+
+The newest pieces the studio finished. Tap one to see it full size.
+
+Loading the shelf…
+
+Packs: one brief, a whole set
+
+How it works
+
+No installs, no settings. You bring the brief; the studio does the making.
+
+Step 1
+Describe it
+
+Plain words, or one photo of the thing you want as a model.
+
+Step 2
+We make it here
+
+Checked against what the studio can actually make, then made on our own GPUs.
+
+Step 3
+You keep the piece
+
+GLB models and full-size images land in your library, yours to use, with the record of how each was made.
+
+Plans
+
+Free to start, welcome credits on the house. You spend credits to make
+things, a piece is charged only when it is finished, and paid plans are
+bought inside your account.
+
+Loading plans…
+
+Three things you can hold us to
+
+Start making
+
+Continue with Google and your account is created on the spot: free
+Explorer, welcome credits loaded.
+
+Continue with Google
+
+nanospatialThe Spatial Studio, by RDW Labz
+
+PlaygroundScanWhat it makesPlans
+
+TermsPrivacyRDW Labz on GitHub
+
+© 2026 RDW LabzMade on our own computers
+
+Piece

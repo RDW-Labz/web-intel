@@ -34,16 +34,16 @@
  "api.github.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 2,
+  "fetches": 6,
   "first_seen": "2026-12-13T11:27:30-06:00",
-  "last_seen": "2026-12-13T11:27:31-06:00",
+  "last_seen": "2026-12-13T12:38:04-06:00",
   "methods": {
-   "http-json": 2
+   "http-json": 6
   },
-  "ok": 2,
+  "ok": 6,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:27:31-06:00",
+   "checked_at": "2026-12-13T12:38:04-06:00",
    "rule": null
   }
  },
@@ -79,6 +79,54 @@
    "rule": null
   }
  },
+ "developers.cloudflare.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 2,
+  "first_seen": "2026-12-13T12:36:23-06:00",
+  "last_seen": "2026-12-13T12:36:38-06:00",
+  "methods": {
+   "http": 2
+  },
+  "ok": 2,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T12:36:38-06:00",
+   "rule": "ALLOW / (group *)"
+  }
+ },
+ "developers.google.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 1,
+  "first_seen": "2026-12-13T12:36:26-06:00",
+  "last_seen": "2026-12-13T12:36:26-06:00",
+  "methods": {
+   "http": 1
+  },
+  "ok": 1,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T12:36:26-06:00",
+   "rule": null
+  }
+ },
+ "github.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 3,
+  "first_seen": "2026-12-13T12:36:15-06:00",
+  "last_seen": "2026-12-13T12:36:20-06:00",
+  "methods": {
+   "http": 3
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T12:36:20-06:00",
+   "rule": null
+  }
+ },
  "huggingface.co": {
   "failed": 0,
   "failures": [],
@@ -93,6 +141,22 @@
   "robots": {
    "allowed": true,
    "checked_at": "2026-12-13T11:27:25-06:00",
+   "rule": "ALLOW / (group *)"
+  }
+ },
+ "nanospatial.ai": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 1,
+  "first_seen": "2026-12-13T12:36:08-06:00",
+  "last_seen": "2026-12-13T12:36:08-06:00",
+  "methods": {
+   "http": 1
+  },
+  "ok": 1,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T12:36:08-06:00",
    "rule": "ALLOW / (group *)"
   }
  },

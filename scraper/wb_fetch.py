@@ -28,6 +28,11 @@ import urllib.request
 from datetime import datetime
 from html.parser import HTMLParser
 
+try:  # free_routes/ sits beside this file; a bare fetch still works without it
+    from free_routes import challenge as _chal
+except Exception:  # pragma: no cover
+    _chal = None
+
 try:
     from zoneinfo import ZoneInfo
     CT = ZoneInfo("America/Chicago")
@@ -444,6 +449,11 @@ def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = Fa
         lic, lic_why = licence_hint, f"caller-supplied: {licence_hint}"
     quote = pick_quote(text, must_quote, exact_line=exact_line)
 
+    # A 200 that is really a challenge page is a failed fetch: say so in the
+    # record instead of quoting the interstitial.
+    found = _chal.detect(html, text) if _chal else []
+    blocked = _chal.blocked(found) if _chal else False
+
     stored = text
     if len(text) > 60_000:
         stored = (text[:60_000] +
@@ -456,6 +466,7 @@ def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = Fa
 
     rec.update(status=status, method=method, title=title, bytes=nbytes,
                text_chars=len(text), sha256=sha, quote=quote,
+               challenge=found, challenge_blocked=blocked,
                quote_sha256=hashlib.sha256(quote.encode()).hexdigest(),
                licence=lic, licence_evidence=lic_why,
                renderer=PW_VERSION if "render" in (method or "") else None,

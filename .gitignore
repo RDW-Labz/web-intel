@@ -1,5 +1,6 @@
 # never commit page HTML or machine noise
 *.html
+!scraper/testpages/*.html
 *.har
 __pycache__/
 *.pyc

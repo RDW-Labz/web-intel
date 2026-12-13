@@ -24,6 +24,14 @@ Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
 | `scraper/wb_sites.py` | Rebuild `SITES.md` from `index/sites.json`. |
 | `scraper/knowledge_stats.py` | Report `KNOWLEDGE.md` size, entry count, source count, oldest/newest entry, and any source URL with no record behind it. |
 | `scraper/run.sh` | One reproducible pass: plain-HTTP lane, captcha pricing lane, render lane, then `SITES.md` + stats. |
+| `scraper/free_routes/captcha_image.py` | Image/text captcha OCR with ddddocr (MIT), CPU only, ~1 ms/image — $0 per solve. |
+| `scraper/free_routes/render_session.py` | Persistent-profile Playwright / patchright session: a real browser clears Turnstile and reCAPTCHA with no solver and no key. |
+| `scraper/free_routes/challenge.py` | Challenge detection: a 200 that is really an interstitial or a widget is reported as a failed fetch. |
+| `scraper/test_routes.py` | The route proof — feed/API, plain HTTP, robots guard, render, image OCR, Turnstile, reCAPTCHA — N of N with CT timestamps → `reports/free-routes-<date>.{json,md}`. |
+| `scraper/gen_captcha_corpus.py` | Draws the 24-image captcha corpus we test against (`data/captcha-corpus/`), labels included. |
+| `scraper/testpages/` | Pages we serve ourselves for the widget tests, using Cloudflare's and Google's published test keys. |
+| `scraper/requirements.txt` | The free-route engines, pinned, every one MIT or Apache-2.0. |
+| `data/free-route-candidates.json` | Every open-source candidate: repo URL, licence, stars, last commit, installs-here, verdict. |
 | `scraper/cdp_render.mjs` | Fallback renderer over CDP for the box Chrome, kept for debugging only. |
 
 ## Order of attack (never skipped)
@@ -36,10 +44,13 @@ Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
 4. **Headless render** — Playwright 1.66 + its bundled Chromium 160, only when
    the HTML is a shell. Never run a render on the 5090 while the strata lane
    holds the GPU.
-5. **Captcha** — see `KNOWLEDGE.md` entry 1. Legitimate routes only: the site's
-   API, our own signed-in session, a solver vendor Michael approves, or a human
-   flag. Never a route that breaks a site's terms: report it and offer the API
-   or licence instead.
+5. **Captcha — $0 routes only.** No solver vendor, no key, no subscription:
+   the site's own API/feed (the captcha is then never reached), our own
+   signed-in profile in a real browser (`scraper/free_routes/render_session.py`)
+   for Turnstile and reCAPTCHA, local OCR for image captchas
+   (`scraper/free_routes/captcha_image.py`), or flag it for a human. Never a
+   route that breaks a site's terms: report it and offer the API or licence
+   instead. A 200 that is really a challenge page is recorded as a failure.
 
 UA on every fetch:
 `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 ... RDWLabz-webintel/1.0 (+https://cluerholdings.com)`.
@@ -48,6 +59,10 @@ UA on every fetch:
 
 ```bash
 bash scraper/run.sh            # full pass (16 URLs, ~60 s incl. 2 renders)
+uv venv --python 3.14 .venv && uv pip install -r scraper/requirements.txt
+.venv/bin/playwright install chromium && .venv/bin/patchright install chromium
+.venv/bin/python scraper/test_routes.py   # 42-case route proof -> reports/free-routes-<date>.{json,md}
+python3 scraper/gen_captcha_corpus.py     # redraw the captcha corpus (fixed seed)
 python3 scraper/wb_fetch.py URL [--render] [--licence NAME] [--must TEXT] [--quote-line]
 python3 scraper/wb_report.py   # rebuild reports/<date>-web-intel.md
 python3 scraper/knowledge_stats.py

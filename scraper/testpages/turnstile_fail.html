@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Turnstile route test (own page, Cloudflare always-block test key)</title>
+<h1>Turnstile route test — always-block key</h1>
+<p id="state">waiting</p>
+<p>This page must NEVER produce a token. It is here so the route reports a
+failure honestly instead of claiming every Turnstile is beatable.</p>
+<div class="cf-turnstile"
+     data-sitekey="2x00000000000000000000AB"
+     data-callback="onPass"
+     data-error-callback="onErr"></div>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+  function onPass(t) { document.getElementById('state').textContent = 'passed:' + t.length; }
+  function onErr(e)  { document.getElementById('state').textContent = 'error:' + e; }
+</script>

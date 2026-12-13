@@ -1,0 +1,163 @@
+{
+ "measured_at": "2026-12-13T12:24:00-06:00",
+ "measured_by": "scraper/test_routes.py + GitHub/HF API reads (api.github.com/repos/<r> pushed_at, license.spdx_id, stargazers_count; huggingface.co/api/models/<m> lastModified, cardData.license)",
+ "host": "dev5 10.10.10.138, Python 3.14.8, venv .venv",
+ "candidates": [
+  {
+   "name": "ddddocr",
+   "url": "https://github.com/sml2h3/ddddocr",
+   "kind": "image/text captcha OCR (ONNX, CPU)",
+   "licence": "MIT",
+   "stars": 15025,
+   "last_commit": "2026-03-10",
+   "installs": true,
+   "install_evidence": "ddddocr 1.6.1 + onnxruntime 1.32.0 + opencv-python-headless 5.1.0.95 + pillow 13.0.0 on py3.14, 70 s from PyPI",
+   "verdict": "ADOPT"
+  },
+  {
+   "name": "microsoft/onnxruntime",
+   "url": "https://github.com/microsoft/onnxruntime",
+   "kind": "inference runtime ddddocr loads its model with",
+   "licence": "MIT",
+   "stars": 158,
+   "last_commit": "2026-12-13",
+   "installs": true,
+   "install_evidence": "1.32.0, cp314 wheel exists, installed as a ddddocr dependency",
+   "verdict": "ADOPT (dependency)"
+  },
+  {
+   "name": "microsoft/playwright",
+   "url": "https://github.com/microsoft/playwright",
+   "kind": "real browser: Turnstile / reCAPTCHA / JS shell",
+   "licence": "Apache-2.0",
+   "stars": 102432,
+   "last_commit": "2026-12-12",
+   "installs": true,
+   "install_evidence": "playwright 1.66.0 + bundled Chromium 1259 already in ~/.cache/ms-playwright; renders in ~1 s",
+   "verdict": "ADOPT"
+  },
+  {
+   "name": "patchright",
+   "url": "https://github.com/Kaliiiiiiiiii-Vinyzu/patchright",
+   "kind": "stealth Chromium, drop-in Playwright API, persistent profile",
+   "licence": "Apache-2.0",
+   "stars": 5416,
+   "last_commit": "2026-12-11",
+   "installs": true,
+   "install_evidence": "patchright 1.64.4 + its Chromium 1248 (120 MiB download, exit 0)",
+   "verdict": "ADOPT"
+  },
+  {
+   "name": "tesseract-ocr/tesseract",
+   "url": "https://github.com/tesseract-ocr/tesseract",
+   "kind": "general OCR fallback for image captcha",
+   "licence": "Apache-2.0",
+   "stars": 77911,
+   "last_commit": "2026-12-12",
+   "installs": false,
+   "install_evidence": "not installed: apt needs root and cluer has no sudo on dev5; ddddocr covers the same case without it",
+   "verdict": "HOLD"
+  },
+  {
+   "name": "ultrafunkamsterdam/nodriver",
+   "url": "https://github.com/ultrafunkamsterdam/nodriver",
+   "kind": "stealth Chromium driver",
+   "licence": "AGPL-3.0",
+   "stars": 5178,
+   "last_commit": "2026-10-26",
+   "installs": false,
+   "install_evidence": "not installed; AGPL means separate process only, and patchright (Apache-2.0) already passes our tests",
+   "verdict": "HOLD (AGPL)"
+  },
+  {
+   "name": "ultrafunkamsterdam/undetected-chromedriver",
+   "url": "https://github.com/ultrafunkamsterdam/undetected-chromedriver",
+   "kind": "old stealth Selenium driver",
+   "licence": "GPL-3.0",
+   "stars": 12928,
+   "last_commit": "2025-07-05",
+   "installs": false,
+   "install_evidence": "not installed; GPL-3.0 and 17 months stale, superseded by patchright",
+   "verdict": "REJECT"
+  },
+  {
+   "name": "camoufox",
+   "url": "https://github.com/daijro/camoufox",
+   "kind": "stealth Firefox build",
+   "licence": "MPL-2.0",
+   "stars": 14460,
+   "last_commit": "2026-12-13",
+   "installs": false,
+   "install_evidence": "not installed; ~700 MB Firefox build, no case our Chromium lanes do not already pass",
+   "verdict": "HOLD"
+  },
+  {
+   "name": "rebrowser/rebrowser-patches",
+   "url": "https://github.com/rebrowser/rebrowser-patches",
+   "kind": "CDP leak patches for Playwright/Puppeteer",
+   "licence": "MIT",
+   "stars": 1490,
+   "last_commit": "2026-11-02",
+   "installs": false,
+   "install_evidence": "not installed; patch layer, only worth it if a site detects patchright",
+   "verdict": "HOLD"
+  },
+  {
+   "name": "cloudscraper",
+   "url": "https://github.com/VeNoMouS/cloudscraper",
+   "kind": "solve Cloudflare JS challenge in plain HTTP",
+   "licence": "MIT",
+   "stars": 6843,
+   "last_commit": "2025-06-10",
+   "installs": false,
+   "install_evidence": "not installed; defeats the challenge instead of being a browser, which is the wrong shape for sites we do not own",
+   "verdict": "REJECT"
+  },
+  {
+   "name": "Theyka/Turnstile-Solver",
+   "url": "https://github.com/Theyka/Turnstile-Solver",
+   "kind": "Turnstile solver built on patchright",
+   "licence": "NOASSERTION (no clear licence file)",
+   "stars": 997,
+   "last_commit": "2026-10-28",
+   "installs": false,
+   "install_evidence": "not installed; licence unreadable, and it is a wrapper around patchright, which we run directly",
+   "verdict": "REJECT"
+  },
+  {
+   "name": "sarperavci/CloudflareBypassForScraping",
+   "url": "https://github.com/sarperavci/CloudflareBypassForScraping",
+   "kind": "Cloudflare bypass scripts",
+   "licence": "MIT",
+   "stars": 2674,
+   "last_commit": "2026-12-10",
+   "installs": false,
+   "install_evidence": "not installed; aimed at other people's sites, our scope is sites we own or may automate",
+   "verdict": "REJECT (scope)"
+  },
+  {
+   "name": "anuashok/ocr-captcha-v3",
+   "url": "https://huggingface.co/anuashok/ocr-captcha-v3",
+   "kind": "TrOCR captcha model (case-aware option)",
+   "licence": "Apache-2.0",
+   "stars": 85232,
+   "last_commit": "2024-11-15",
+   "installs": false,
+   "install_evidence": "not installed; needs torch + transformers + remote code, kept as the case-sensitive fallback only",
+   "verdict": "HOLD"
+  },
+  {
+   "name": "DunnBC22/trocr-base-printed_captcha_ocr",
+   "url": "https://huggingface.co/DunnBC22/trocr-base-printed_captcha_ocr",
+   "kind": "TrOCR captcha model (printed)",
+   "licence": "MIT",
+   "stars": 534,
+   "last_commit": "2026-04-03",
+   "installs": false,
+   "install_evidence": "not installed; same torch stack as above",
+   "verdict": "HOLD"
+  }
+ ],
+ "rejected_prefix_paid": ["CapMonster", "CapSolver", "2Captcha", "Anti-Captcha"],
+ "note": "stars column is GitHub stars, or Hugging Face downloads for hf.co models (marked in `url`). All figures read from the vendor's own API on 2026-12-13, not from memory."
+}

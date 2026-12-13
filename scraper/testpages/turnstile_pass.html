@@ -1,0 +1,20 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Turnstile route test (own page, Cloudflare always-pass test key)</title>
+<h1>Turnstile route test</h1>
+<p id="state">waiting</p>
+<p>Cloudflare publishes these test sitekeys for exactly this purpose
+(developers.cloudflare.com/turnstile/troubleshooting/testing/):</p>
+<ul>
+  <li><code>1x00000000000000000000AA</code> — always passes, any domain</li>
+  <li><code>2x00000000000000000000AB</code> — always blocks, any domain</li>
+</ul>
+<div class="cf-turnstile"
+     data-sitekey="1x00000000000000000000AA"
+     data-callback="onPass"
+     data-error-callback="onErr"></div>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+  function onPass(t) { document.getElementById('state').textContent = 'passed:' + t.length; }
+  function onErr(e)  { document.getElementById('state').textContent = 'error:' + e; }
+</script>

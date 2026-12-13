@@ -1,0 +1,625 @@
+URL: https://github.com/Kaliiiiiiiiii-Vinyzu/patchright
+FETCHED_AT: 2026-12-13T12:36:18-06:00
+METHOD: http
+SHA256: 491f62dd8184b6088306896006a32c7f44410ee42d1e341c85268fc0f88bdf8e
+
+Skip to content
+
+Navigation Menu
+
+Sign in
+
+Products
+
+Platform
+
+GitHubRepository hosting, code review, and collaboration
+
+CopilotAI coding agent for tasks, projects, and automated work
+
+Build & Ship
+
+ActionsCI/CD and automation
+
+Code QualityQuality analysis, fixes, and enforcement
+
+CodespacesCloud development environments
+
+Secure
+
+Code SecurityVulnerability detection and remediation
+
+Secret ProtectionSecret scanning and leak prevention
+
+All Features
+
+Developers
+
+Learn
+
+Documentation
+
+Training
+
+Certifications
+
+Build
+
+Build with Copilot
+
+Customize Copilot
+
+Integrations
+
+Explore
+
+Trending repos
+
+GitHub Sponsors
+
+Developer articles
+
+Changelog
+
+ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.
+
+Businesses
+
+By Stage
+
+Enterprises
+
+Small and medium teams
+
+Startups
+
+Nonprofits
+
+By Industry
+
+Healthcare
+
+Financial services
+
+Manufacturing
+
+Government
+
+See all industries
+
+Evaluate GitHub
+
+Why GitHub
+
+Customer Stories
+
+Business insights
+
+Trust Center
+
+Add-ons
+
+GitHub Advanced SecurityEnterprise-grade code security
+
+Copilot for businessEnterprise-grade AI features
+
+Premium SupportEnterprise-grade 24/7 support
+
+Resources
+
+Learn & Connect
+
+Documentation
+
+Resource center
+
+Blog
+
+Events & webinars
+
+Community Forum
+
+Customer Stories
+
+Integrations
+
+Support
+
+Customer support
+
+Training
+
+GitHub Status
+
+Company
+
+About
+
+Partners
+
+Changelog
+
+GitHub Universe
+
+GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.
+
+Pricing
+
+Search/
+
+Sign in
+Sign up
+Appearance settings
+
+You signed in with another tab or window. Reload to refresh your session.You signed out in another tab or window. Reload to refresh your session.You switched accounts on another tab or window. Reload to refresh your session.Dismiss alert
+
+Kaliiiiiiiiii-Vinyzu
+
+patchright
+
+Repository navigation
+
+Code
+
+Issues3 (3)
+
+Pull requests
+
+Discussions
+
+Actions
+
+Projects
+
+Security and quality
+
+Insights
+
+More items
+
+patchright
+Public
+
+Sponsor
+
+NotificationsYou must be signed in to change notification settings
+
+Fork256 (256)
+
+Star5.4k (5.4k)You must be signed in to star a repository
+
+About
+
+Undetected version of the Playwright testing and automation library.
+
+playwright.dev/
+
+Topics
+
+antidetectautomationbotbotsbottingbrowserchromechromedriverchromiumcloudflarecloudflare-bypassplaywrightstealthundetectableundetectedweb-automationweb-scrapingwebautomationwebdriverwebscraping
+
+Resources
+
+Readme
+
+Apache-2.0 license
+
+Activity
+
+Custom properties
+
+Stars
+
+5.4k stars
+
+Watchers
+
+34 watching
+
+Forks
+
+256 forks
+
+Report repository
+
+main
+
+BranchesTags
+
+Go to file
+
+Code
+Open more actions menu
+
+Latest commit
+
+History
+1,051 Commits
+
+1,051 Commits
+
+Folders and files
+
+Name
+
+Name
+
+Last commit message
+
+Last commit date
+
+.github
+
+.github
+
+driver_patches
+
+driver_patches
+
+patchright-nodejs @ ea0aa52
+
+patchright-nodejs @ ea0aa52
+
+utils
+
+utils
+
+.gitignore
+
+.gitignore
+
+.gitmodules
+
+.gitmodules
+
+LICENSE
+
+LICENSE
+
+README.md
+
+README.md
+
+package-lock.json
+
+package-lock.json
+
+package.json
+
+package.json
+
+patchright.patch
+
+patchright.patch
+
+patchright_driver_patch.ts
+
+patchright_driver_patch.ts
+
+tsconfig.json
+
+tsconfig.json
+
+View all files
+
+Repository files navigation
+
+README
+
+Apache-2.0 license
+
+More items
+
+🎭 Patchright
+
+Patchright is a patched and undetected version of the Playwright Testing and Automation Framework.
+It can be used as a drop-in replacement for Playwright.
+
+Note
+
+This repository serves the Patchright Driver. To use Patchright, check out the Python Package, the NodeJS Package or the community-driven.Net Package
+
+Important
+
+Patchright only patches CHROMIUM based browsers. Firefox and Webkit are not supported.
+
+Sponsors
+
+Want to Sponsor this Project? Contact @vinyzu on Discord!
+
+NodeMaven: Your efficient proxy provider for Web Scraping and Automation with High Quality IPs.
+
+Why NodeMaven?
+
+🎯 ZIP targeting
+
+✅ 99.9% Uptime
+
+🔍 IP Filtering: Proxies are guaranteed to have fraud score <97%
+
+🔰 No KYC required
+
+🎉 Unique free tools: Proxy Bandwidth Checker, Meta Tag Checker, IP Lookup and others!
+
+Special codes for Patchright users:
+
+🔥 PATCHRIGHT35 - 35% off to Mobile and Residential Proxies
+
+🔥 PATCHRIGHT40 - 40% off to ISP (Static) Proxies
+
+🔥🔥 PATCHRIGHT - 2X traffic for Black Friday
+
+Choose quality and stability with NodeMaven.
+Check Nodemaven's new GitHub for more web scraping and automation solutions - https://github.com/nodemaven
+
+Swiftproxy: High-Performance Residential Proxies for Scalable Data Collection
+
+Built for developers who need reliable, anti-detection proxy infrastructure. Swiftproxy delivers stable connections, high success rates, and flexible control for large-scale scraping and automation.
+
+🌍 195+ locations with ethically sourced residential IPs
+
+🔄 Rotating & sticky sessions with precise geo-targeting
+
+⚡ Optimized for anti-ban & high success rate
+
+🔌 HTTP / HTTPS / SOCKS5 support
+
+🧪 Free 500MB trial for testing
+
+💸 Special discount code for Patchright users: PROXY90 - 10%
+
+Best for: Web scraping, automation, multi-accounting, and large-scale data extraction
+
+RapidProxy provides a stable and high-performance proxy network built for large-scale data operations.
+
+RapidProxy delivers:
+
+🌍 90M+ Residential IPs (200+ locations)
+
+🔄 Rotating Residential Proxies — from $0.65/GB (non-expiring traffic)
+
+🧩 Static Residential IPs — $5/IP (30 days, unlimited traffic)
+
+🎯 Precise geo-targeting
+
+⚡ Free Trial Available — test proxy performance risk-free
+
+Built for scraping, automation, and high-performance data workflows.
+
+🔥 Special Offer: Use code RAPID10 to get 10% off
+
+Start fast. Scale globally. Stay stable with RapidProxy.
+
+Sponsored by Scrappey
+
+Getting the browser past detection is one problem. Keeping proxies rotating, fingerprints
+current and sessions alive across a few million requests is a different one. Scrappey
+takes the second problem: one endpoint, solved pages back.
+
+Clearcote — our own patched Chromium, maintained in-house, not a stock build
+
+Several engines behind one endpoint — blocked on one stack, routed to another
+
+Click, type, wait and scroll over the API — a real session, not a fetch proxy
+
+Residential and datacenter proxies included, or bring your own
+
+Per request, no monthly minimum
+
+curl -X POST "https://publisher.scrappey.com/api/v1?key=YOUR_KEY" \
+-H "Content-Type: application/json" \
+-d '{"cmd": "request.get", "url": "https://example.com"}'
+
+Get 10% off with code PATCHRIGHT
+
+Documentation · Discord · Get an API key
+
+Patches
+
+Runtime.enable Leak
+
+This is the biggest Patch Patchright uses. To avoid detection by this leak, patchright avoids using Runtime.enable by executing Javascript in (isolated) ExecutionContexts.
+
+Console.enable Leak
+
+Patchright patches this leak by disabling the Console API all together. This means, console functionality will not work in Patchright. If you really need the console, you might be better off using Javascript loggers, although they also can be easily detected.
+
+Command Flags Leaks
+
+Patchright tweaks the Playwright Default Args to avoid detection by Command Flag Leaks. This (most importantly) affects:
+
+--disable-blink-features=AutomationControlled (added) to avoid navigator.webdriver detection.
+
+--enable-automation (removed) to avoid navigator.webdriver detection.
+
+--disable-popup-blocking (removed) to avoid popup crashing.
+
+--disable-component-update (removed) to avoid detection as a Stealth Driver.
+
+--disable-default-apps (removed) to enable default apps.
+
+--disable-extensions (removed) to enable extensions
+
+General Leaks
+
+Patchright patches some general leaks in the Playwright codebase. This mainly includes poor setups and obvious detection points.
+
+Closed Shadow Roots
+
+Patchright is able to interact with elements in Closed Shadow Roots. Just use normal locators and Patchright will do the rest.
+
+Patchright is now also able to use XPaths in Closed Shadow Roots.
+
+Stealth
+
+With the right setup, Patchright currently is considered undetectable.
+Patchright passes:
+
+Brotector ✅ (with CDP-Patches)
+
+Cloudflare ✅
+
+Kasada ✅
+
+Akamai ✅
+
+Shape/F5 ✅
+
+Bet365 ✅
+
+Datadome ✅
+
+Fingerprint.com ✅
+
+CreepJS ✅
+
+Sannysoft ✅
+
+Incolumitas ✅
+
+IPHey ✅
+
+Browserscan ✅
+
+Pixelscan ✅
+
+Bugs
+
+Even though we have spent a lot of time to make Patchright as stable as possible, bugs may still occur. If you encounter any bugs, please report them in the Issues.
+
+Patchright is now tested against the Playwright Tests after every release. See here
+
+Warning
+
+Patchright passes most, but not all the Playwright tests. Some bugs are considered impossible to solve, some are just not relevant. See the list of bugs and their explanation here.
+
+Based on the Playwright Tests, we concluded that its highly unlikely that you will be affected by these bugs in regular usecases.
+
+Init Script Shenanigans
+
+Explanation
+
+To be able to use InitScripts without Runtime.enable, Patchright uses Playwright Routes to inject JavaScript into HTML requests.
+
+Bugs
+
+Playwright Routes may cause some bugs in other parts of your code. Patchright InitScripts won't cause any bugs that wouldn't be caused by normal Playwright Routes.
+If you want any of these bugs fixed, you'll have to contact the Playwright team.
+
+Leaks
+
+Patchright InitScripts can be detected by Timing Attacks. However, no antibot currently checks for this kind of Timing Attack and they probably won't for a good amount of time.
+We consider them not to be a big risk of detection.
+
+TODO
+
+Implement Option to choose Execution Context (Main/Isolated).
+
+Fix Fixable Bugs.
+
+Implement .patch Updater to easily show Patchright's patches.
+
+Setup Automated Testing on new Release.
+
+Implement Patchright on .NET.
+
+Implement Patchright on Java.
+
+Development
+
+Deployment of new Patchright versions are automatic, but bugs due to Playwright codebase changes may occur. Fixes for these bugs might take a few days to be released.
+
+Support our work
+
+If you choose to support our work, please contact @vinyzu or @steve_abcdef on Discord.
+
+Copyright and License
+
+© Vinyzu
+
+Patchright is licensed Apache 2.0
+
+Some Parts of the Codebase are inspired by Driverless.
+Thanks to Nick Webson for the idea of .patch-File Documentation.
+
+Disclaimer
+
+This repository is provided for educational purposes only.
+
+No warranties are provided regarding accuracy, completeness, or suitability for any purpose. Use at your own risk—the authors and maintainers assume no liability for any damages, legal issues, or warranty breaches resulting from use, modification, or distribution of this code.
+Any misuse or legal violations are the sole responsibility of the user.
+
+Authors
+
+Active Maintainer: Vinyzu
+Co-Maintainer: Kaliiiiiiiiii
+
+About
+
+Undetected version of the Playwright testing and automation library.
+
+playwright.dev/
+
+Topics
+
+antidetectautomationbotbotsbottingbrowserchromechromedriverchromiumcloudflarecloudflare-bypassplaywrightstealthundetectableundetectedweb-automationweb-scrapingwebautomationwebdriverwebscraping
+
+Resources
+
+Readme
+
+Apache-2.0 license
+
+Activity
+
+Custom properties
+
+Stars
+
+5.4k stars
+
+Watchers
+
+34 watching
+
+Forks
+
+256 forks
+
+Report repository
+
+Releases
+
+Sponsor this project
+
+Used by
+
+Contributors
+
+Languages
+
+Footer
+
+© 2026 GitHub, Inc.
+
+Footer navigation
+
+Terms
+
+Privacy
+
+Security
+
+Status
+
+Community
+
+Docs
+
+Contact
+
+Manage cookies
+
+Do not share my personal information
+
+You can’t perform that action at this time.

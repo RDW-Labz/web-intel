@@ -1,0 +1,9 @@
+URL: https://api.github.com/repos/sml2h3/ddddocr/license
+FETCHED_AT: 2026-12-13T12:36:40-06:00
+METHOD: http-json
+SHA256: 36833a3cb13a97bfe1d5e0b50d1a56832bb29e01429aec9e2b33b67b3d9b8070
+
+API JSON, 2484 bytes parsed
+top-level: name(str), path(str), sha(str), size(1091), url(str), html_url(str), git_url(str), download_url(str), type(str), content(str), encoding(str), _links(3), license(5)
+_links: {"self": "https://api.github.com/repos/sml2h3/ddddocr/contents/LICENSE?ref=master", "git": "https://api.github.com/repos/sml2h3/ddddocr/git/blobs/bee727b1778c2a48c2ec8af7448be3de1907ae4f", "html": "https://github.com/sml2h3/ddddocr/blob/master/LICENSE"}
+license: {"key": "mit", "name": "MIT License", "spdx_id": "MIT", "url": "https://api.github.com/licenses/mit", "node_id": "MDc6TGljZW5zZTEz"}

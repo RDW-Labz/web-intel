@@ -1,0 +1,10 @@
+# Free-route engines - all permissive licences, all self-hosted.
+#   uv venv --python 3.14 .venv && uv pip install -r scraper/requirements.txt
+#   .venv/bin/playwright install chromium
+#   .venv/bin/patchright install chromium
+ddddocr==1.6.1            # MIT        image/text captcha OCR (ONNX, CPU)
+onnxruntime==1.32.0       # MIT        runtime ddddocr loads its model with
+pillow==13.0.0            # MIT-CMU    corpus generation
+numpy==2.5.5              # BSD-3      ddddocr dependency
+playwright==1.66.0        # Apache-2.0 real browser, bundled Chromium
+patchright==1.64.4        # Apache-2.0 stealth Chromium, drop-in Playwright API

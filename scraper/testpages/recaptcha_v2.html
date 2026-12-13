@@ -1,0 +1,14 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>reCAPTCHA v2 route test (own page, Google published test key)</title>
+<h1>reCAPTCHA v2 route test</h1>
+<p id="state">waiting</p>
+<p>Google publishes this v2 sitekey for automated testing and it always passes
+(developers.google.com/recaptcha/docs/faq): <code>6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI</code>.
+It shows the "for testing purposes only" banner and no human is needed.</p>
+<div class="g-recaptcha" data-sitekey="6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI"
+     data-callback="onPass"></div>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script>
+  function onPass(t) { document.getElementById('state').textContent = 'passed:' + t.length; }
+</script>

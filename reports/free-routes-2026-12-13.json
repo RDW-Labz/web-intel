@@ -1,0 +1,355 @@
+{
+ "started_at": "2026-12-13T12:34:03-06:00",
+ "finished_at": "2026-12-13T12:35:08-06:00",
+ "host": "Dev5",
+ "python": "3.14.8",
+ "routes": [
+  {
+   "route": "feed-api",
+   "passed": 5,
+   "n": 5,
+   "cases": [
+    {
+     "case": "github org repos",
+     "target": "https://api.github.com/orgs/RDW-Labz/repos",
+     "ok": true,
+     "detail": "http 200, 60206 chars, needle 'full_name' found",
+     "ms": 680
+    },
+    {
+     "case": "github repo",
+     "target": "https://api.github.com/repos/RDW-Labz/web-intel",
+     "ok": true,
+     "detail": "http 200, 6674 chars, needle 'full_name' found",
+     "ms": 329
+    },
+    {
+     "case": "hf model api",
+     "target": "https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+     "ok": true,
+     "detail": "http 200, 18934 chars, needle 'modelId' found",
+     "ms": 124
+    },
+    {
+     "case": "openrouter models",
+     "target": "https://openrouter.ai/api/v1/models",
+     "ok": true,
+     "detail": "http 200, 928219 chars, needle 'data' found",
+     "ms": 181
+    },
+    {
+     "case": "own sitemap",
+     "target": "https://nanospatial.ai/sitemap.xml",
+     "ok": true,
+     "detail": "http 200, 755 chars, needle '<urlset' found",
+     "ms": 242
+    }
+   ]
+  },
+  {
+   "route": "plain-http",
+   "passed": 3,
+   "n": 3,
+   "cases": [
+    {
+     "case": "cluerholdings.com",
+     "target": "https://cluerholdings.com/",
+     "ok": true,
+     "detail": "http 200, 655 chars, robots=ALLOW / (group *), challenge=none",
+     "ms": 422
+    },
+    {
+     "case": "nanospatial.ai",
+     "target": "https://nanospatial.ai/",
+     "ok": true,
+     "detail": "http 200, 1703 chars, robots=ALLOW / (group *), challenge=none",
+     "ms": 321
+    },
+    {
+     "case": "game.cluerholdings.com",
+     "target": "https://game.cluerholdings.com/",
+     "ok": true,
+     "detail": "http 200, 3389 chars, robots=ALLOW / (group *), challenge=none",
+     "ms": 520
+    }
+   ]
+  },
+  {
+   "route": "robots-guard",
+   "passed": 2,
+   "n": 2,
+   "cases": [
+    {
+     "case": "woot category disallowed",
+     "target": "https://www.woot.com/tools/",
+     "ok": true,
+     "detail": "robots says allowed=False rule=DISALLOW /tools/ (group *) note=DISALLOW /tools/ (group *)",
+     "ms": 145
+    },
+    {
+     "case": "tweenloft no-crawl",
+     "target": "https://tweenloft.com/",
+     "ok": true,
+     "detail": "robots says allowed=False rule=DISALLOW / (group *) note=DISALLOW / (group *)",
+     "ms": 299
+    }
+   ]
+  },
+  {
+   "route": "render-js",
+   "passed": 2,
+   "n": 2,
+   "cases": [
+    {
+     "case": "openrouter JS shell [chromium]",
+     "target": "https://openrouter.ai/models",
+     "ok": true,
+     "detail": "http 200, 8915 chars (min 2000), challenge=none",
+     "ms": 1240
+    },
+    {
+     "case": "own site render [chromium]",
+     "target": "https://nanospatial.ai/",
+     "ok": true,
+     "detail": "http 200, 5346 chars (min 200), challenge=none",
+     "ms": 1683
+    }
+   ]
+  },
+  {
+   "route": "image-ocr",
+   "passed": 24,
+   "n": 24,
+   "cases": [
+    {
+     "case": "img/001.png",
+     "target": "UYU87",
+     "ok": true,
+     "detail": "read='uyu87' want='UYU87' ci-match",
+     "ms": 133
+    },
+    {
+     "case": "img/002.png",
+     "target": "DUTN5",
+     "ok": true,
+     "detail": "read='DUTN5' want='DUTN5' ci-match (strict ok)",
+     "ms": 1
+    },
+    {
+     "case": "img/003.png",
+     "target": "NJJBY",
+     "ok": true,
+     "detail": "read='NJJBy' want='NJJBY' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/004.png",
+     "target": "AYEXY",
+     "ok": true,
+     "detail": "read='AYExy' want='AYEXY' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/005.png",
+     "target": "P3PZR",
+     "ok": true,
+     "detail": "read='P3PzR' want='P3PZR' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/006.png",
+     "target": "JXV7S",
+     "ok": true,
+     "detail": "read='JXv7s' want='JXV7S' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/007.png",
+     "target": "ABYGS",
+     "ok": true,
+     "detail": "read='abygs' want='ABYGS' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/008.png",
+     "target": "CD2AT",
+     "ok": true,
+     "detail": "read='CD2At' want='CD2AT' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/009.png",
+     "target": "MQDLK",
+     "ok": true,
+     "detail": "read='MqDLk' want='MQDLK' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/010.png",
+     "target": "8BFZB",
+     "ok": true,
+     "detail": "read='8Bfzb' want='8BFZB' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/011.png",
+     "target": "T9C4V",
+     "ok": true,
+     "detail": "read='T9c4v' want='T9C4V' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/012.png",
+     "target": "JNH8L",
+     "ok": true,
+     "detail": "read='JNH8L' want='JNH8L' ci-match (strict ok)",
+     "ms": 1
+    },
+    {
+     "case": "img/013.png",
+     "target": "GMCNY",
+     "ok": true,
+     "detail": "read='GMcNy' want='GMCNY' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/014.png",
+     "target": "WD6WH",
+     "ok": true,
+     "detail": "read='wD6wh' want='WD6WH' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/015.png",
+     "target": "CVCBS",
+     "ok": true,
+     "detail": "read='cvcBs' want='CVCBS' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/016.png",
+     "target": "Z3LPV",
+     "ok": true,
+     "detail": "read='z3Lpv' want='Z3LPV' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/017.png",
+     "target": "4XHTZ",
+     "ok": true,
+     "detail": "read='4XHTz' want='4XHTZ' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/018.png",
+     "target": "EJL5E",
+     "ok": true,
+     "detail": "read='EJL5E' want='EJL5E' ci-match (strict ok)",
+     "ms": 1
+    },
+    {
+     "case": "img/019.png",
+     "target": "ZE8C9",
+     "ok": true,
+     "detail": "read='zE8c9' want='ZE8C9' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/020.png",
+     "target": "CWYF7",
+     "ok": true,
+     "detail": "read='cwYF7' want='CWYF7' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/021.png",
+     "target": "VSKEZ",
+     "ok": true,
+     "detail": "read='VSKEz' want='VSKEZ' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/022.png",
+     "target": "JDWYZ",
+     "ok": true,
+     "detail": "read='JDwyz' want='JDWYZ' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/023.png",
+     "target": "DPFA8",
+     "ok": true,
+     "detail": "read='DPfa8' want='DPFA8' ci-match",
+     "ms": 1
+    },
+    {
+     "case": "img/024.png",
+     "target": "FM6HL",
+     "ok": true,
+     "detail": "read='FM6hL' want='FM6HL' ci-match",
+     "ms": 1
+    }
+   ]
+  },
+  {
+   "route": "widgets-chromium",
+   "passed": 3,
+   "n": 3,
+   "cases": [
+    {
+     "case": "turnstile always-pass key [chromium]",
+     "target": "http://127.0.0.1:34573/turnstile_pass.html",
+     "ok": true,
+     "detail": "token=yes (len 21), clicked=False, waited 0.0s, page challenge=['turnstile']",
+     "ms": 6037
+    },
+    {
+     "case": "turnstile always-block key [chromium]",
+     "target": "http://127.0.0.1:34573/turnstile_fail.html",
+     "ok": true,
+     "detail": "token=no (len 0), clicked=True, waited 15s, page challenge=['turnstile'] - a token here would be a false pass",
+     "ms": 21154
+    },
+    {
+     "case": "recaptcha v2 test key [chromium]",
+     "target": "http://127.0.0.1:34573/recaptcha_v2.html",
+     "ok": true,
+     "detail": "token=yes (len 1721), clicked=True, waited 0.5s, page challenge=['recaptcha']",
+     "ms": 1450
+    }
+   ]
+  },
+  {
+   "route": "widgets-patchright",
+   "passed": 3,
+   "n": 3,
+   "cases": [
+    {
+     "case": "turnstile always-pass key [patchright]",
+     "target": "http://127.0.0.1:46027/turnstile_pass.html",
+     "ok": true,
+     "detail": "token=yes (len 21), clicked=False, waited 0.0s, page challenge=['turnstile']",
+     "ms": 6051
+    },
+    {
+     "case": "turnstile always-block key [patchright]",
+     "target": "http://127.0.0.1:46027/turnstile_fail.html",
+     "ok": true,
+     "detail": "token=no (len 0), clicked=True, waited 15s, page challenge=['turnstile'] - a token here would be a false pass",
+     "ms": 21212
+    },
+    {
+     "case": "recaptcha v2 test key [patchright]",
+     "target": "http://127.0.0.1:46027/recaptcha_v2.html",
+     "ok": true,
+     "detail": "token=yes (len 1721), clicked=True, waited 0.5s, page challenge=['recaptcha']",
+     "ms": 1412
+    }
+   ]
+  }
+ ],
+ "total": {
+  "passed": 42,
+  "n": 42
+ }
+}

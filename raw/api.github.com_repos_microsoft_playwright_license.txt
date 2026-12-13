@@ -1,0 +1,9 @@
+URL: https://api.github.com/repos/microsoft/playwright/license
+FETCHED_AT: 2026-12-13T12:36:45-06:00
+METHOD: http-json
+SHA256: 830935ea18d45d6a8fd435abc052a3c63e4e3a73639a6a78e52e417ae5e03c5c
+
+API JSON, 17023 bytes parsed
+top-level: name(str), path(str), sha(str), size(11601), url(str), html_url(str), git_url(str), download_url(str), type(str), content(str), encoding(str), _links(3), license(5)
+_links: {"self": "https://api.github.com/repos/microsoft/playwright/contents/LICENSE?ref=main", "git": "https://api.github.com/repos/microsoft/playwright/git/blobs/df112373eb2e23e459bf93ec412be1764dc5a38b", "html": "https://github.com/microsoft/playwright/blob/main/LICENSE"}
+license: {"key": "apache-2.0", "name": "Apache License 2.0", "spdx_id": "Apache-2.0", "url": "https://api.github.com/licenses/apache-2.0", "node_id": "MDc6TGljZW5zZTI="}

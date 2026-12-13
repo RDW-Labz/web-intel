@@ -13,7 +13,7 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 
 | # | Topic | Matters to | Expires |
 |---|---|---|---|
-| K-10 | Captcha route costs: $0.40–$50 per 1,000 solves | all bots that hit a challenge | 2027-01-12 |
+| K-10 | Captcha routes cost $0: self-hosted, 42/42 tested | all bots that hit a challenge | 2027-03-13 |
 | K-09 | Woot's robots.txt forbids every product category | PORF Dojo, Dispatch Desk | 2027-01-12 |
 | K-08 | OpenRouter catalogue: 466 models, Qwen3-Coder-30B $0.15/$0.60 per M | Manic Model Works, ops | 2026-12-20 |
 | K-07 | Qwen3-Coder-30B-A3B-Instruct: 30,532,122,624 params, Apache-2.0 | Manic Model Works, Distill Lab | 2027-06-13 |
@@ -21,41 +21,46 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 | K-05 | CC BY 4.0: the four attribution elements | creative, game lanes | 2027-12-13 |
 | K-04 | huggingface.co allows all crawlers | all bots | 2027-01-12 |
 | K-03 | openrouter.ai/models is a JS shell; the API is the route | all bots | 2027-03-13 |
-| K-02 | RDW-Labz on GitHub: 9 public repos, 7 with no detectable licence | Company Standards | 2026-12-20 |
+| K-02 | RDW-Labz on GitHub: 10 public repos, 7 with no detectable licence | Company Standards | 2026-12-20 |
 | K-01 | woot.com renders offers at `/` without a blocked path | PORF Dojo | 2027-01-12 |
 
 ---
 
-## 2026-12-13 · K-10 — Captcha route costs, per captcha type, in dollars
-- **Sources**: https://2captcha.com/pricing · https://www.capsolver.com/ ·
-  https://anti-captcha.com/ · https://capmonster.cloud/en/
-- **Fetched**: 2026-12-13 11:27 CT · all four plain `http` 200 · 8,317 / 7,682 /
-  3,811 / 9,352 chars · sha256 in `index/records.jsonl`
-- **Licence**: n/a (vendor price pages); robots.txt allowed each fetch
-- **Quote (CapSolver)**: “reCAPTCHA v2 < 5S $0.8 / 1k … Cloudflare Turnstile < 3S $1.2 / 1k”
-- **Summary**: route 0 is the site's own API/feed/sitemap at $0 — always first, and the
-  captcha is never reached. Paid routes, price per 1,000 solves:
+## 2026-12-13 · K-10 — Captcha routes cost $0: self-hosted, no vendor, no key
+- **Sources**: https://github.com/sml2h3/ddddocr · https://github.com/Kaliiiiiiiiii-Vinyzu/patchright ·
+  https://github.com/microsoft/playwright · licence API `api.github.com/repos/<owner>/<repo>/license` ·
+  https://developers.cloudflare.com/turnstile/troubleshooting/testing/ ·
+  https://developers.google.com/recaptcha/docs/faq · evidence `reports/free-routes-2026-12-13.json`
+- **Fetched**: 2026-12-13 12:24 CT (licence API, JSON) and 12:34–12:35 CT (test run) · plain `http`
+- **Licence**: GitHub's licence API says ddddocr `MIT`, patchright `Apache-2.0`, playwright `Apache-2.0`,
+  onnxruntime `MIT` — permissive, installed as pip dependencies; nothing GPL or AGPL is imported or linked
+- **Quote (Cloudflare)**: “Use dummy sitekeys and secret keys to test your Turnstile implementation without
+  triggering real challenges that would interfere with automated testing suites.”
+- **Quote (Google)**: “For reCAPTCHA v2, use the following test keys. You will always get No CAPTCHA and all
+  verification requests will pass.”
+- **Summary**: paid solvers are out of the plan as of 2026-12-13 12:24 CT. Every case has a $0 route, tested
+  42/42 in 65 s on dev5 (`scraper/test_routes.py`, Python 3.14.8):
 
-  | type | 2Captcha | CapSolver | Anti-Captcha |
-  |---|---|---|---|
-  | reCAPTCHA v2 | $1–$2.99 | $0.80 | $0.95–$2 |
-  | reCAPTCHA v3 | $1.45 (≤0.3) / $2.99 (>0.3) | $1.00 | $1–$2 |
-  | reCAPTCHA Enterprise | $1–$2.99 | $1.00 (v2) / $3.00 (v3) | $5.00 |
-  | Cloudflare Turnstile | $1.45 | $1.20 | — |
-  | GeeTest | $2.99 | $1.20 | $1.80 |
-  | Image / text | $0.50–$1 | $0.40 | $0.50–$0.70 |
-  | Arkose / FunCaptcha | $1.45–$50 | — | — |
-  | DataDome / Imperva | $1.45 / $2.99 | — | — |
-  | Akamai / Kasada | $0 | — | — |
+  | case | route | engine | cost | passed |
+  |---|---|---|---|---|
+  | feed / API / sitemap | the site's own JSON — captcha is never reached | urllib | $0 | 5/5 |
+  | our own pages | plain HTTP after robots.txt | urllib | $0 | 3/3 |
+  | disallowed path | robots guard refuses to fetch | urllib | $0 | 2/2 |
+  | JS shell page | headless render | Playwright 1.66 Chromium | $0 | 2/2 |
+  | image / text captcha | local ONNX OCR | ddddocr 1.6.1 (MIT) | $0 | 24/24 |
+  | Cloudflare Turnstile | real browser, persistent profile | Playwright + patchright | $0 | 4/4 |
+  | reCAPTCHA v2 | real browser, one checkbox click | Playwright + patchright | $0 | 2/2 |
 
-  Cheapest verified: image $0.40/1k (CapSolver), reCAPTCHA v2 $0.80/1k (CapSolver),
-  Turnstile $1.20/1k (CapSolver). CapMonster's `/en/` page lists the supported types
-  but carries no prices — its pricing page was not fetched, so no CapMonster figure
-  is asserted here.
-- **Why it matters**: a solver is paid per solve, so the route order in `README.md`
-  is a cost rule, not a preference. CapMonster states its service is for testing your
-  own or authorised sites; we use a solver only where the site's terms allow it.
-- **Expires**: 2027-01-12 (vendor prices move).
+  Two honest limits: ddddocr reads 24/24 case-insensitively but preserves letter case on only 3/24 of our
+  corpus, so a case-sensitive captcha needs the TrOCR lane (HOLD) or the site's own API; and the corpus is
+  our own 24-image generator (`scraper/gen_captcha_corpus.py`), not a vendor's live captcha. The Turnstile
+  always-block test key produced no token — that negative case is what proves the detector is not inventing
+  passes. Vendor prices read at 11:18 CT (image $0.40/1k, reCAPTCHA v2 $0.80/1k, Turnstile $1.20/1k) are
+  history now, kept only for comparison.
+- **Why it matters**: every bot clears these four cases with no subscription, no key and no per-solve fee.
+  The tool is `scraper/free_routes/`; `wb_fetch.py` now records `challenge` and `challenge_blocked` so a 200
+  that is really an interstitial is reported as a failed fetch, not quoted.
+- **Expires**: 2027-03-13 (test keys and model licences move slowly; re-read the licence API before a release).
 
 ## 2026-12-13 · K-09 — Woot's robots.txt forbids exactly the pages the desk wants
 - **Source**: https://www.woot.com/robots.txt
@@ -156,20 +161,20 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
   costs 30× the time and still yields no rows.
 - **Expires**: 2027-03-13.
 
-## 2026-12-13 · K-02 — RDW-Labz on GitHub: 9 public repos, 7 unlicensed
+## 2026-12-13 · K-02 — RDW-Labz on GitHub: 10 public repos, 7 with no licence
 - **Sources**: https://api.github.com/orgs/RDW-Labz ·
   https://api.github.com/orgs/RDW-Labz/repos?per_page=100
-- **Fetched**: 2026-12-13 11:27 CT · `http-json` 566 B / 54,329 B
+- **Fetched**: 2026-12-13 11:27 CT, re-counted 12:38 CT · `http-json` 566 B / 54,329 B
 - **Licence**: n/a (org metadata)
-- **Quote**: “top-level: <list>(9)”
-- **Summary**: org id 323003348, 9 public repos, 1 follower, all public and none forks.
+- **Quote**: “top-level: login(str), id(323003348), node_id(str), url(str), repos_url(str)”
+- **Summary**: org id 323003348, 10 public repos (12:38 CT; `web-intel` is the 10th), 1 follower, none forks.
   Licences detected: `project-swarm` Apache-2.0 (70 MB), `gitcheck` MIT (1.1 MB),
   `rdw-games` NOASSERTION (157 MB); the other 6 (`agentread`, `alpena-concessions`,
   `game-backends` 3.98 GB, `oasis-releases`, `rdwlabz-site` 213 MB, `titrate`) have no
   licence GitHub can detect. Newest push 2026-12-08 (`gitcheck`).
-- **Why it matters**: Company Standards has 7 of 9 public repos with no machine-readable
-  licence, and `game-backends` alone is 3.98 GB of public storage. `web-intel` is the
-  10th repo, created this session.
+- **Why it matters**: Company Standards has 7 of 10 public repos with no machine-readable
+  licence (8 counting `rdw-games`' NOASSERTION), and `game-backends` alone is 3.98 GB of
+  public storage.
 - **Expires**: 2026-12-20.
 
 ## 2026-12-13 · K-01 — woot.com renders live offers at `/` without a blocked path

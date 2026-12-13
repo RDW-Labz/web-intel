@@ -1,0 +1,105 @@
+{
+ "generator": "scraper/gen_captcha_corpus.py",
+ "seed": 20261213,
+ "len": 5,
+ "charset": "ABCDEFGHJKLMNPQRSTUVWXYZ23456789",
+ "count": 24,
+ "items": [
+  {
+   "file": "img/001.png",
+   "text": "UYU87"
+  },
+  {
+   "file": "img/002.png",
+   "text": "DUTN5"
+  },
+  {
+   "file": "img/003.png",
+   "text": "NJJBY"
+  },
+  {
+   "file": "img/004.png",
+   "text": "AYEXY"
+  },
+  {
+   "file": "img/005.png",
+   "text": "P3PZR"
+  },
+  {
+   "file": "img/006.png",
+   "text": "JXV7S"
+  },
+  {
+   "file": "img/007.png",
+   "text": "ABYGS"
+  },
+  {
+   "file": "img/008.png",
+   "text": "CD2AT"
+  },
+  {
+   "file": "img/009.png",
+   "text": "MQDLK"
+  },
+  {
+   "file": "img/010.png",
+   "text": "8BFZB"
+  },
+  {
+   "file": "img/011.png",
+   "text": "T9C4V"
+  },
+  {
+   "file": "img/012.png",
+   "text": "JNH8L"
+  },
+  {
+   "file": "img/013.png",
+   "text": "GMCNY"
+  },
+  {
+   "file": "img/014.png",
+   "text": "WD6WH"
+  },
+  {
+   "file": "img/015.png",
+   "text": "CVCBS"
+  },
+  {
+   "file": "img/016.png",
+   "text": "Z3LPV"
+  },
+  {
+   "file": "img/017.png",
+   "text": "4XHTZ"
+  },
+  {
+   "file": "img/018.png",
+   "text": "EJL5E"
+  },
+  {
+   "file": "img/019.png",
+   "text": "ZE8C9"
+  },
+  {
+   "file": "img/020.png",
+   "text": "CWYF7"
+  },
+  {
+   "file": "img/021.png",
+   "text": "VSKEZ"
+  },
+  {
+   "file": "img/022.png",
+   "text": "JDWYZ"
+  },
+  {
+   "file": "img/023.png",
+   "text": "DPFA8"
+  },
+  {
+   "file": "img/024.png",
+   "text": "FM6HL"
+  }
+ ]
+}
