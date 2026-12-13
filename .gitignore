@@ -1,0 +1,6 @@
+# never commit page HTML or machine noise
+*.html
+*.har
+__pycache__/
+*.pyc
+.venv/

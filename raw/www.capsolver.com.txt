@@ -1,0 +1,417 @@
+URL: https://www.capsolver.com/
+FETCHED_AT: 2026-12-13T11:18:49-06:00
+METHOD: http
+SHA256: 88dcc72ec9044bc17170cdc732f116b0883ce44c8839720e858b8b1454ed1e7d
+
+BlackFriday
+Black Friday
+
++10% extra credits
+NOV 26–30, 2026 · UTC
+
+CodeCopiedBF10Apply at checkout
+
+Ends in
+
+00Days:00Hrs:00Min:00Sec
+
+Top up now
+
+Halloween treat.8% extra credits.
+HALLOWEEN8OCT 28 – NOV 1 · UTCTop up
+
+🎉NEWCapSolver for AI agents-MCP, agent tools, and SDK integrations
+Explore Agent Automation
+
+Products
+
+Agent Automation
+
+Integrations
+
+Resources
+
+Documentation
+
+Pricing
+
+Start Now
+
+Enterprise-grade CAPTCHA Solver
+
+The Best AI-Based CAPTCHA Solver for Web Scraping & Data Extraction
+
+Our CAPTCHA solving API enables secure and scalable collection of publicly available web data
+
+for automation workflows.
+
+Start NowRead API Docs
+
+Trusted by
+
+G24.8
+
+Trustpilot4.7
+
+Product Hunt4.9
+
+SaaSHub4.9
+
+Solutions for Web Data
+
+& Automation Workflows
+
+Enterprise-grade CAPTCHA solver designed for your specific use case
+
+Web Scraping
+
+Build reliable web scraping pipelines with seamless CAPTCHA management and high success rates.
+
+Data Extraction
+
+Automate structured data extraction from dynamic public websites with AI-based CAPTCHA solving and browser automation.
+
+Test Automation & RPA Integration
+
+Seamlessly integrate CapSolver into Selenium, Playwright, and Puppeteer workflows to power automated testing and RPA at scale.
+
+Use Cases for Web Data & Automation Workflows
+
+CapSolver enables stable, scalable workflows with intelligent CAPTCHA handling across scraping, data extraction, automation, and testing environments.
+
+Web Testing & QA Automation
+
+Social Media Monitoring
+
+Continuous Data Collection
+
+Competitive & Market Research
+
+SEO & SERP Data
+
+E-commerce Pricing & Tracking
+
+Public Data Monitoring
+
+Brand Protection & Ad Verification
+
+One CAPTCHA solving platform. Three ways to connect.
+
+Add CapSolver to AI agents, browser automation, or applications through APIs and SDKs.
+
+AGENTS
+01
+
+AI agent automation
+NEW
+
+Give AI agents the ability to solve CAPTCHAs through framework tools, browser actions, or the Model Context Protocol.
+
+MCPBrowser UseLangChainOpenAI SDKPlaywright
+
+BROWSER
+02
+
+Browser automation
+
+Connect CapSolver to your automation stack and keep workflows running the moment a challenge appears.
+
+SeleniumPuppeteern8nExtensionPlaywright
+
+API
+03
+
+API & CAPTCHA services
+
+Call CapSolver directly from your application with a lightweight REST API and first-party SDKs.
+
+reCAPTCHA v2v3AWS WAFTurnstileCloudflareImageToText
+
+How to Solve
+
+Integration options tailored to your automation and data workflows
+
+Use CapSolver API
+
+Popular CAPTCHAs supported. Easily integrate CapSolver into your infrastructure with multi-language SDKs and ready-to-use examples.
+
+Simple REST API
+
+SDKs for Python / Node.js and more
+
+Compatible with Selenium, Playwright, Puppeteer
+
+High concurrency support
+
+Read API Docs
+
+Use CapSolver Extension
+
+Our browser extension automatically solves a wide range of CAPTCHA challenges, from image recognition to token-based systems. Ideal for manual browsing and semi-automated workflows.
+
+One-click installation
+
+Automatic CAPTCHA detection
+
+Supports Chrome & Firefox
+
+No coding required
+
+Get Extension
+
+Enterprise-Grade
+
+CAPTCHA Solver
+
+Built for teams that need reliability, security, and scale. Get dedicated support and customized solutions for your enterprise needs.
+
+Contact Sales
+
+Compliance & Security
+
+Enterprise-grade security aligned with industry best practices
+
+Customized Service
+
+Tailored solutions to meet your specific requirements
+
+Dedicated Support
+
+24/7 priority support with dedicated account managers
+
+High-volume Processing
+
+Scale to millions of requests with guaranteed uptime
+
+Scale Your Web Scraping & Data Workflows with Confidence
+
+Trusted by thousands of teams to support consistent automation and data operations.
+
+Get StartedRead API Docs
+
+Web Scraping & CAPTCHA Insights
+
+Best practices for reliable CAPTCHA management and web data operations.
+
+View More
+
+About CapSolverApr 20, 2026
+
+The Evolution of Automation Infrastructure: How CapSolver's Strategic Upgrade Empowers Data-Driven Businesses
+
+CapSolver evolves into a core automation layer with improved UI, integrations, and enterprise-grade data capabilities.
+
+View Insights
+
+The Other CaptchaFeb 27, 2025
+
+Why do I keep getting asked to verify I'm not a robot?
+
+Learn why Google prompts you to verify you're not a robot and explore solutions like using CapSolver’s API to solve CAPTCHA challenges efficiently.
+
+View Insights
+
+reCAPTCHAMay 11, 2023
+
+How to Solve reCAPTCHA v3 and Get a Human Like (>0.7–0.9)
+
+Learn to solve reCaptcha v3 effectively with Capsolver. This guide covers everything from setup to solving captchas, ensuring high scores and smooth web navigation
+
+View Insights
+
+Feb 20, 2025
+
+Why Websites Think You Are a Bot: Diagnose the Right Cause
+
+Find why websites think you are a bot. Separate browser problems, rate limits and access decisions, then follow a focused checklist for users and authorized QA.
+
+View Insights
+
+ExtensionOct 31, 2023
+
+How to identify any captcha and their parameters
+
+Master CAPTCHA detection with Capsolver: This guide covers identifying parameters for reCaptcha, making it simpler to solve them effectively.
+
+View Insights
+
+CloudflareJan 19, 2026
+
+How to Pass Cloudflare Verifying You Are Human Without Getting Stuck
+
+Stuck on "verifying you are human" or "Cloudflare Challenge"? Learn the common causes and discover the technical solutions for automated systems to pass the verification every time.
+
+View Insights
+
+Compliance &
+
+Privacy Hub
+
+Promoting responsible and compliant use of our platform.
+
+At our core, we champion the ethical use of technology to advance human welfare and stand resolutely against unlawful practices and the improper use of our solutions. We advocate for the responsible aggregation of publicly accessible data to enrich human existence, while vehemently denouncing the illicit harvesting of sensitive data without proper consent.
+
+Should you encounter any individual exploiting our platforms, we urge you to report such misconduct. To bolster trust and empower our users with greater autonomy and knowledge, we have introduced a specialized Privacy Hub, designed to equip individuals with enhanced tools and insights into their data rights.
+
+CapSolver
+
+© 2026 CapSolver. All rights reserved.
+
+CONTACT US
+
+lola@capsolver.com
+
+Products
+
+CAPTCHA Coverage
+
+reCAPTCHA v2
+
+reCAPTCHA v3
+
+Cloudflare Turnstile
+
+Cloudflare Challenge
+
+AWS WAF
+
+Browser Extension
+
+Solutions
+
+Solutions overview
+
+AI Agent Platforms
+
+Data Teams
+
+Enterprise RPA / QA
+
+Agent Automation
+
+Overview
+
+MCP Server
+
+Browser Use
+
+LangChain
+
+OpenAI Agents SDK
+
+Playwright for agents
+
+Integrations
+
+Selenium
+
+Playwright
+
+Puppeteer
+
+n8n
+
+All integration guides
+
+Resources
+
+Documentation
+
+API Reference
+
+Troubleshooting
+
+Blog
+
+FAQs
+
+Glossary
+
+Service status
+
+Referral program
+
+Partners
+
+Legal
+
+Terms & Conditions
+
+Privacy Policy
+
+Refund Policy
+
+Don't Sell My Info
+
+Pricing
+
+Check our popular packages — save up to 50% compared to pay per use!
+
+We offer both pay-per-use and package options.Package Market
+
+[ High success rate ][ Scales with your concurrency ][ Fast response ]
+
+Solutions
+
+Speed
+
+Pricing
+
+reCAPTCHA v2
+
+< 5S
+$0.8 / 1k
+
+$0.4/1000 images
+
+Price for image recognitionAdd to Chrome now !
+
+reCAPTCHA v3
+Please contact us if you can't get a higher score of 0.7 or 0.9
+< 3S
+$1.0 / 1k
+
+reCAPTCHA v2 Enterprise
+
+< 3S
+$1.0 / 1k
+
+$0.4/1000 images
+
+Price for image recognitionAdd to Chrome now !
+
+reCAPTCHA v3 Enterprise
+
+< 3S
+$3.0 / 1k
+
+AWS WAF
+
+< 3S
+$2.0 / 1k
+
+Geetest v3 / v4
+
+< 5S
+$1.2 / 1k
+
+ImageToText
+
+< 1S
+$0.4 / 1k
+
+Cloudflare Turnstile
+
+< 3S
+$1.2 / 1k
+
+Cloudflare Challenge
+
+< 10S
+$1.2 / 1k
+
+Compare All Plans
+
+Need a more tailored plan? Contact us for a customized package.
+
+Customize Service

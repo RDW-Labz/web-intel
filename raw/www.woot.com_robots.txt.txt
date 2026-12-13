@@ -1,0 +1,20 @@
+URL: https://www.woot.com/robots.txt
+FETCHED_AT: 2026-12-13T11:18:41-06:00
+METHOD: http
+SHA256: 0e0aa242e6416800df0a7246e38518203f42658b73cfb0891f5fff9524e4dec5
+
+User-agent: *
+
+Disallow: /accessories/
+Disallow: /account/
+Disallow: /computers/
+Disallow: /electronics/
+Disallow: /home/
+Disallow: /kids/
+Disallow: /sellout/
+Disallow: /shirt/
+Disallow: /sport/
+Disallow: /tech/
+Disallow: /tools/
+Disallow: /wine/
+Sitemap: https://www.woot.com/sitemap.xml

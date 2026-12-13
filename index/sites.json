@@ -1,0 +1,165 @@
+{
+ "2captcha.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 1,
+  "first_seen": "2026-12-13T11:18:46-06:00",
+  "last_seen": "2026-12-13T11:18:46-06:00",
+  "methods": {
+   "http": 1
+  },
+  "ok": 1,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:46-06:00",
+   "rule": null
+  }
+ },
+ "anti-captcha.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 1,
+  "first_seen": "2026-12-13T11:18:48-06:00",
+  "last_seen": "2026-12-13T11:18:48-06:00",
+  "methods": {
+   "http": 1
+  },
+  "ok": 1,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:48-06:00",
+   "rule": null
+  }
+ },
+ "api.github.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 3,
+  "first_seen": "2026-12-13T11:18:13-06:00",
+  "last_seen": "2026-12-13T11:18:45-06:00",
+  "methods": {
+   "http-json": 3
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:45-06:00",
+   "rule": null
+  }
+ },
+ "capmonster.cloud": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 1,
+  "first_seen": "2026-12-13T11:18:51-06:00",
+  "last_seen": "2026-12-13T11:18:51-06:00",
+  "methods": {
+   "http": 1
+  },
+  "ok": 1,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:51-06:00",
+   "rule": null
+  }
+ },
+ "creativecommons.org": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 2,
+  "first_seen": "2026-12-13T11:18:07-06:00",
+  "last_seen": "2026-12-13T11:18:38-06:00",
+  "methods": {
+   "http": 2
+  },
+  "ok": 2,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:38-06:00",
+   "rule": null
+  }
+ },
+ "huggingface.co": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 6,
+  "first_seen": "2026-12-13T11:18:04-06:00",
+  "last_seen": "2026-12-13T11:18:39-06:00",
+  "methods": {
+   "http": 4,
+   "http-json": 2
+  },
+  "ok": 6,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:39-06:00",
+   "rule": "ALLOW / (group *)"
+  }
+ },
+ "openrouter.ai": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 3,
+  "first_seen": "2026-12-13T11:18:11-06:00",
+  "last_seen": "2026-12-13T11:19:09-06:00",
+  "methods": {
+   "http-json": 2,
+   "playwright-render(12000ms)": 1
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:19:09-06:00",
+   "rule": "ALLOW / (group *)"
+  }
+ },
+ "www.apache.org": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 3,
+  "first_seen": "2026-12-13T11:18:06-06:00",
+  "last_seen": "2026-12-13T11:20:43-06:00",
+  "methods": {
+   "http": 3
+  },
+  "ok": 3,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:20:43-06:00",
+   "rule": null
+  }
+ },
+ "www.capsolver.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 1,
+  "first_seen": "2026-12-13T11:18:49-06:00",
+  "last_seen": "2026-12-13T11:18:49-06:00",
+  "methods": {
+   "http": 1
+  },
+  "ok": 1,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:49-06:00",
+   "rule": "ALLOW / (group *)"
+  }
+ },
+ "www.woot.com": {
+  "failed": 0,
+  "failures": [],
+  "fetches": 4,
+  "first_seen": "2026-12-13T11:18:10-06:00",
+  "last_seen": "2026-12-13T11:18:54-06:00",
+  "methods": {
+   "http": 2,
+   "playwright-render(12000ms)": 2
+  },
+  "ok": 4,
+  "robots": {
+   "allowed": true,
+   "checked_at": "2026-12-13T11:18:54-06:00",
+   "rule": null
+  }
+ }
+}

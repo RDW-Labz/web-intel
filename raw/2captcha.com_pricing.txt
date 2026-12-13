@@ -1,0 +1,856 @@
+URL: https://2captcha.com/pricing
+FETCHED_AT: 2026-12-13T11:18:46-06:00
+METHOD: http
+SHA256: 2aaf2d89ee3c43f0003492bbc90f1373dda21c60ebe9b34390ce0cff6ef195fc
+
+To home page
+
+Captcha solver
+
+Popular captchas
+
+reCAPTCHA v2
+
+reCAPTCHA v2 Callback
+
+reCAPTCHA v2 Invisible
+
+Image Captcha
+
+Cloudflare Turnstile
+
+reCAPTCHA v3
+
+reCAPTCHA Enterprise
+
+Arkose Labs (FunCaptcha)
+
+Amazon captcha
+
+ALTCHA
+
+Friendly captcha
+
+Tencent (TenDI)
+
+Other captchasClose captcha menu
+
+Cutcaptcha
+
+DataDome
+
+MTCaptcha
+
+GeeTest
+
+CaptchaFox
+
+Prosopo Procaptcha
+
+Audio captcha
+
+atbCAPTCHA
+
+Lemin captcha
+
+Capy Puzzle
+
+Temu captcha
+
+Binance captcha
+
+Rotate captcha
+
+Russian Captcha
+
+Chinese Captcha
+
+Number Captcha
+
+Click captcha
+
+Math Captcha
+
+Slider Captcha
+
+Normal Captcha
+
+Text Captcha
+
+CyberSiARA
+
+Entry job
+
+API
+
+Proxy
+
+Scrapers
+
+Web scraping and automation toolsClose captcha menu
+
+Browser API
+
+Anti-bot headless browser for AI agents and advanced scraping.
+
+Browser fingerprints
+
+Browser fingerprints data for automation
+
+Unlocker APICOMING SOON
+
+Access protected pages for web scraping
+
+Scraper API
+
+All-in-one web data collection platform covering every stage of web scraping.
+
+Data for AI
+
+Data for AIClose captcha menu
+
+Web MCP
+
+Connect AI to the web for search, scraping, and automation
+
+Browser MCP
+
+Browser automation for AI agents and autonomous workflows
+
+Scraper MCP
+
+Structured web data extraction for AI agents
+
+Web Search MCP
+
+Web search for AI agents and research
+
+Resources
+
+Tools, Guides, Learning Hub & ResourcesClose captcha menu
+
+Software
+
+Automation software that has already integrated our service
+
+Blog
+
+Service updates and new features
+
+How-to
+
+Tutorials, samples, and guides
+
+Captcha demos
+
+Sample forms with captcha demo
+
+Code examples
+
+PHP
+
+Python
+
+JavaScript
+
+Go
+
+Ruby
+
+Java
+
+CSharp
+
+Browse GitHub repository for SDKs, code samples, and ready-to-use integration examples
+
+Python SDK
+
+JavaScript SDK
+
+Golang SDK
+
+Ruby SDK
+
+C++ SDK
+
+PHP SDK
+
+Java SDK
+
+C# SDK
+
+Automation tools
+
+Selenium
+
+Automate captcha solving in Selenium
+
+Puppeteer
+
+Automate captcha solving in Puppeteer
+
+Playwright
+
+Automate captcha solving in Playwright
+
+Sign up
+
+Log in
+
+Toggle site navigation menu
+
+Pricing
+
+Captcha
+
+Proxy
+
+Browser API
+
+Scraper API
+
+MCP
+
+Data annotation
+
+Enterprise support
+
+Captcha type
+
+Useful links
+
+Price per 1000
+
+Solving speed
+
+Free capacity, per minute
+
+reCAPTCHA v2
+
+How to solveDemo
+
+$1 — $2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+11,273
+
+reCAPTCHA v2 Callback
+
+How to solveDemo
+
+$1 — $2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+11,273
+
+reCAPTCHA v2 Invisible
+
+How to solveDemo
+
+$1 — $2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+11,273
+
+Image Captcha
+
+How to solveDemo
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Cloudflare Turnstile
+
+How to solveDemo
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+2,883
+
+reCAPTCHA v3(score <= 0.3)
+
+How to solveDemo
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+757
+
+reCAPTCHA v3(score > 0.3)
+
+How to solveDemo
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+757
+
+reCAPTCHA Enterprise
+
+How to solveDemo
+
+$1 — $2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+483
+
+Arkose Labs captcha (FunCaptcha)
+
+How to solve
+
+$1.45 — $50Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+578
+
+Amazon captcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+5,632
+
+ALTCHA
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Friendly captcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+3,452
+
+Cutcaptcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+4,500
+
+DataDome captcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+894
+
+MTCaptcha
+
+How to solveDemo
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+4,521
+
+GeeTest captcha
+
+How to solveDemo
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+3,765
+
+CaptchaFox
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+VK captcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Prosopo Procaptcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+4,563
+
+Audio captcha
+
+How to solve
+
+$0.5Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+atbCAPTCHA
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+4,563
+
+Lemin captcha
+
+How to solveDemo
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+4,562
+
+Capy Puzzle captcha
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+263
+
+Temu captcha
+
+How to solve
+
+$1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Rotate captcha
+
+How to solveDemo
+
+$0.5Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+567
+
+Normal Captcha
+
+How to solveDemo
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Russian Captcha
+
+How to solve
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Chinese Captcha
+
+How to solve
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Number Captcha
+
+How to solve
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Click captcha
+
+How to solveDemo
+
+$1.2Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+64
+
+Math Captcha
+
+How to solve
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+12,000
+
+Slider Captcha
+
+How to solve
+
+$1.2Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+64
+
+Text Captcha
+
+How to solveDemo
+
+$0.5 — $1Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+894
+
+Imperva
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+894
+
+Binance captcha
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Tencent (TenDI)
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+2,894
+
+Yidun - NeCaptcha
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Hunt captcha
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+TSPD captcha
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Basilisk captcha
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Alibaba captcha
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Akamai
+
+How to solve
+
+$0Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Kasada
+
+How to solve
+
+$0Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+203
+
+Bounding Box
+
+$1.2Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+2,019
+
+KeyCAPTCHA
+
+How to solveDemo
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+3,452
+
+CyberSiARA captcha
+
+How to solve
+
+$1.45Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+5,673
+
+TikTok Captcha
+
+How to solve
+
+$2.99Price per 1000
+
+0 sec.Solving speed
+
+Free capacity, per minute
+2,019
+
+Quick start
+
+Scale up your business with 2Captcha
+Contact sales
+
+Captcha solver
+
+Captcha solver API
+
+Browser extension
+
+Puppeteer
+
+Selenium
+
+Playwright
+
+How-to tutorials
+
+Company
+
+Pricing
+
+Enterprise support
+
+Affiliate program
+
+About
+
+Blog
+
+Software
+
+Captcha supported
+
+reCAPTCHA
+
+Image Captcha
+
+Cloudflare Turnstile
+
+Arkose Labs captcha (FunCaptcha)
+
+Amazon captcha
+
+More types
+
+Proxy Services
+
+Residential proxies
+
+SOCKS5 proxies
+
+Data annotation service
+
+Dataset API
+
+Captcha solver SDK
+
+Python
+
+PHP
+
+Java
+
+C#
+
+Go
+
+JavaScript
+
+Ruby
+
+Scrapers
+
+Browser fingerprints
+
+Scraper API
+
+Headless browser
+
+English
+
+To home page
+Copying any part of this website without the explicit permission of the website owner is illegal.
+
+In the monitoring service rating
+
+Follow us
+
+«2Captcha» on GitHub
+
+«2Captcha» on LinkedIn
+
+«2Captcha» on x
+
+«2Captcha» YouTube channel
+
+Contact us
+
++973 3402 2155
+
+t.me/captchasupport_bot
+
+support@2captcha.com
+
++1 (716) 486-3133
+
+Captcha bypass extensionRecommended extension
+reCAPTCHA Solver ExtensionAlternative extensions
+
+New features
+
+Browser API for web scraping
+
+Browser fingerprint dataset
+
+Terms of service
+
+Payment policy
+
+Privacy policy

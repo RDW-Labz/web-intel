@@ -1,0 +1,298 @@
+URL: https://anti-captcha.com/
+FETCHED_AT: 2026-12-13T11:18:48-06:00
+METHOD: http
+SHA256: abe79a8a8d3497ff53c305a650fde9f6fe97039f064eca1b2d0645ef9aab5f60
+
+HomeDocumentationTutorials
+
+English
+
+Svenska
+
+Brasileiro
+
+Française
+
+Nederlands
+
+Español
+
+Deutsch
+
+Italiano
+
+Polski
+
+Українська
+
+Русский
+
+Türkçe
+
+عربى
+
+فارسی
+
+اردو
+
+हिंदी
+
+বাংলা
+
+Tiếng Việt
+
+ไทย
+
+Indonesia
+
+Tagalog
+
+中文
+
+한국어
+
+日本語
+
+HomeDocumentationTutorialsSign In
+
+Sign InRegister
+
+Captcha solving service
+
+Better call AntiCaptcha.
+Your automation API choice since 2007.
+
+Create account customer area
+
+Lowest price on the market
+
+Starting from 0.5USD per 1000 images, depending on your daily spending volume
+
+99.99% uptime since 2007
+
+Our vast workforce and premium infrastructure allow us to provide a highly reliable 24/7/365 captcha bypass service.
+
+Best reCaptcha Solver since 2016
+
+Fastest reCaptcha solver you're ever likely to find.
+
+Browser plugin included
+
+Free captcha solving tool for your favorite browser.
+
+Supported captcha types and prices
+
+Pay as you go
+
+Subscription
+
+CAPTCHA
+
+Price per 1000
+
+Solving Speed
+
+Workers
+
+Free Capacity
+
+Images
+
+$0.5 - $0.7*
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+reCAPTCHA v2
+
+$0.95 - $2*
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+reCAPTCHA v3
+
+$1 - $2**
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+reCAPTCHA Enterprise v2/v3
+
+$5
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+GeeTest
+
+$1.8
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Arkose Labs
+
+$3
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Turnstile
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Custom Tasks
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Object Coordinates
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Prosopo
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Friendly Captcha
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Amazon WAF
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+Altcha
+
+$2
+
+5 s
+
+Busy: 1000
+Idle: 1200
+
+1000 / per minute
+
+*We provide automatic discounts based on your daily captcha volumes.
+
+**Cost depends on the V3 quality score.
+
+Get Started Now
+
+What you're going to build?
+
+Ask our HelpBot anything
+
+What are you going to build?
+
+Solve captcha on website Collect data Label data for machine learning
+
+Best captcha solving API
+
+The most accurate, cheapest and fastest service, with prices starting from $0.5 per 1000 captchas. Solve Recaptcha V2, V3, image captchas, Turnstile, and many more with our top-quality trained workforce. Our robust API supports unlimited parallel processing threads, ensuring seamless integration into your application.
+
+100% of captchas are solved by human workers from around the world.
+
+This is why, by using our service, you are helping thousands of people support themselves and their families. An average worker earns about $100 per month, which is considered a good salary in developing countries such as Bangladesh, Pakistan, and Venezuela among others. Thanks to your support, they can choose computer-based work instead of laboring in toxic factory environments.
+
+Check out some of our workers' stories
+
+Browser plugin
+
+Chrome
+
+Installation instructions
+
+Firefox
+
+Installation instructions
+
+Safari
+
+Get it from the App Store
+
+No user interaction required
+
+Our plugin makes passing any captcha hassle-free. Captchas are recognized automatically, in the background.
+
+Integrates smoothly with iMacros, Puppeteer and Selenium
+
+Automate your work to the next level.
+
+Helps thousands of visually impaired people around the world
+
+Captchas are not only obstacles for unwanted bots but also for genuine users with disabilities. Our plugin helps visually impaired users navigate the web.
+
+Your grandma will love it too
+
+No more annoying "Select all cars" on tiny, blurry images.
+
+Create account
+
+Terms and ConditionsAPI service agreementAcceptable Usage PolicyRefund policyPrivacy policyContactsInformation for the visually impairedAI agent integration© 2007 - 2026 Anti-Captcha.com
