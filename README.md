@@ -16,6 +16,7 @@ Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
 | `SITES.md` | Per-site memory: method that worked, fetches/ok/failed, robots verdict, last failure. Generated from `index/sites.json`. |
 | `index/records.jsonl` | One JSON record per fetch: URL, read-at CT, method, status, bytes, text sha256, licence guess, verbatim quote + its sha256, plaintext path, elapsed ms. Append-only. |
 | `index/sites.json` | Aggregated per-host counters behind `SITES.md`. |
+| `data/openrouter-models.csv` | 466-row derived table from `openrouter.ai/api/v1/models`: id, name, context_length, USD per prompt/completion token. |
 | `raw/` | The extracted visible text of each page (never the full HTML), capped at 60k chars, with URL / read-at / method / sha256 in a header. |
 | `scraper/wb_fetch.py` | Fetch one URL: robots decision → plain HTTP → Playwright render. Writes a record, a raw text file and a quote. |
 | `scraper/wb_verify.py` | Re-read every cited page and prove each `quote` is still on it (PRESENT / CHANGED / GONE / ERROR) → `reports/verify-<date>.json`. |
@@ -69,3 +70,5 @@ Adding a source: add the URL to `scraper/run.sh` **and** write its entry in
 `raw/` + `index/records.jsonl` are the evidence behind every line of
 `KNOWLEDGE.md`: text sha256, read-at CT, method and the verbatim quote the entry
 was written from. `wb_verify.py` proves the quote still exists online.
+
+© Cluer Holdings. Internal use; no licence is granted by this repository.
