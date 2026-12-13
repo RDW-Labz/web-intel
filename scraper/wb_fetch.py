@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """wb_fetch.py - fetch a page, keep its RENDERED visible text and a quotable quote.
 
-Order of attack (per standing instruction):
-  1. robots.txt decision for our UA (recorded, never bypassed)
-  2. plain HTTP (urllib, gzip, retries with backoff)
-  3. Chrome headless render (--dump-dom --virtual-time-budget) when the HTML is
-     script-heavy, yields little text, or the caller forces it
+Order of attack (standing rule):
+  1. robots.txt verdict for our user agent (recorded, never bypassed)
+  2. plain HTTP (urllib, 1 request/second)
+  3. Playwright render, only when the HTML is a JS shell that yields no text
 
 Every record keeps: url, fetched_at (America/Chicago), method, http_status,
-bytes, text_chars, sha256 of the visible text, robots decision, elapsed_ms,
-detected licence, and `quote` = a verbatim span that can be searched on the live
-page later (verify.py re-reads it).
+bytes, text_chars, sha256 of the visible text, robots verdict, elapsed_ms,
+detected licence + the evidence for it, and `quote` - a verbatim span that can
+be found again on the live page (wb_verify.py re-reads it).
 
-No page dumps in the repo: raw/ holds the extracted text only.
+raw/ holds extracted text only, never HTML dumps; anything over 60k chars is
+truncated with the full-text hash kept.
 """
 from __future__ import annotations
 
@@ -20,8 +20,6 @@ import hashlib
 import json
 import os
 import re
-import shutil
-import subprocess
 import sys
 import time
 import urllib.error
@@ -37,17 +35,17 @@ except Exception:  # pragma: no cover
     CT = None
 
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
-      "Chrome/141.0.0.0 Safari/537.36 RDWLabz-webintel/1.0 (+https://cluerholdings.com)")
+      "Chrome/158.0.0.0 Safari/537.36 RDWLabz-webintel/1.0 (+https://cluerholdings.com)")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "raw")
 RECORDS = os.path.join(ROOT, "index", "records.jsonl")
 SITES = os.path.join(ROOT, "index", "sites.json")
-CHROME = shutil.which("google-chrome") or shutil.which("chromium") or "/usr/bin/google-chrome"
+
 PW_VERSION = "unavailable"
 try:
-    import playwright  # noqa: F401
     from importlib.metadata import version as _v
     PW_VERSION = "playwright-" + _v("playwright")
+    import playwright  # noqa: F401
 except Exception:
     playwright = None
 
@@ -86,9 +84,8 @@ class TextExtractor(HTMLParser):
             if k:
                 self.meta[k] = a.get("content") or ""
         if tag == "a":
-            rel = (a.get("rel") or "").lower()
-            if "license" in rel and a.get("href"):
-                self.license_links.append(a["href"])
+            if "license" in (a.get("rel") or "").lower() and a.get("href"):
+                self.license_links.append(str(a.get("href")))
         if tag in BLOCK_TAGS and not self.skip:
             self.parts.append("\n")
 
@@ -126,7 +123,7 @@ class TextExtractor(HTMLParser):
 
 
 def robots_verdict(url: str, timeout: int = 10) -> dict:
-    """Fetch robots.txt once and answer: may we fetch the path?"""
+    """Fetch robots.txt once and answer: may we fetch this path?"""
     u = urllib.parse.urlsplit(url)
     rurl = f"{u.scheme}://{u.netloc}/robots.txt"
     rec = {"robots_url": rurl, "allowed": None, "matched_rule": None, "note": ""}
@@ -146,7 +143,6 @@ def robots_verdict(url: str, timeout: int = 10) -> dict:
         return rec
 
     path = u.path or "/"
-    # parse into groups: [(agents, [(allow_bool, path)])]
     groups, agents, rules = [], [], []
     for line in body.splitlines():
         line = line.split("#", 1)[0].strip()
@@ -181,38 +177,37 @@ def robots_verdict(url: str, timeout: int = 10) -> dict:
 
 def http_fetch(url: str, timeout: int = 25) -> tuple[int, bytes, dict]:
     req = urllib.request.Request(url, headers={
-        "User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+        "User-Agent": UA,
+        "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-US,en;q=0.9"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.status, r.read(6_000_000), dict(r.headers)
+        return r.status, r.read(8_000_000), dict(r.headers)
 
 
-def chrome_render(url: str, budget_ms: int = 12000, timeout: int = 60) -> str:
-    """Render with Playwright's bundled Chromium.
+def render_page(url: str, budget_ms: int = 12000, timeout: int = 60) -> tuple[str, str]:
+    """Render with Playwright's bundled Chromium -> (html, innerText).
 
-    The system /usr/bin/google-chrome (158) on the 5090 hangs on every HTTP
-    request, including 127.0.0.1, while file:// and data: render. Playwright's
-    own build works in ~1s, so it is the render lane here. Recorded in
-    SITES.md so nobody re-diagnoses it.
+    The system /usr/bin/google-chrome (158) on this box hangs on every HTTP
+    request, 127.0.0.1 included, while file: and data: render and
+    --single-process segfaults; --dump-dom hangs the same way. Playwright's own
+    Chromium build renders the same pages in ~1 s.
     """
     if playwright is None:
-        raise RuntimeError("playwright not installed: uv pip install playwright && python -m playwright install chromium")
+        raise RuntimeError("playwright missing: uv pip install playwright && python3 -m playwright install chromium")
     from playwright.sync_api import sync_playwright
 
     settle = max(500, min(budget_ms, 15000))
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage"])
         try:
-            pg = b.new_page(user_agent=UA, viewport={"width": 1440, "height": 1200},
-                            locale="en-US")
+            pg = b.new_page(user_agent=UA, viewport={"width": 1440, "height": 1200}, locale="en-US")
             pg.goto(url, timeout=timeout * 1000, wait_until="domcontentloaded")
             try:
                 pg.wait_for_load_state("networkidle", timeout=settle)
             except Exception:
-                pass  # busy pages never go idle; the DOM is still there
-            html = pg.content()
+                pass  # busy pages never go idle; the DOM is there anyway
             inner = pg.inner_text("body") if pg.query_selector("body") else ""
-            return html, inner
+            return pg.content(), inner
         finally:
             b.close()
 
@@ -222,6 +217,50 @@ def html_to_text(html: str) -> tuple[str, str, dict]:
     ex.feed(html)
     ex.close()
     return ex.text(), ex.title.strip(), {"license_links": ex.license_links, "meta": ex.meta}
+
+
+def _slim(item, depth: int = 0):
+    """Keep a sample item small and readable: scalars, short strings, no URL walls."""
+    if isinstance(item, dict):
+        out = {}
+        for k, v in item.items():
+            if k.endswith(("_url", "_urls")) and k != "html_url":
+                continue
+            if isinstance(v, (str, int, float, bool)) or v is None:
+                out[k] = (v[:120] + "…") if isinstance(v, str) and len(v) > 120 else v
+            elif isinstance(v, dict) and depth < 1:
+                out[k] = _slim(v, depth + 1)
+            elif isinstance(v, list):
+                out[k] = f"[{len(v)} items]"
+        return out
+    return item
+
+
+def json_summary(body: str, sample: int = 3, cap: int = 6000) -> tuple[str, str, dict]:
+    """Keep an API payload's shape, not its megabytes: keys, counts, first items."""
+    try:
+        d = json.loads(body)
+    except Exception:
+        return (f"API JSON (unparsed) {len(body)} bytes\n\n{body[:cap]}", "",
+                {"license_links": [], "meta": {}})
+    top = d if isinstance(d, dict) else {"<list>": d}
+
+    def _count(v):
+        if isinstance(v, (list, dict)):
+            return len(v)
+        return v if isinstance(v, (int, float, bool)) else type(v).__name__
+
+    lines = [f"API JSON, {len(body)} bytes parsed",
+             "top-level: " + ", ".join(f"{k}({_count(v)})" for k, v in top.items())]
+    for k, v in top.items():
+        if isinstance(v, dict) and 1 <= len(v) <= 8 and all(
+                isinstance(x, (str, int, float, bool)) or x is None for x in v.values()):
+            lines.append(f"{k}: " + json.dumps(v, ensure_ascii=False)[:600])
+        if isinstance(v, list) and v:
+            lines.append(f"\nfirst {min(sample, len(v))} of {k}:")
+            for item in v[:sample]:
+                lines.append(json.dumps(_slim(item), ensure_ascii=False)[:900])
+    return "\n".join(lines)[:cap], "", {"license_links": [], "meta": {}}
 
 
 LICENCE_PATTERNS = [
@@ -240,8 +279,7 @@ LICENCE_PATTERNS = [
 def detect_licence(text: str, meta: dict) -> tuple[str, str]:
     hay = " ".join([text[:20000]] + list(meta.get("meta", {}).values())).lower()
     for pat, name in LICENCE_PATTERNS:
-        m = re.search(pat, hay)
-        if m:
+        if re.search(pat, hay):
             return name, f"page text matched /{pat}/"
     for link in meta.get("license_links", []):
         for pat, name in LICENCE_PATTERNS:
@@ -250,39 +288,31 @@ def detect_licence(text: str, meta: dict) -> tuple[str, str]:
     return "UNVERIFIED", "no licence string on the page"
 
 
-SENT_SPLIT = re.compile(r"(?<=[.!?])\s+")
+def pick_quote(text: str, must: str | None = None, maxlen: int = 220,
+               exact_line: bool = False) -> str:
+    """A verbatim span, long enough to be unique, short enough to paste.
 
-
-def json_summary(body: str, sample: int = 3, cap: int = 6000) -> tuple[str, str, dict]:
-    """Keep an API payload's shape, not its megabytes: keys, count, first items."""
-    import json as _json
-    try:
-        d = _json.loads(body)
-    except Exception:
-        head = body[:cap]
-        return (f"API JSON (unparsed) {len(body)} bytes\n\n{head}",
-                "", {"license_links": [], "meta": {}})
-    top = d if isinstance(d, dict) else {"<list>": d}
-    counts = {k: (len(v) if isinstance(v, (list, dict)) else type(v).__name__) for k, v in top.items()}
-    lines = [f"API JSON, {len(body)} bytes parsed",
-             "top-level: " + ", ".join(f"{k}({v})" for k, v in counts.items())]
-    for k, v in top.items():
-        if isinstance(v, list) and v:
-            lines.append(f"\nfirst {min(sample, len(v))} of {k}:")
-            for item in v[:sample]:
-                lines.append(_json.dumps(item, ensure_ascii=False)[:1800])
-    txt = "\n".join(lines)[:cap]
-    return txt, "", {"license_links": [], "meta": {}}
-
-
-def pick_quote(text: str, must: str | None = None, maxlen: int = 220) -> str:
-    """A verbatim span, long enough to be unique, short enough to paste."""
+    exact_line=True returns the whole line containing `must` and nothing else,
+    which is what you want on a page whose surrounding text changes hourly.
+    """
+    if must and exact_line:
+        for line in text.split("\n"):
+            if must in line:
+                return line.strip()[:maxlen]
     if must:
         i = text.find(must)
         if i >= 0:
             seg = text[i:i + maxlen]
             cut = seg.rfind(". ")
             return (seg[:cut + 1] if 0 < cut < maxlen - 20 else seg).strip()
+    if text.startswith("API JSON"):
+        i = text.find('{"id"')
+        if i < 0:
+            i = text.find('{"')
+        if i >= 0:
+            seg = text[i:i + maxlen]
+            cut = seg.rfind('", "')
+            return (seg[:cut + 1] if 40 < cut < maxlen - 20 else seg).strip()
     for line in text.split("\n"):
         line = line.strip()
         if 60 <= len(line) <= maxlen and not line.lower().startswith(("cookie", "we use")):
@@ -297,76 +327,114 @@ def slug(url: str) -> str:
     return s or "page"
 
 
+def _charset(headers: dict) -> str:
+    m = re.search(r"charset=([\w-]+)", headers.get("Content-Type", ""))
+    return m.group(1) if m else "utf-8"
+
+
+def _append_record(rec: dict) -> None:
+    os.makedirs(os.path.dirname(RECORDS), exist_ok=True)
+    with open(RECORDS, "a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+
+
+def _site_note(url: str, rec: dict) -> None:
+    """Per-site memory: method, rate, failure mode. SITES.md is built from this."""
+    os.makedirs(os.path.dirname(SITES), exist_ok=True)
+    sites = {}
+    if os.path.exists(SITES):
+        try:
+            sites = json.load(open(SITES))
+        except Exception:
+            sites = {}
+    host = urllib.parse.urlsplit(url).netloc
+    s = sites.setdefault(host, {"fetches": 0, "ok": 0, "failed": 0, "methods": {}, "robots": {},
+                                "first_seen": rec["fetched_at"], "last_seen": rec["fetched_at"],
+                                "failures": []})
+    s["fetches"] += 1
+    s["last_seen"] = rec["fetched_at"]
+    if rec.get("error"):
+        s["failed"] += 1
+        s["failures"] = (s["failures"] + [f"{rec['fetched_at']} {rec['error'][:160]}"])[-5:]
+    else:
+        s["ok"] += 1
+    m = rec.get("method") or "?"
+    s["methods"][m] = s["methods"].get(m, 0) + 1
+    rb = rec.get("robots") or {}
+    s["robots"] = {"allowed": rb.get("allowed"), "rule": rb.get("matched_rule"),
+                   "checked_at": rec["fetched_at"]}
+    json.dump(sites, open(SITES, "w"), indent=1, sort_keys=True)
+
+
 def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = False,
-              must_quote: str | None = None, budget_ms: int = 12000) -> dict:
+              must_quote: str | None = None, budget_ms: int = 12000,
+              exact_line: bool = False) -> dict:
     t0 = time.time()
     rec: dict = {"url": url, "fetched_at": now_ct(), "ua": UA}
     rec["robots"] = robots_verdict(url)
 
     method, html, status, nbytes, headers = None, "", None, 0, {}
-    err = None
     json_body = None
+    rendered_text = None
+
     if not force_render:
         try:
             status, body, headers = http_fetch(url)
             nbytes = len(body)
-            ctype = headers.get("Content-Type", "")
-            if "json" in ctype:
+            if "json" in headers.get("Content-Type", ""):
                 json_body = body.decode("utf-8", "replace")
-                html = ""
                 method = "http-json"
             else:
                 html = body.decode(_charset(headers), "replace")
                 method = "http"
         except urllib.error.HTTPError as e:
-            # a 4xx/5xx is an answer, not a cue to render: record it and stop.
+            # a 4xx/5xx is an answer, not a cue to render
             rec.update(status=e.code, method="http", error=f"HTTP {e.code} {e.reason}",
                        elapsed_ms=int((time.time() - t0) * 1000))
             _site_note(url, rec)
             _append_record(rec)
             return rec
         except Exception as e:
-            err = f"{type(e).__name__}: {e}"
-    if method is None and force_render is False:
-        rec.update(status=status, method="failed", error=err or "no content",
-                   elapsed_ms=int((time.time() - t0) * 1000))
-        _site_note(url, rec)
-        _append_record(rec)
-        return rec
-    if method is None or force_render:
-        try:
-            html, inner = chrome_render(url, budget_ms=budget_ms)
-            method = f"playwright-render({budget_ms}ms)"
-            nbytes = len(html.encode())
-            status = status or 200
-            err = err if not force_render else None
-            rendered_text = inner
-        except Exception as e:
-            rec.update(status=status, method=method or "failed", error=f"{err or ''} {type(e).__name__}: {e}".strip(),
+            rec.update(status=None, method="failed", error=f"{type(e).__name__}: {e}",
                        elapsed_ms=int((time.time() - t0) * 1000))
             _site_note(url, rec)
             _append_record(rec)
             return rec
 
-    rendered_text = locals().get("rendered_text")
+    def _render_now():
+        nonlocal html, method, nbytes, status, rendered_text
+        html, inner = render_page(url, budget_ms=budget_ms)
+        method = f"playwright-render({budget_ms}ms)"
+        nbytes = len(html.encode())
+        status = status or 200
+        rendered_text = inner
+        return inner
+
+    if force_render:
+        try:
+            _render_now()
+        except Exception as e:
+            rec.update(status=status, method="failed", error=f"render: {type(e).__name__}: {e}",
+                       elapsed_ms=int((time.time() - t0) * 1000))
+            _site_note(url, rec)
+            _append_record(rec)
+            return rec
+
     if json_body is not None:
         text, title, meta = json_summary(json_body)
     else:
         text, title, meta = html_to_text(html)
-        if rendered_text and len(rendered_text.strip()) > len(text) * 0.5:
+        if not force_render and len(text) < 400 and "<script" in html.lower():
+            try:
+                inner = _render_now()
+                text2, title2, meta2 = html_to_text(html)
+                text2 = inner.strip() if len(inner.strip()) > len(text2) else text2
+                if len(text2) > len(text):
+                    text, title, meta = text2, title2, meta2
+            except Exception as e:
+                rec["render_fallback_error"] = f"{type(e).__name__}: {e}"
+        elif rendered_text and len(rendered_text.strip()) > len(text) * 0.5:
             text = rendered_text.strip()
-    # a page that is 90% script and yields almost nothing is a render candidate
-    if not force_render and not rendered_text and len(text) < 400 and "<script" in html.lower():
-        try:
-            html2, inner2 = chrome_render(url, budget_ms=budget_ms)
-            text2, title2, meta2 = html_to_text(html2)
-            if len(inner2.strip()) > len(text):
-                text2 = inner2.strip()
-            if len(text2) > len(text):
-                text, title, meta, method = text2, title2, meta2, f"playwright-render({budget_ms}ms)"
-                nbytes = len(html2.encode())
-        except Exception as e:
-            rec["render_fallback_error"] = f"{type(e).__name__}: {e}"
 
     sha = hashlib.sha256((json_body if json_body is not None else text).encode()).hexdigest()
     lic, lic_why = detect_licence(text, meta)
@@ -374,13 +442,12 @@ def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = Fa
         lic, lic_why = "N/A (API response)", "machine-readable API payload; per-item licences are inside the data"
     if licence_hint and licence_hint.upper() != "UNVERIFIED":
         lic, lic_why = licence_hint, f"caller-supplied: {licence_hint}"
-    quote = pick_quote(text, must_quote)
+    quote = pick_quote(text, must_quote, exact_line=exact_line)
 
-    # keep the repo light: never store a megabyte API dump, but hash the whole thing
-    stored, truncated_from = text, 0
+    stored = text
     if len(text) > 60_000:
-        truncated_from = len(text)
-        stored = text[:60_000] + f"\n\n[truncated for storage: {len(text)} chars total; sha256 above covers the full text]\n"
+        stored = (text[:60_000] +
+                  f"\n\n[truncated for storage: {len(text)} chars total; sha256 above covers the full text]\n")
 
     os.makedirs(RAW, exist_ok=True)
     txt_path = os.path.join(RAW, slug(url) + ".txt")
@@ -400,67 +467,41 @@ def fetch_one(url: str, licence_hint: str | None = None, force_render: bool = Fa
     return rec
 
 
-def _charset(headers: dict) -> str:
-    ct = headers.get("Content-Type", "")
-    m = re.search(r"charset=([\w-]+)", ct)
-    return m.group(1) if m else "utf-8"
-
-
-def _append_record(rec: dict) -> None:
-    os.makedirs(os.path.dirname(RECORDS), exist_ok=True)
-    with open(RECORDS, "a", encoding="utf-8") as f:
-        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-
-
-def _site_note(url: str, rec: dict) -> None:
-    """Per-site memory: method, rate, failure mode. SITES.md is generated from this."""
-    os.makedirs(os.path.dirname(SITES), exist_ok=True)
-    sites = {}
-    if os.path.exists(SITES):
-        try:
-            sites = json.load(open(SITES))
-        except Exception:
-            sites = {}
-    host = urllib.parse.urlsplit(url).netloc
-    s = sites.setdefault(host, {"fetches": 0, "ok": 0, "failed": 0, "methods": {}, "robots": {},
-                                "first_seen": rec["fetched_at"], "last_seen": rec["fetched_at"],
-                                "failures": []})
-    s["fetches"] += 1
-    s["last_seen"] = rec["fetched_at"]
-    if rec.get("status") and str(rec.get("status")).startswith("2"):
-        s["ok"] += 1
-    elif rec.get("error"):
-        s["failed"] += 1
-        s["failures"] = (s["failures"] + [f"{rec['fetched_at']} {rec.get('error','')[:160]}"])[-5:]
-    s["methods"][rec.get("method", "?")] = s["methods"].get(rec.get("method", "?"), 0) + 1
-    rb = rec.get("robots") or {}
-    s["robots"] = {"allowed": rb.get("allowed"), "rule": rb.get("matched_rule"), "checked_at": rec["fetched_at"]}
-    json.dump(sites, open(SITES, "w"), indent=1, sort_keys=True)
-
-
 def main(argv: list[str]) -> int:
-    if len(argv) < 2:
+    urls: list[str] = []
+    force, lic, must, exact_line = False, None, None, False
+    i = 1
+    while i < len(argv):
+        a = argv[i]
+        if a == "--render":
+            force = True
+        elif a == "--quote-line":
+            exact_line = True
+        elif a in ("--licence", "--must") and i + 1 < len(argv):
+            if a == "--licence":
+                lic = argv[i + 1]
+            else:
+                must = argv[i + 1]
+            i += 1
+        elif a.startswith("--"):
+            print(f"unknown flag {a}")
+            return 2
+        else:
+            urls.append(a)
+        i += 1
+    if not urls:
         print("usage: wb_fetch.py <url> [<url> ...] [--render] [--licence NAME] [--must TEXT]")
         return 2
-    urls = [a for a in argv[1:] if not a.startswith("--")]
-    force = "--render" in argv
-    lic = None
-    must = None
-    for i, a in enumerate(argv):
-        if a == "--licence" and i + 1 < len(argv):
-            lic = argv[i + 1]
-        if a == "--must" and i + 1 < len(argv):
-            must = argv[i + 1]
     fails = 0
     for u in urls:
-        r = fetch_one(u, licence_hint=lic, force_render=force, must_quote=must)
+        r = fetch_one(u, licence_hint=lic, force_render=force, must_quote=must, exact_line=exact_line)
         if r.get("error"):
             fails += 1
             print(f"FAIL {u} :: {r['error']}")
         else:
             print(f"OK   {u} :: {r['method']} {r['status']} {r['text_chars']}c {r['licence']} "
                   f"sha={r['sha256'][:12]} {r['elapsed_ms']}ms")
-        time.sleep(1.0)  # 1 rps: polite default, raised per site only when told
+        time.sleep(1.0)
     return 0 if fails == 0 else 1
 
 

@@ -3,8 +3,8 @@
 One knowledge file for every RDW Labz / Cluer Holdings bot, plus the scraper
 that fills it. Other bots read `KNOWLEDGE.md` instead of re-browsing.
 
-Canonical remote: Gitea `RDW-Labz/web-intel` at http://10.10.10.84:3000
-(GitHub `RDW-Labz/web-intel` is the mirror).
+Canonical remote: Gitea `RDW-Labz/web-intel` — `ssh://git@100.113.55.26:2222/RDW-Labz/web-intel.git`
+from the 5090 (the real host is 10.10.10.84:3000). GitHub `RDW-Labz/web-intel` is the mirror.
 Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
 `SITES.md` only, with wording that does not point at the private evidence paths.
 
@@ -20,6 +20,7 @@ Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
 | `raw/` | The extracted visible text of each page (never the full HTML), capped at 60k chars, with URL / read-at / method / sha256 in a header. |
 | `scraper/wb_fetch.py` | Fetch one URL: robots decision → plain HTTP → Playwright render. Writes a record, a raw text file and a quote. |
 | `scraper/wb_verify.py` | Re-read every cited page and prove each `quote` is still on it (PRESENT / CHANGED / GONE / ERROR) → `reports/verify-<date>.json`. |
+| `scraper/wb_report.py` | Rebuild the dated report from the records (numbers only, never from memory). |
 | `scraper/wb_sites.py` | Rebuild `SITES.md` from `index/sites.json`. |
 | `scraper/knowledge_stats.py` | Report `KNOWLEDGE.md` size, entry count, source count, oldest/newest entry, and any source URL with no record behind it. |
 | `scraper/run.sh` | One reproducible pass: plain-HTTP lane, captcha pricing lane, render lane, then `SITES.md` + stats. |
@@ -46,14 +47,21 @@ UA on every fetch:
 ## Run it
 
 ```bash
-bash scraper/run.sh            # full pass (15 URLs, ~45 s incl. 2 renders)
-python3 scraper/wb_fetch.py URL [--render] [--licence NAME] [--must TEXT]
+bash scraper/run.sh            # full pass (16 URLs, ~60 s incl. 2 renders)
+python3 scraper/wb_fetch.py URL [--render] [--licence NAME] [--must TEXT] [--quote-line]
+python3 scraper/wb_report.py   # rebuild reports/<date>-web-intel.md
 python3 scraper/knowledge_stats.py
 python3 scraper/wb_verify.py   # re-read every citation online
 ```
 
 Adding a source: add the URL to `scraper/run.sh` **and** write its entry in
 `KNOWLEDGE.md` (source, read-at, 3–5 lines, why, expiry), then re-run the stats.
+
+`index/records.jsonl` is append-only: the same URL appears once per fetch and the
+newest record wins (`wb_verify.py` and `wb_report.py` both dedupe that way).
+
+`--quote-line` cites the whole line containing `--must` instead of a 220-char span.
+Use it on pages whose neighbouring text moves (woot.com's hourly countdown).
 
 ## Rules for the knowledge file
 

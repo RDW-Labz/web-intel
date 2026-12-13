@@ -37,7 +37,7 @@ def check(rec: dict) -> dict:
     for attempt in (1, 2):
         try:
             if used_render:
-                html, inner = W.chrome_render(url)
+                html, inner = W.render_page(url)
                 t, _title, _meta = W.html_to_text(html)
                 text = inner.strip() if len(inner.strip()) > len(t) * 0.5 else t
             else:

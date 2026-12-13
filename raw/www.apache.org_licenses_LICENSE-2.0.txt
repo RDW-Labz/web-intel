@@ -1,5 +1,5 @@
 URL: https://www.apache.org/licenses/LICENSE-2.0
-FETCHED_AT: 2026-12-13T11:18:37-06:00
+FETCHED_AT: 2026-12-13T11:27:17-06:00
 METHOD: http
 SHA256: 3437eb46dbe31e9db4aa3823b5b12c5fade8df6cdf2b3b2ffdcbb129709ab90f
 

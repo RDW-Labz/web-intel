@@ -1,7 +1,7 @@
 URL: https://www.woot.com/
-FETCHED_AT: 2026-12-13T11:18:54-06:00
+FETCHED_AT: 2026-12-13T11:33:10-06:00
 METHOD: playwright-render(12000ms)
-SHA256: 29ee67423b4c8bd29ca3f983c9c52b426db8d653bf902c9e807cadff32f8f442
+SHA256: 6f85e1dd8ed3d8caf7dd6b09f69f66cc48aa34a8c0168955bde059e787747d84
 
 Free shipping for Prime members. Learn more
 X
@@ -51,7 +51,7 @@ $
 99
 OLIGHT & DEWALT Flashlights!!
 This product has not been rated yet
-13 hours left to buy or until sold out
+12 hours left to buy or until sold out
 Use code FLASH10 at checkout for an extra 10% off items. NEW TO WOOT? New customers get an extra 15% off items in this sale! Limit one coupon use per customer, while supplies last. Valid through 12/23/26 at 11:58pm CT. See terms and conditions.
 Shop now
 1
@@ -137,14 +137,14 @@ $79.99 Reference Price
 Grand Theft Auto VI - PlayStation 5 (Digital Code)
 $
 0
-74
-$6.81 Reference Price
-ACCO Jumbo Paper Clips Smooth 100 Ct
-$
-0
 99
 $1.97 Reference Price
 Honeywell HotHands Foot Warmer, 1 Pair
+$
+0
+74
+$6.81 Reference Price
+ACCO Jumbo Paper Clips Smooth 100 Ct
 $
 8
 99
@@ -168,19 +168,15 @@ $
 99
 Playstation 5 DualSense Wireless Controller - White (Grade A Refurbished)
 $
-199
-99
-$379.99 Reference Price
-Pearl eRoadshow Electronic Drum Set
-$
 6
 99
 $29.90 Reference Price
 Amazon Essentials Women High-Rise Wide Leg Jeans
 $
-13
-24
-Disney Frozen ICY Magic Phone with Phone Case
+199
+99
+$379.99 Reference Price
+Pearl eRoadshow Electronic Drum Set
 $
 1
 99
@@ -202,39 +198,43 @@ $
 $34.99 Reference Price
 (BUNDLE) OtterBox 20W USB-C Wall Charger & OtterBox USB-C Cable
 $
-49
-99
-JAKKS Pacific Stitch Kids Table & Chairs Set
-$
-27
-22
-Nerf Star Wars The Mandalorian Blaster
-$
 5
 99
 $22.00 Reference Price
 Amazon Essentials Men Straight-fit Jogger Pant
 $
+27
+22
+Nerf Star Wars The Mandalorian Blaster
+$
 12
 49
 Melissa & Doug Sticker Wow! Paw Patrol Skye
+$
+13
+24
+Disney Frozen ICY Magic Phone with Phone Case
+$
+49
+99
+JAKKS Pacific Stitch Kids Table & Chairs Set
 $
 26
 24
 Mattel Brick Shop Masters of the Universe Eternia Flight
 $
-349
+15
 99
-$749.99 Reference Price
-Bowers & Wilkins Px8 Over-Ear Wireless Headphones
+Fisher-Price Wood Permanence Box
 $
 23
 74
 Taco vs Burrito Collectors Tin
 $
-15
+349
 99
-Fisher-Price Wood Permanence Box
+$749.99 Reference Price
+Bowers & Wilkins Px8 Over-Ear Wireless Headphones
 Last Chance
 Deals expiring soon!
 Shop all Last Chance
@@ -243,149 +243,149 @@ $
 99
 $29.00 Reference Price
 Apple AirTag Loop
-13 hours left to buy
+12 hours left to buy
 $
 7
 69
 $17.99 Reference Price
 53B Shaver Head for Braun Series 5 and 6 Black
-13 hours left to buy
+12 hours left to buy
 $
 99
 99
 Hoover FH52023V Professional Smartwash Cleaner
-13 hours left to buy
+12 hours left to buy
 $
 18
 99
 $65.99 Reference Price
 Lipper International Acacia Wave Serving Bowl 
-13 hours left to buy
+12 hours left to buy
 $
 3
 99
 $7.22 Reference Price
 Premier Super Moleskin 3 Sheets
-13 hours left to buy
+12 hours left to buy
 $
 9
 09
 $22.34 Reference Price
 Loreal Hydra-Renewal Moisture Cream 1.7 oz 2 Pack
-13 hours left to buy
-$
-11
-99
-$19.98 Reference Price
-Cordless IPX7 Hair Clippers with LCD Black
-13 hours left to buy
-$
-12
-59
-$29.99 Reference Price
-Sejoy All in 1 Womens Facial Hair Trimmer Pink
-13 hours left to buy
+12 hours left to buy
 $
 10
 99
 $17.99 Reference Price
 Lofysoon Rechargeable Ear and Nose Trimmer Black
-13 hours left to buy
+12 hours left to buy
+$
+11
+99
+$19.98 Reference Price
+Cordless IPX7 Hair Clippers with LCD Black
+12 hours left to buy
+$
+12
+59
+$29.99 Reference Price
+Sejoy All in 1 Womens Facial Hair Trimmer Pink
+12 hours left to buy
 $
 5
 59
 $13.94 Reference Price
 Darling 2X Spring Twist Crochet Hair 24 In No 1
-13 hours left to buy
-$
-7
-13
-$19.90 Reference Price
-Amazon Ess Women Microfiber Panty 6-Pk, Black, L
-13 hours left to buy
-$
-259
-99
-$299.99 Reference Price
-LEGO 75409 Star Wars Jango Fett's Starship
-13 hours left to buy
-$
-16
-36
-$27.88 Reference Price
-Scotch Felt Pads Value Pack, 648 Pcs, Beige
-13 hours left to buy
+12 hours left to buy
 $
 11
 41
 $29.90 Reference Price
 AE x Sofia Grainge Modal Pajama Set, Blue, M
-13 hours left to buy
+12 hours left to buy
+$
+259
+99
+$299.99 Reference Price
+LEGO 75409 Star Wars Jango Fett's Starship
+12 hours left to buy
+$
+16
+36
+$27.88 Reference Price
+Scotch Felt Pads Value Pack, 648 Pcs, Beige
+12 hours left to buy
+$
+7
+13
+$19.90 Reference Price
+Amazon Ess Women Microfiber Panty 6-Pk, Black, L
+12 hours left to buy
 $
 6
 29
 $14.99 Reference Price
 Adult Thermometer White
-13 hours left to buy
+12 hours left to buy
 $
 4
 99
 $7.99 Reference Price
 100 Cotton Balls and 100 Round Cotton Pads
-13 hours left to buy
+12 hours left to buy
 $
 44
 27
 $110.00 Reference Price
 Amazon Basics Counter Bar Stool 24", Black, 2-Set
-13 hours left to buy
-$
-22
-99
-FurReal Sally The Silly Hippo Interactive Plush
-13 hours left to buy
+12 hours left to buy
 $
 21
 41
 $54.95 Reference Price
 Lenox Butterfly Meadow Beehive Covered Butter Dish
-13 hours left to buy
+12 hours left to buy
 $
 8
 56
 $30.90 Reference Price
 Amazon Ess Women Slip-On Loafer, Navy Suede, 8.5
-13 hours left to buy
+12 hours left to buy
 $
 8
 56
 $21.90 Reference Price
 Amazon Ess Men Slim Utility Shirt, Indigo, XXL
-13 hours left to buy
+12 hours left to buy
 $
 4
 89
 $11.69 Reference Price
 Nads Natural Brazilian and Bikini Wax 4.9 oz
-13 hours left to buy
+12 hours left to buy
 $
 24
 99
 $99.99 Reference Price
 JLab Buds Talk USB Gaming Streaming Microphone
-13 hours left to buy
+12 hours left to buy
 $
 23
 99
 $32.51 Reference Price
 Mind Reader Chair Mat, Clear
-13 hours left to buy
+12 hours left to buy
+$
+22
+99
+FurReal Sally The Silly Hippo Interactive Plush
+12 hours left to buy
 $
 12
 59
 $29.99 Reference Price
 Kemei KM-2299 Cordless Hair Clippers Black
-13 hours left to buy
+12 hours left to buy
 New Today
 They even have that "new deal" smell!
 Shop all New Today

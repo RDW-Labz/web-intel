@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T11:21:38-06:00",
+ "generated_at": "2026-12-13T11:34:05-06:00",
  "checked": 16,
  "present": 16,
  "changed": 0,
@@ -7,164 +7,164 @@
  "errors": 0,
  "results": [
   {
-   "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-   "checked_at": "2026-12-13T11:20:50-06:00",
-   "quote_sha256": "8a3fa0801c072629e56392ac309e5caa1dba24f952d522c311157c776821247f",
-   "expected_sha256": "7ae867f0604fb6043e2f7cac94cfc3ef1a5bf5664981fa106004d8df48521ba6",
-   "method": "http",
-   "live_sha256": "7ae867f0604fb6043e2f7cac94cfc3ef1a5bf5664981fa106004d8df48521ba6",
-   "live_text_chars": 10674,
-   "text_unchanged": true,
-   "result": "PRESENT",
-   "live_quote_sha256": "8a3fa0801c072629e56392ac309e5caa1dba24f952d522c311157c776821247f"
-  },
-  {
-   "url": "https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
-   "checked_at": "2026-12-13T11:20:51-06:00",
-   "quote_sha256": "1dc6dbb5325cd5fa1ad879158964b0b30a2d0db1d3bf9d8823e291ed722b7fcc",
-   "expected_sha256": "746dc0338308942e29924430f02e78736a55084bbef6eebce379b6e7631a32f9",
-   "method": "http-json",
-   "live_sha256": "746dc0338308942e29924430f02e78736a55084bbef6eebce379b6e7631a32f9",
-   "live_text_chars": 862,
-   "text_unchanged": true,
-   "result": "PRESENT",
-   "live_quote_sha256": "1dc6dbb5325cd5fa1ad879158964b0b30a2d0db1d3bf9d8823e291ed722b7fcc"
-  },
-  {
    "url": "https://www.apache.org/licenses/LICENSE-2.0",
-   "checked_at": "2026-12-13T11:20:52-06:00",
-   "quote_sha256": "be368a3243f83f1627336e9df38b517c68b2c7939f3db1240d071187cb7ef740",
+   "checked_at": "2026-12-13T11:33:24-06:00",
+   "quote_sha256": "b2cfd532e394b2bf9d2923d65e50e0424e049431277ed067d0d8bd5b1fcc34ef",
    "expected_sha256": "3437eb46dbe31e9db4aa3823b5b12c5fade8df6cdf2b3b2ffdcbb129709ab90f",
    "method": "http",
    "live_sha256": "3437eb46dbe31e9db4aa3823b5b12c5fade8df6cdf2b3b2ffdcbb129709ab90f",
    "live_text_chars": 12954,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "be368a3243f83f1627336e9df38b517c68b2c7939f3db1240d071187cb7ef740"
+   "live_quote_sha256": "b2cfd532e394b2bf9d2923d65e50e0424e049431277ed067d0d8bd5b1fcc34ef"
   },
   {
    "url": "https://creativecommons.org/licenses/by/4.0/",
-   "checked_at": "2026-12-13T11:20:53-06:00",
-   "quote_sha256": "5d0ee5abfac3e0812723f86ae5bbff7bb651f0276b81d43eb81066baf8ec0318",
+   "checked_at": "2026-12-13T11:33:25-06:00",
+   "quote_sha256": "a7ac119108f5c9db3a2edcc097060d37a07c29fdfb0964ec440225453cd8482d",
    "expected_sha256": "5cfc3695b2e18bc82262afdbe79f26995f7741d4f461dccc37242d95f4d914ed",
    "method": "http",
    "live_sha256": "5cfc3695b2e18bc82262afdbe79f26995f7741d4f461dccc37242d95f4d914ed",
    "live_text_chars": 4793,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "5d0ee5abfac3e0812723f86ae5bbff7bb651f0276b81d43eb81066baf8ec0318"
+   "live_quote_sha256": "a7ac119108f5c9db3a2edcc097060d37a07c29fdfb0964ec440225453cd8482d"
+  },
+  {
+   "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+   "checked_at": "2026-12-13T11:33:27-06:00",
+   "quote_sha256": "9cde4470ac5b045718cafb37ec256e0f76d1ead54c08a444aa2409bd0c57a374",
+   "expected_sha256": "7ae867f0604fb6043e2f7cac94cfc3ef1a5bf5664981fa106004d8df48521ba6",
+   "method": "http",
+   "live_sha256": "7ae867f0604fb6043e2f7cac94cfc3ef1a5bf5664981fa106004d8df48521ba6",
+   "live_text_chars": 10674,
+   "text_unchanged": true,
+   "result": "PRESENT",
+   "live_quote_sha256": "9cde4470ac5b045718cafb37ec256e0f76d1ead54c08a444aa2409bd0c57a374"
+  },
+  {
+   "url": "https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct",
+   "checked_at": "2026-12-13T11:33:28-06:00",
+   "quote_sha256": "bfcc7057d65d01f7883fb8d2b5ddb2e019849ec8b261a48aa09fe277117b186a",
+   "expected_sha256": "746dc0338308942e29924430f02e78736a55084bbef6eebce379b6e7631a32f9",
+   "method": "http-json",
+   "live_sha256": "746dc0338308942e29924430f02e78736a55084bbef6eebce379b6e7631a32f9",
+   "live_text_chars": 1197,
+   "text_unchanged": true,
+   "result": "PRESENT",
+   "live_quote_sha256": "bfcc7057d65d01f7883fb8d2b5ddb2e019849ec8b261a48aa09fe277117b186a"
+  },
+  {
+   "url": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct/blob/main/LICENSE",
+   "checked_at": "2026-12-13T11:33:29-06:00",
+   "quote_sha256": "574ac9990a4dc5e3e22e9da2edbf4e660dca609e12028cc53e4f8916ac6ea46d",
+   "expected_sha256": "02a6ba2cc9d633ddce22c2680230e4d23c15a5d1ebc24fb1e040cfa2a90478e0",
+   "method": "http",
+   "live_sha256": "02a6ba2cc9d633ddce22c2680230e4d23c15a5d1ebc24fb1e040cfa2a90478e0",
+   "live_text_chars": 16037,
+   "text_unchanged": true,
+   "result": "PRESENT",
+   "live_quote_sha256": "574ac9990a4dc5e3e22e9da2edbf4e660dca609e12028cc53e4f8916ac6ea46d"
   },
   {
    "url": "https://huggingface.co/robots.txt",
-   "checked_at": "2026-12-13T11:20:55-06:00",
-   "quote_sha256": "c39919f89fffaf56842b4f7d463128fc2fab6ca73c2cc7bf69a9455aa9dffcbf",
+   "checked_at": "2026-12-13T11:33:31-06:00",
+   "quote_sha256": "0ede17c810b93fea4e86879142ac1ba99a27ccafa1f3f3922d8eaaf85bea0e63",
    "expected_sha256": "c39919f89fffaf56842b4f7d463128fc2fab6ca73c2cc7bf69a9455aa9dffcbf",
    "method": "http",
    "live_sha256": "c39919f89fffaf56842b4f7d463128fc2fab6ca73c2cc7bf69a9455aa9dffcbf",
    "live_text_chars": 67,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "c39919f89fffaf56842b4f7d463128fc2fab6ca73c2cc7bf69a9455aa9dffcbf"
+   "live_quote_sha256": "0ede17c810b93fea4e86879142ac1ba99a27ccafa1f3f3922d8eaaf85bea0e63"
   },
   {
    "url": "https://www.woot.com/robots.txt",
-   "checked_at": "2026-12-13T11:20:56-06:00",
-   "quote_sha256": "064a2ceec6172a0338e9e05f297c4d59d685193269deab1a2c7548dba1895bfe",
+   "checked_at": "2026-12-13T11:33:32-06:00",
+   "quote_sha256": "c67112bda7128882970dec08845d6d812962863bb115ada49e3720c5d3ee5e69",
    "expected_sha256": "0e0aa242e6416800df0a7246e38518203f42658b73cfb0891f5fff9524e4dec5",
    "method": "http",
    "live_sha256": "0e0aa242e6416800df0a7246e38518203f42658b73cfb0891f5fff9524e4dec5",
    "live_text_chars": 288,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "064a2ceec6172a0338e9e05f297c4d59d685193269deab1a2c7548dba1895bfe"
+   "live_quote_sha256": "c67112bda7128882970dec08845d6d812962863bb115ada49e3720c5d3ee5e69"
   },
   {
    "url": "https://openrouter.ai/api/v1/models",
-   "checked_at": "2026-12-13T11:20:57-06:00",
-   "quote_sha256": "14c7680e042b922e8f1e30f7679ec198abb4be472f8a170e30e2ae024b4eda84",
+   "checked_at": "2026-12-13T11:33:33-06:00",
+   "quote_sha256": "7cc57c4b2d7fbbadd0dd47a3d3dee1a21f9a148cbb4e673aba3fccc510056431",
    "expected_sha256": "dbd84b90506523cb0a5ae37d9a964031c31a6a5d9d8eb9eef1eea2c88ce67723",
    "method": "http-json",
-   "live_sha256": "dbd84b90506523cb0a5ae37d9a964031c31a6a5d9d8eb9eef1eea2c88ce67723",
-   "live_text_chars": 5366,
-   "text_unchanged": true,
+   "live_sha256": "783143304f293efd53769dba1d9bd88ffbc2dcc919d36ab6cdf93ba9a090efd5",
+   "live_text_chars": 2821,
+   "text_unchanged": false,
    "result": "PRESENT",
-   "live_quote_sha256": "14c7680e042b922e8f1e30f7679ec198abb4be472f8a170e30e2ae024b4eda84"
-  },
-  {
-   "url": "https://api.github.com/orgs/RDW-Labz/repos?per_page=5",
-   "checked_at": "2026-12-13T11:20:58-06:00",
-   "quote_sha256": "ee7c22b0714a2ef78a7054f8999eed01c8f1ee55c7353efcbda3f7a60af92167",
-   "expected_sha256": "f3141d49ccb6bb3dd31cc34b6e46af3906f7e1a1a316f62afd855872aa0ea5e1",
-   "method": "http-json",
-   "live_sha256": "f3141d49ccb6bb3dd31cc34b6e46af3906f7e1a1a316f62afd855872aa0ea5e1",
-   "live_text_chars": 5472,
-   "text_unchanged": true,
-   "result": "PRESENT",
-   "live_quote_sha256": "ee7c22b0714a2ef78a7054f8999eed01c8f1ee55c7353efcbda3f7a60af92167"
-  },
-  {
-   "url": "https://www.woot.com/",
-   "checked_at": "2026-12-13T11:21:00-06:00",
-   "quote_sha256": "c380f8c6c374ed1568d796a96b601648b334ff86245c0b38aa7b95bffed8ebf5",
-   "expected_sha256": "29ee67423b4c8bd29ca3f983c9c52b426db8d653bf902c9e807cadff32f8f442",
-   "method": "playwright-render(12000ms)",
-   "live_sha256": "29ee67423b4c8bd29ca3f983c9c52b426db8d653bf902c9e807cadff32f8f442",
-   "live_text_chars": 8454,
-   "text_unchanged": true,
-   "result": "PRESENT",
-   "live_quote_sha256": "c380f8c6c374ed1568d796a96b601648b334ff86245c0b38aa7b95bffed8ebf5"
+   "live_quote_sha256": "7cc57c4b2d7fbbadd0dd47a3d3dee1a21f9a148cbb4e673aba3fccc510056431"
   },
   {
    "url": "https://api.github.com/orgs/RDW-Labz",
-   "checked_at": "2026-12-13T11:21:14-06:00",
-   "quote_sha256": "f366bf8594152e7c3fd2679d9fe3ae8d925bdc528f75c07062ab13cbecaab26c",
+   "checked_at": "2026-12-13T11:33:34-06:00",
+   "quote_sha256": "78adc3901c9c5bd29df2a8a5c55d097c9ae40a52c38c8a8efabeaa92f8b4dd71",
    "expected_sha256": "b6bf5917644e0c69b413293ea14103362aa0d9d5a3953bc5243ae3ec52d8af34",
    "method": "http-json",
    "live_sha256": "b6bf5917644e0c69b413293ea14103362aa0d9d5a3953bc5243ae3ec52d8af34",
-   "live_text_chars": 567,
+   "live_text_chars": 566,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "f366bf8594152e7c3fd2679d9fe3ae8d925bdc528f75c07062ab13cbecaab26c"
+   "live_quote_sha256": "78adc3901c9c5bd29df2a8a5c55d097c9ae40a52c38c8a8efabeaa92f8b4dd71"
+  },
+  {
+   "url": "https://api.github.com/orgs/RDW-Labz/repos?per_page=100",
+   "checked_at": "2026-12-13T11:33:36-06:00",
+   "quote_sha256": "08566b1e41b9b63bff913b18672e6ab76df72f5c8b11101e11ca037f9735d9b2",
+   "expected_sha256": "53107c65ec1b2fa7d7ce7dbde73fa611cc0f2884a02b63ea98fddf315de45539",
+   "method": "http-json",
+   "live_sha256": "53107c65ec1b2fa7d7ce7dbde73fa611cc0f2884a02b63ea98fddf315de45539",
+   "live_text_chars": 2772,
+   "text_unchanged": true,
+   "result": "PRESENT",
+   "live_quote_sha256": "08566b1e41b9b63bff913b18672e6ab76df72f5c8b11101e11ca037f9735d9b2"
   },
   {
    "url": "https://2captcha.com/pricing",
-   "checked_at": "2026-12-13T11:21:15-06:00",
-   "quote_sha256": "4f4addfbd9c5c29cbba8ae393ac5377b145e3a8698e59854ec6d08559dbdb06b",
+   "checked_at": "2026-12-13T11:33:38-06:00",
+   "quote_sha256": "6d2633c118192d5fefda626faaf6ea640e0a4880cb0451f541ebd73782b56af7",
    "expected_sha256": "2aaf2d89ee3c43f0003492bbc90f1373dda21c60ebe9b34390ce0cff6ef195fc",
    "method": "http",
    "live_sha256": "2aaf2d89ee3c43f0003492bbc90f1373dda21c60ebe9b34390ce0cff6ef195fc",
    "live_text_chars": 8317,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "4f4addfbd9c5c29cbba8ae393ac5377b145e3a8698e59854ec6d08559dbdb06b"
+   "live_quote_sha256": "6d2633c118192d5fefda626faaf6ea640e0a4880cb0451f541ebd73782b56af7"
   },
   {
    "url": "https://anti-captcha.com/",
-   "checked_at": "2026-12-13T11:21:17-06:00",
-   "quote_sha256": "ad62ec434f28ce43f0bb9fa41cec736abb55fdddf6611392c407e32761b5c494",
+   "checked_at": "2026-12-13T11:33:39-06:00",
+   "quote_sha256": "bc403942b482c35b60d43016faccf1d25bac545dcfb0be3cd560a2e4bf9a4ac5",
    "expected_sha256": "abe79a8a8d3497ff53c305a650fde9f6fe97039f064eca1b2d0645ef9aab5f60",
    "method": "http",
    "live_sha256": "abe79a8a8d3497ff53c305a650fde9f6fe97039f064eca1b2d0645ef9aab5f60",
    "live_text_chars": 3811,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "ad62ec434f28ce43f0bb9fa41cec736abb55fdddf6611392c407e32761b5c494"
+   "live_quote_sha256": "bc403942b482c35b60d43016faccf1d25bac545dcfb0be3cd560a2e4bf9a4ac5"
   },
   {
    "url": "https://www.capsolver.com/",
-   "checked_at": "2026-12-13T11:21:18-06:00",
-   "quote_sha256": "0ec5a136be3c246ea69203ff6cf452c45ca1a24d389d496f53ec46fac5027e4f",
+   "checked_at": "2026-12-13T11:33:41-06:00",
+   "quote_sha256": "d47ac9b21193d27d09a21f129384ba3c7e177453aa0add4ada225059e1f1971a",
    "expected_sha256": "88dcc72ec9044bc17170cdc732f116b0883ce44c8839720e858b8b1454ed1e7d",
    "method": "http",
    "live_sha256": "88dcc72ec9044bc17170cdc732f116b0883ce44c8839720e858b8b1454ed1e7d",
    "live_text_chars": 7682,
    "text_unchanged": true,
    "result": "PRESENT",
-   "live_quote_sha256": "0ec5a136be3c246ea69203ff6cf452c45ca1a24d389d496f53ec46fac5027e4f"
+   "live_quote_sha256": "d47ac9b21193d27d09a21f129384ba3c7e177453aa0add4ada225059e1f1971a"
   },
   {
    "url": "https://capmonster.cloud/en/",
-   "checked_at": "2026-12-13T11:21:20-06:00",
+   "checked_at": "2026-12-13T11:33:43-06:00",
    "quote_sha256": "057d76d63778535245d54326bea2d9381cb62fe8c3196eda5ccb3161c088644a",
    "expected_sha256": "861a9760cf5e8fb559c5c618106e7aa1ff18a5a0a6158297c93638a8b000960e",
    "method": "http",
@@ -175,28 +175,28 @@
    "live_quote_sha256": "057d76d63778535245d54326bea2d9381cb62fe8c3196eda5ccb3161c088644a"
   },
   {
-   "url": "https://openrouter.ai/models?order=newest",
-   "checked_at": "2026-12-13T11:21:22-06:00",
-   "quote_sha256": "0f9d4d4f2921e11394fc75628ac9505b779019331f1284641a5c7d23bfb3418c",
-   "expected_sha256": "9d353fbb0dd4e0860e346d5e60ea2e80e10cd4d3de9e168f1637cf9f1596683d",
+   "url": "https://www.woot.com/",
+   "checked_at": "2026-12-13T11:33:45-06:00",
+   "quote_sha256": "e3975ce6eb4995e916fea76ac6ebe35da003eb69f9f5cd0330c08f615ad108a0",
+   "expected_sha256": "6f85e1dd8ed3d8caf7dd6b09f69f66cc48aa34a8c0168955bde059e787747d84",
    "method": "playwright-render(12000ms)",
-   "live_sha256": "2b3c208d34f96eee0324bb54ab883132e642074c993550594f4ab802e752bd7a",
+   "live_sha256": "6f85e1dd8ed3d8caf7dd6b09f69f66cc48aa34a8c0168955bde059e787747d84",
+   "live_text_chars": 8454,
+   "text_unchanged": true,
+   "result": "PRESENT",
+   "live_quote_sha256": "e3975ce6eb4995e916fea76ac6ebe35da003eb69f9f5cd0330c08f615ad108a0"
+  },
+  {
+   "url": "https://openrouter.ai/models?order=newest",
+   "checked_at": "2026-12-13T11:33:51-06:00",
+   "quote_sha256": "5b3b98a1672e5d205662272c882add2367d622f54c3ca18317196791dcc87d62",
+   "expected_sha256": "00f46ce425c9f75ed05dea5afa44c6567764aeb4d1f039c3384b71ab55ff1f8f",
+   "method": "playwright-render(12000ms)",
+   "live_sha256": "951fe600e36615e6fdd0769991d2e8fb30634b07eb8de13c7bdcabb8aa914fc3",
    "live_text_chars": 9281,
    "text_unchanged": false,
    "result": "PRESENT",
-   "live_quote_sha256": "0f9d4d4f2921e11394fc75628ac9505b779019331f1284641a5c7d23bfb3418c"
-  },
-  {
-   "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
-   "checked_at": "2026-12-13T11:21:37-06:00",
-   "quote_sha256": "9cacedfb2727274ae97f13e7ea82232da6f069de1246585d00dc40062554ce8d",
-   "expected_sha256": "c0ce83e35fe5d08830446c0921d094bc561566f09debe1946fa9ad89106eea8d",
-   "method": "http",
-   "live_sha256": "c0ce83e35fe5d08830446c0921d094bc561566f09debe1946fa9ad89106eea8d",
-   "live_text_chars": 10253,
-   "text_unchanged": true,
-   "result": "PRESENT",
-   "live_quote_sha256": "9cacedfb2727274ae97f13e7ea82232da6f069de1246585d00dc40062554ce8d"
+   "live_quote_sha256": "5b3b98a1672e5d205662272c882add2367d622f54c3ca18317196791dcc87d62"
   }
  ]
 }

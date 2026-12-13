@@ -1,6 +1,6 @@
 # SITES.md - what worked per site
 
-Generated 2026-12-13T11:20:44-06:00 from `index/sites.json`. Newest fetch wins.
+Generated 2026-12-13T11:34:15-06:00 from `index/sites.json`. Newest fetch wins.
 
 Rate default: 1 request/second/URL, one page per call. Raise only per site, deliberately.
 
@@ -8,14 +8,14 @@ Rate default: 1 request/second/URL, one page per call. Raise only per site, deli
 |---|---|---|---|---|---|---|
 | 2captcha.com | 1 | 1 | 0 | http x1 | allow (no rule) |  |
 | anti-captcha.com | 1 | 1 | 0 | http x1 | allow (no rule) |  |
-| api.github.com | 3 | 3 | 0 | http-json x3 | allow (no rule) |  |
+| api.github.com | 2 | 2 | 0 | http-json x2 | allow (no rule) |  |
 | capmonster.cloud | 1 | 1 | 0 | http x1 | allow (no rule) |  |
-| creativecommons.org | 2 | 2 | 0 | http x2 | allow (no rule) |  |
-| huggingface.co | 6 | 6 | 0 | http x4, http-json x2 | allow (ALLOW / (group *)) |  |
-| openrouter.ai | 3 | 3 | 0 | http-json x2, playwright-render(12000ms) x1 | allow (ALLOW / (group *)) |  |
-| www.apache.org | 3 | 3 | 0 | http x3 | allow (no rule) |  |
+| creativecommons.org | 1 | 1 | 0 | http x1 | allow (no rule) |  |
+| huggingface.co | 4 | 4 | 0 | http x3, http-json x1 | allow (ALLOW / (group *)) |  |
+| openrouter.ai | 2 | 2 | 0 | http-json x1, playwright-render(12000ms) x1 | allow (ALLOW / (group *)) |  |
+| www.apache.org | 1 | 1 | 0 | http x1 | allow (no rule) |  |
 | www.capsolver.com | 1 | 1 | 0 | http x1 | allow (ALLOW / (group *)) |  |
-| www.woot.com | 4 | 4 | 0 | http x2, playwright-render(12000ms) x2 | allow (no rule) |  |
+| www.woot.com | 4 | 4 | 0 | http x1, playwright-render(12000ms) x3 | allow (no rule) |  |
 
 ## Render lane
 

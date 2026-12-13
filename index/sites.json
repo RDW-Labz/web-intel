@@ -3,15 +3,15 @@
   "failed": 0,
   "failures": [],
   "fetches": 1,
-  "first_seen": "2026-12-13T11:18:46-06:00",
-  "last_seen": "2026-12-13T11:18:46-06:00",
+  "first_seen": "2026-12-13T11:27:33-06:00",
+  "last_seen": "2026-12-13T11:27:33-06:00",
   "methods": {
    "http": 1
   },
   "ok": 1,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:46-06:00",
+   "checked_at": "2026-12-13T11:27:33-06:00",
    "rule": null
   }
  },
@@ -19,31 +19,31 @@
   "failed": 0,
   "failures": [],
   "fetches": 1,
-  "first_seen": "2026-12-13T11:18:48-06:00",
-  "last_seen": "2026-12-13T11:18:48-06:00",
+  "first_seen": "2026-12-13T11:27:36-06:00",
+  "last_seen": "2026-12-13T11:27:36-06:00",
   "methods": {
    "http": 1
   },
   "ok": 1,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:48-06:00",
+   "checked_at": "2026-12-13T11:27:36-06:00",
    "rule": null
   }
  },
  "api.github.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 3,
-  "first_seen": "2026-12-13T11:18:13-06:00",
-  "last_seen": "2026-12-13T11:18:45-06:00",
+  "fetches": 2,
+  "first_seen": "2026-12-13T11:27:30-06:00",
+  "last_seen": "2026-12-13T11:27:31-06:00",
   "methods": {
-   "http-json": 3
+   "http-json": 2
   },
-  "ok": 3,
+  "ok": 2,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:45-06:00",
+   "checked_at": "2026-12-13T11:27:31-06:00",
    "rule": null
   }
  },
@@ -51,81 +51,81 @@
   "failed": 0,
   "failures": [],
   "fetches": 1,
-  "first_seen": "2026-12-13T11:18:51-06:00",
-  "last_seen": "2026-12-13T11:18:51-06:00",
+  "first_seen": "2026-12-13T11:27:46-06:00",
+  "last_seen": "2026-12-13T11:27:46-06:00",
   "methods": {
    "http": 1
   },
   "ok": 1,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:51-06:00",
+   "checked_at": "2026-12-13T11:27:46-06:00",
    "rule": null
   }
  },
  "creativecommons.org": {
   "failed": 0,
   "failures": [],
-  "fetches": 2,
-  "first_seen": "2026-12-13T11:18:07-06:00",
-  "last_seen": "2026-12-13T11:18:38-06:00",
+  "fetches": 1,
+  "first_seen": "2026-12-13T11:27:18-06:00",
+  "last_seen": "2026-12-13T11:27:18-06:00",
   "methods": {
-   "http": 2
+   "http": 1
   },
-  "ok": 2,
+  "ok": 1,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:38-06:00",
+   "checked_at": "2026-12-13T11:27:18-06:00",
    "rule": null
   }
  },
  "huggingface.co": {
   "failed": 0,
   "failures": [],
-  "fetches": 6,
-  "first_seen": "2026-12-13T11:18:04-06:00",
-  "last_seen": "2026-12-13T11:18:39-06:00",
+  "fetches": 4,
+  "first_seen": "2026-12-13T11:27:19-06:00",
+  "last_seen": "2026-12-13T11:27:25-06:00",
   "methods": {
-   "http": 4,
-   "http-json": 2
+   "http": 3,
+   "http-json": 1
   },
-  "ok": 6,
+  "ok": 4,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:39-06:00",
+   "checked_at": "2026-12-13T11:27:25-06:00",
    "rule": "ALLOW / (group *)"
   }
  },
  "openrouter.ai": {
   "failed": 0,
   "failures": [],
-  "fetches": 3,
-  "first_seen": "2026-12-13T11:18:11-06:00",
-  "last_seen": "2026-12-13T11:19:09-06:00",
+  "fetches": 2,
+  "first_seen": "2026-12-13T11:27:28-06:00",
+  "last_seen": "2026-12-13T11:28:01-06:00",
   "methods": {
-   "http-json": 2,
+   "http-json": 1,
    "playwright-render(12000ms)": 1
   },
-  "ok": 3,
+  "ok": 2,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:19:09-06:00",
+   "checked_at": "2026-12-13T11:28:01-06:00",
    "rule": "ALLOW / (group *)"
   }
  },
  "www.apache.org": {
   "failed": 0,
   "failures": [],
-  "fetches": 3,
-  "first_seen": "2026-12-13T11:18:06-06:00",
-  "last_seen": "2026-12-13T11:20:43-06:00",
+  "fetches": 1,
+  "first_seen": "2026-12-13T11:27:17-06:00",
+  "last_seen": "2026-12-13T11:27:17-06:00",
   "methods": {
-   "http": 3
+   "http": 1
   },
-  "ok": 3,
+  "ok": 1,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:20:43-06:00",
+   "checked_at": "2026-12-13T11:27:17-06:00",
    "rule": null
   }
  },
@@ -133,15 +133,15 @@
   "failed": 0,
   "failures": [],
   "fetches": 1,
-  "first_seen": "2026-12-13T11:18:49-06:00",
-  "last_seen": "2026-12-13T11:18:49-06:00",
+  "first_seen": "2026-12-13T11:27:42-06:00",
+  "last_seen": "2026-12-13T11:27:42-06:00",
   "methods": {
    "http": 1
   },
   "ok": 1,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:49-06:00",
+   "checked_at": "2026-12-13T11:27:42-06:00",
    "rule": "ALLOW / (group *)"
   }
  },
@@ -149,16 +149,16 @@
   "failed": 0,
   "failures": [],
   "fetches": 4,
-  "first_seen": "2026-12-13T11:18:10-06:00",
-  "last_seen": "2026-12-13T11:18:54-06:00",
+  "first_seen": "2026-12-13T11:27:27-06:00",
+  "last_seen": "2026-12-13T11:33:10-06:00",
   "methods": {
-   "http": 2,
-   "playwright-render(12000ms)": 2
+   "http": 1,
+   "playwright-render(12000ms)": 3
   },
   "ok": 4,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T11:18:54-06:00",
+   "checked_at": "2026-12-13T11:33:10-06:00",
    "rule": null
   }
  }

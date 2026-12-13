@@ -1,7 +1,7 @@
 URL: https://openrouter.ai/models?order=newest
-FETCHED_AT: 2026-12-13T11:19:09-06:00
+FETCHED_AT: 2026-12-13T11:28:01-06:00
 METHOD: playwright-render(12000ms)
-SHA256: 9d353fbb0dd4e0860e346d5e60ea2e80e10cd4d3de9e168f1637cf9f1596683d
+SHA256: 00f46ce425c9f75ed05dea5afa44c6567764aeb4d1f039c3384b71ab55ff1f8f
 
 Skip to content
 Search
@@ -87,7 +87,7 @@ Dec 11, 2026
 $4/M input tokens
 $20/M output tokens
 OpenAI: GPT-6.3 Astra
-188B tokens
+189B tokens
 
 GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agentic coding, frontend and physical engineering, and professional work, with stronger visual understanding and better collaboration on long projects. OpenAI reports new highs on Terminal-Bench 4.1 and Vals Code Migration, and faster standard and fast modes than GPT-6.2 Astra at the same price.
 
@@ -106,7 +106,7 @@ by black-forest-labs
 Dec 9, 2026
 from $0.05/second
 Google: Nano Banana 3
-4.73B tokens
+4.74B tokens
 
 Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1. It accepts text and image inputs and returns images with optional text. It adds native alpha transparency for PNG output, layer decomposition that splits an image into transparent layers plus a clean background, and object segmentation onto a transparent background. It supports 1K, 2K, and 4K output plus extended aspect ratios via the image_config API Parameter.
 
@@ -214,7 +214,7 @@ Dec 4, 2026
 $0.024/M input tokens
 $0.144/M output tokens
 Qwen: Qwen4 35B A3B (TEE)
-9.24B tokens
+9.25B tokens
 
 Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, and it reads images and video as well as text. As a sparse mixture-of-experts model with 3B active / 35B total parameters, it is positioned as the efficient, self-hostable member of the Qwen4 family.  Reasoning is on by default and can be set to low, high, or xhigh, or turned off.
 
