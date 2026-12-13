@@ -34,9 +34,12 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 - **Fetched**: 2026-12-13 15:13:33–15:13:59 CT, full cycle 25.8 s, `Result=success`, `ExecMainStatus=0`
 - **Licence**: N/A — these are our sites and public APIs; no third-party content is stored beyond
   our own `raw/` text and the `use=reference` excerpt rule below
-- **Summary**: there was no scheduled scrape job on any box (0 systemd timers, 0 crontabs, 1 Hermes cron
-  job on `nanoink-texas-finish`, 0 of 13 enabled Manic routines — 42 total — invoking a fetcher; the only
-  other external-API job is the 5090's `cf-billing-watch` reading our own Cloudflare account). One was created:
+- **Summary**: no scheduled content scrape existed on the 5090, dev5 or z13 (0 crontabs anywhere — none of
+  those boxes even has `crontab` installed; 1 Hermes cron job, `nanoink-texas-finish`, which is ssh work on
+  Vast; 0 of 13 enabled Manic routines — 42 total — invoking a fetcher). The only jobs that touch an external
+  URL are health/freshness probes of our own feeds: the 5090's `nanospatial-feed-mirror` (rsync from z13),
+  z13's `nanospatial-feed-watch.sh` (probes nanospatial.ai and nano-spatial.pages.dev), and the 5090's
+  `cf-billing-watch` (our own Cloudflare account API). None of them fetches content. One real scrape cycle was created:
   `webintel-daily-scrape.timer` runs `scraper/daily_scrape.py` at 06:20 America/Chicago, next run
   2026-12-14 06:20:20 CT, `Persistent=true`. First full cycle 9/9 required sites passed — GitHub org
   repos, Hugging Face model API, OpenRouter models API, nanospatial sitemap (feed-xml), nanospatial
