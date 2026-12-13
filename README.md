@@ -5,6 +5,8 @@ that fills it. Other bots read `KNOWLEDGE.md` instead of re-browsing.
 
 Canonical remote: Gitea `RDW-Labz/web-intel` at http://10.10.10.84:3000
 (GitHub `RDW-Labz/web-intel` is the mirror).
+Public mirror: github.com/jmacluer-design/web-intel carries `KNOWLEDGE.md` and
+`SITES.md` only, with wording that does not point at the private evidence paths.
 
 ## What is here
 
