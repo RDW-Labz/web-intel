@@ -34,38 +34,39 @@
  "api.github.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 10,
+  "fetches": 11,
   "first_seen": "2026-12-13T11:27:30-06:00",
-  "last_seen": "2026-12-13T15:15:51-06:00",
+  "last_seen": "2026-12-14T06:20:18-06:00",
   "methods": {
-   "http-json": 10
+   "http-json": 11
   },
-  "ok": 10,
+  "ok": 11,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T15:15:51-06:00",
+   "checked_at": "2026-12-14T06:20:18-06:00",
    "note": "no robots.txt",
    "rule": null,
    "status": 404
   }
  },
  "api.woot.com": {
-  "failed": 3,
+  "failed": 4,
   "failures": [
    "2026-12-13T15:13:21-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers",
    "2026-12-13T15:13:58-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers",
-   "2026-12-13T15:16:15-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers"
+   "2026-12-13T15:16:15-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers",
+   "2026-12-14T06:21:00-06:00 robots disallowed: robots HTTP 403 - site refuses crawlers"
   ],
-  "fetches": 3,
+  "fetches": 4,
   "first_seen": "2026-12-13T15:13:21-06:00",
-  "last_seen": "2026-12-13T15:16:15-06:00",
+  "last_seen": "2026-12-14T06:21:00-06:00",
   "methods": {
-   "robots-guard": 3
+   "robots-guard": 4
   },
   "ok": 0,
   "robots": {
    "allowed": false,
-   "checked_at": "2026-12-13T15:16:15-06:00",
+   "checked_at": "2026-12-14T06:21:00-06:00",
    "note": "robots HTTP 403 - site refuses crawlers",
    "rule": null,
    "status": 403
@@ -90,16 +91,16 @@
  "cluerholdings.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 3,
+  "fetches": 4,
   "first_seen": "2026-12-13T15:13:03-06:00",
-  "last_seen": "2026-12-13T15:15:58-06:00",
+  "last_seen": "2026-12-14T06:20:38-06:00",
   "methods": {
-   "http": 3
+   "http": 4
   },
-  "ok": 3,
+  "ok": 4,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T15:15:58-06:00",
+   "checked_at": "2026-12-14T06:20:38-06:00",
    "note": "ALLOW / (group *)",
    "rule": "ALLOW / (group *)",
    "status": 200
@@ -156,16 +157,16 @@
  "game.cluerholdings.com": {
   "failed": 0,
   "failures": [],
-  "fetches": 3,
+  "fetches": 4,
   "first_seen": "2026-12-13T15:13:04-06:00",
-  "last_seen": "2026-12-13T15:15:59-06:00",
+  "last_seen": "2026-12-14T06:20:44-06:00",
   "methods": {
-   "http": 3
+   "http": 4
   },
-  "ok": 3,
+  "ok": 4,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T15:15:59-06:00",
+   "checked_at": "2026-12-14T06:20:44-06:00",
    "note": "ALLOW / (group *)",
    "rule": "ALLOW / (group *)",
    "status": 200
@@ -190,17 +191,17 @@
  "huggingface.co": {
   "failed": 0,
   "failures": [],
-  "fetches": 7,
+  "fetches": 8,
   "first_seen": "2026-12-13T11:27:19-06:00",
-  "last_seen": "2026-12-13T15:15:52-06:00",
+  "last_seen": "2026-12-14T06:20:25-06:00",
   "methods": {
    "http": 3,
-   "http-json": 4
+   "http-json": 5
   },
-  "ok": 7,
+  "ok": 8,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T15:15:52-06:00",
+   "checked_at": "2026-12-14T06:20:25-06:00",
    "note": "ALLOW / (group *)",
    "rule": "ALLOW / (group *)",
    "status": 200
@@ -209,17 +210,17 @@
  "nanospatial.ai": {
   "failed": 0,
   "failures": [],
-  "fetches": 8,
+  "fetches": 10,
   "first_seen": "2026-12-13T12:36:08-06:00",
-  "last_seen": "2026-12-13T15:15:56-06:00",
+  "last_seen": "2026-12-14T06:20:37-06:00",
   "methods": {
-   "feed-xml": 4,
-   "http": 4
+   "feed-xml": 5,
+   "http": 5
   },
-  "ok": 8,
+  "ok": 10,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T15:15:56-06:00",
+   "checked_at": "2026-12-14T06:20:37-06:00",
    "note": "ALLOW / (group *)",
    "rule": "ALLOW / (group *)",
    "status": 200
@@ -228,17 +229,17 @@
  "openrouter.ai": {
   "failed": 0,
   "failures": [],
-  "fetches": 8,
+  "fetches": 10,
   "first_seen": "2026-12-13T11:27:28-06:00",
-  "last_seen": "2026-12-13T15:16:02-06:00",
+  "last_seen": "2026-12-14T06:20:46-06:00",
   "methods": {
-   "http-json": 4,
-   "playwright-render(12000ms)": 4
+   "http-json": 5,
+   "playwright-render(12000ms)": 5
   },
-  "ok": 8,
+  "ok": 10,
   "robots": {
    "allowed": true,
-   "checked_at": "2026-12-13T15:16:02-06:00",
+   "checked_at": "2026-12-14T06:20:46-06:00",
    "note": "ALLOW / (group *)",
    "rule": "ALLOW / (group *)",
    "status": 200
@@ -249,17 +250,17 @@
   "failures": [
    "2026-12-13T15:12:28-06:00 robots disallowed: robots HTTP 401"
   ],
-  "fetches": 4,
+  "fetches": 5,
   "first_seen": "2026-12-13T15:12:28-06:00",
-  "last_seen": "2026-12-13T15:16:00-06:00",
+  "last_seen": "2026-12-14T06:20:45-06:00",
   "methods": {
-   "http": 3,
+   "http": 4,
    "robots-guard": 1
   },
-  "ok": 3,
+  "ok": 4,
   "robots": {
    "allowed": null,
-   "checked_at": "2026-12-13T15:16:00-06:00",
+   "checked_at": "2026-12-14T06:20:45-06:00",
    "note": "robots HTTP 401 - unavailable (RFC 9309 allows; rule unknown)",
    "rule": null,
    "status": 401

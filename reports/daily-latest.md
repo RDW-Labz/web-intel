@@ -1,6 +1,6 @@
-# Daily scrape - 2026-12-13
+# Daily scrape - 2026-12-14
 
-Run 2026-12-13T15:15:51-06:00 -> 2026-12-13T15:16:17-06:00 CT on Dev5 (Python 3.14.8). Plan v2. Machine record: `reports/daily-2026-12-13.json`.
+Run 2026-12-14T06:20:18-06:00 -> 2026-12-14T06:21:02-06:00 CT on Dev5 (Python 3.14.8). Plan v2. Machine record: `reports/daily-2026-12-14.json`.
 
 **Required 9/9 passed, 0 failed. Optional 0/1.** image-ocr 24/24 on the labelled corpus.
 
@@ -14,7 +14,7 @@ Run 2026-12-13T15:15:51-06:00 -> 2026-12-13T15:16:17-06:00 CT on Dev5 (Python 3.
 | cluerholdings.com home | ours | plain-http | PASS | http 200 655c lic=UNVERIFIED |
 | game.cluerholdings.com library | ours | plain-http | PASS | http 200 3389c lic=UNVERIFIED |
 | scattermind.app healthz | ours | plain-http | PASS | http 200 2c lic=UNVERIFIED |
-| OpenRouter models page (JS shell) | terms allow | render-js | PASS | playwright-render(12000ms) 200 9281c lic=UNVERIFIED |
+| OpenRouter models page (JS shell) | terms allow | render-js | PASS | playwright-render(12000ms) 200 8941c lic=UNVERIFIED |
 | Woot (feed/API only) | feed/API only - never rendered, never a product path | - | SKIP | error: robots disallowed: robots HTTP 403 - site refuses crawlers |
 
 ## Route ladder runs
@@ -23,58 +23,58 @@ Run 2026-12-13T15:15:51-06:00 -> 2026-12-13T15:16:17-06:00 CT on Dev5 (Python 3.
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| feed-api | PASS | http-json 200 2773c lic=N/A (API response) | 639 |
+| feed-api | PASS | http-json 200 2773c lic=N/A (API response) | 5913 |
 
 ### Hugging Face model API - Qwen3-Coder-30B-A3B - https://huggingface.co/api/models/Qwen/Qwen3-Coder-30B-A3B-Instruct
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| feed-api | PASS | http-json 200 1197c lic=N/A (API response) | 242 |
+| feed-api | PASS | http-json 200 1197c lic=N/A (API response) | 279 |
 
 ### OpenRouter model list (API) - https://openrouter.ai/api/v1/models
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| feed-api | PASS | http-json 200 2821c lic=N/A (API response) | 347 |
+| feed-api | PASS | http-json 200 2821c lic=N/A (API response) | 299 |
 
 ### nanospatial.ai sitemap - https://nanospatial.ai/sitemap.xml
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| feed-api | PASS | feed-xml 200 234c lic=N/A (feed response) | 309 |
+| feed-api | PASS | feed-xml 200 234c lic=N/A (feed response) | 8443 |
 
 ### nanospatial.ai home - https://nanospatial.ai/
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| plain-http | PASS | http 200 1703c lic=UNVERIFIED | 366 |
+| plain-http | PASS | http 200 1703c lic=UNVERIFIED | 198 |
 
 ### cluerholdings.com home - https://cluerholdings.com/
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| plain-http | PASS | http 200 655c lic=UNVERIFIED | 441 |
+| plain-http | PASS | http 200 655c lic=UNVERIFIED | 4470 |
 
 ### game.cluerholdings.com library - https://game.cluerholdings.com/
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| plain-http | PASS | http 200 3389c lic=UNVERIFIED | 331 |
+| plain-http | PASS | http 200 3389c lic=UNVERIFIED | 295 |
 
 ### scattermind.app healthz - https://scattermind.app/healthz
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| plain-http | PASS | http 200 2c lic=UNVERIFIED | 323 |
+| plain-http | PASS | http 200 2c lic=UNVERIFIED | 354 |
 
 ### OpenRouter models page (JS shell) - https://openrouter.ai/models
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| render-js | PASS | playwright-render(12000ms) 200 9281c lic=UNVERIFIED | 12737 |
+| render-js | PASS | playwright-render(12000ms) 200 8941c lic=UNVERIFIED | 12865 |
 
 ### Woot (feed/API only) - https://api.woot.com/v1/deals
 
 | route | ok | detail | ms |
 |---|---|---|---|
-| feed-api | FAIL | error: robots disallowed: robots HTTP 403 - site refuses crawlers | 140 |
+| feed-api | FAIL | error: robots disallowed: robots HTTP 403 - site refuses crawlers | 165 |

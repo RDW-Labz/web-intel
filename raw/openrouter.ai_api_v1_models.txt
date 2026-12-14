@@ -1,10 +1,10 @@
 URL: https://openrouter.ai/api/v1/models
-FETCHED_AT: 2026-12-13T15:15:54-06:00
+FETCHED_AT: 2026-12-14T06:20:26-06:00
 METHOD: http-json
-SHA256: 84cb82b64cf33ca56aa649893b059127a77d8a43b494d0ec465454c4ab1fa051
+SHA256: 28cf3ffeb87d4e35801ce346d5037c9bb3ab3c83a90e3b078cf9311b9183e88e
 
-API JSON, 928222 bytes parsed
-top-level: data(466), total_count(466), links(1)
+API JSON, 933125 bytes parsed
+top-level: data(468), total_count(468), links(1)
 
 first 3 of data:
 {"id": "openai/gpt-6.3-astra", "canonical_slug": "openai/gpt-6.3-astra-20261211", "hugging_face_id": null, "is_open_weight": false, "name": "OpenAI: GPT-6.3 Astra", "created": 1796996550, "description": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. It is suited for agen…", "context_length": 1050000, "architecture": {"modality": "text+image+file+audio->text", "input_modalities": "[4 items]", "output_modalities": "[1 items]", "tokenizer": "GPT", "instruct_type": null}, "pricing": {"prompt": "0.000008", "completion": "0.00004", "web_search": "0.01", "input_cache_read": "0.0000004", "input_cache_write": "0.00001", "overrides": "[1 items]"}, "top_provider": {"context_length": 1050000, "max_completion_tokens": 128000, "is_moderated": true}, "per_request_limits": null, "supported_parameters": "[10 items]", "default_parameters": {}, "supporte

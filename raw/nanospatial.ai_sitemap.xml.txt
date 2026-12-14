@@ -1,5 +1,5 @@
 URL: https://nanospatial.ai/sitemap.xml
-FETCHED_AT: 2026-12-13T15:15:55-06:00
+FETCHED_AT: 2026-12-14T06:20:27-06:00
 METHOD: feed-xml
 SHA256: 1677cff672983fd18685950e52def97a0d3d8c1955eb6f7be1bdf62a0cd7441c
 
