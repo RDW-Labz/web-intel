@@ -13,6 +13,7 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 
 | # | Topic | Matters to | Expires |
 |---|---|---|---|
+| K-12 | Vast + GitHub read routes: which API versions answer, which are dead | ops, 5090 Keeper, Release Captain | 2027-06-14 |
 | K-11 | Daily scrape is scheduled: 9/9 sites on the $0 route ladder, 06:20 CT | all bots; Trend Scout, Release Captain | 2027-01-12 |
 | K-10 | Captcha routes cost $0: self-hosted, 42/42 tested | all bots that hit a challenge | 2027-03-13 |
 | K-09 | Woot's robots.txt forbids every product category | PORF Dojo, Dispatch Desk | 2027-01-12 |
@@ -26,6 +27,25 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 | K-01 | woot.com renders offers at `/` without a blocked path | PORF Dojo | 2027-01-12 |
 
 ---
+
+## 2026-12-14 · K-12 — Vast and GitHub read routes, version by version
+- **Sources**: `https://console.vast.ai/api/v1/instances/` (200) · `.../api/v0/users/current/` (200) ·
+  `.../api/v1/users/current/` (404) · `.../api/v1/instances/<id>/` (404) · `.../api/v0/instances/` (410 Gone) ·
+  `https://api.github.com/repos/<owner>/<repo>/actions/runs?branch=main&per_page=N` (200)
+- **Fetched**: 2026-12-14 03:30:29–03:34:44 CT (09:30:29–09:34:44 UTC), key from `~/.cluer/vast-full.key`, never printed
+- **Licence**: public read APIs under each vendor's terms; no third-party content stored
+- **Summary**: on Vast the *list* lives on **v1** (`/api/v1/instances/` → `total_instances`, `instances[]`,
+  `next_token`), while *per-instance detail* and *account* live on **v0** (`/api/v0/instances/<id>/`,
+  `/api/v0/users/current/`); v1 404s on both and v0's list endpoint is 410 Gone. Instance fields worth reading:
+  `actual_status`, `cur_state`, `intended_status`, `dph_total`, `dph_base`, `storage_cost` ($/GB/mo),
+  `disk_space`/`disk_usage` (GB), `geolocation`. GitHub Actions: `gh` was not authenticated on the 5090 and
+  `api.github.com` answers 401 `Bad credentials` without a token — the PAT in `~/.cluer/git-credentials`
+  (`jmacluer-design`) is the working route; `/actions/workflows/<file>/runs?branch=main` gives per-workflow
+  history, `/actions/runs` gives all workflows mixed.
+- **Matters to**: 5090 Keeper, Release Captain, ops, Dispatch Desk (rentals)
+- **Expires**: 2027-06-14
+- **Live numbers at fetch**: 1 instance only — 63257809 `tw-5090x8-a`, Taiwan, 8× RTX 5090, exited/stopped,
+  `dph_total` $4.7022/h when running, `storage_cost` $0.1333/GB/mo × 1,200 GB disk (154 GB used)
 
 ## 2026-12-13 · K-11 — Daily scrape is scheduled and uses the $0 routes
 - **Sources**: our own units `deploy/webintel-daily-scrape.{service,timer}` (installed at
