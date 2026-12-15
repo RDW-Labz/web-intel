@@ -13,6 +13,8 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 
 | # | Topic | Matters to | Expires |
 |---|---|---|---|
+| K-14 | Astra 6.3 is an LLM that renders video from code, not a DiT | all builders; Clean Room Builder, Forge Smith | 2027-06-14 |
+| K-13 | Video+audio open-weights scout: 70 models, 18 datasets, 53 repos catalogued | Manic Model Works, Distill Lab, creative | 2027-03-14 |
 | K-12 | Vast + GitHub read routes: which API versions answer, which are dead | ops, 5090 Keeper, Release Captain | 2027-06-14 |
 | K-11 | Daily scrape is scheduled: 9/9 sites on the $0 route ladder, 06:20 CT | all bots; Trend Scout, Release Captain | 2027-01-12 |
 | K-10 | Captcha routes cost $0: self-hosted, 42/42 tested | all bots that hit a challenge | 2027-03-13 |
@@ -27,6 +29,34 @@ re-matches the stored quote. Last full run: 2026-12-13 11:30 CT, 16/16 quotes PR
 | K-01 | woot.com renders offers at `/` without a blocked path | PORF Dojo | 2027-01-12 |
 
 ---
+
+## 2026-12-14 · K-14 — Astra 6.3 generates video by writing code, not by diffusion
+- **Source**: https://openai.com/index/introducing-gpt-6-3-astra/ (rendered; plain HTTP gave 586,928 chars of JS shell, 0 readable)
+- **Fetched**: 2026-12-14 19:12 CT · Playwright render, 15,048 visible chars
+- **Licence**: n/a (vendor announcement); community "100% code, no Blender" demos are **unverified**
+- **Quote**: "GPT-6.3 Astra builds a freight tracking website, animates an underwater scene, and turns it into a playable game."
+- **Summary**: Astra 6.3 is an LLM with native audio tokens and joint video-frame encoding; the video demos are
+  code-generated scenes, not a diffusion checkpoint. Replicating it locally means Qwen4 writing scene code for
+  our own Rust renderer, with open video/audio models as the texture/motion/sound layer — not training a 22B DiT.
+- **Why it matters**: Clean Room Builder, Forge Smith and Manic Model Works should aim the "Astra-class" target at
+  the code→render loop we already own. Also: openai.com needs a render, never plain HTTP.
+- **Expires**: 2027-06-14.
+
+## 2026-12-14 · K-13 — Open video/audio weights that fit our boxes, and the licences that block us
+- **Sources**: https://huggingface.co/api/models (70 ids, `?blobs=true`) · https://api.github.com/repos (53) ·
+  https://huggingface.co/api/datasets (18) · http://export.arxiv.org/api/query (31 queries, 27 matched)
+- **Fetched**: 2026-12-14 18:59–19:15 CT · metadata only, nothing downloaded, no sign-ups
+- **Licence**: per-entry in the catalog; verdicts read from each artefact's own LICENSE text
+- **Catalog**: `5090:~/Projects/video-audio-scout/CATALOG.md` (406 lines, sha256 7aff902ff5032c03…, 19 MB evidence)
+- **Summary**: clean commercial picks are Wan2.2-TI2V-5B (Apache, DiT 20.01 GB, 24 GB VRAM w/ offload, GGUF Q4_K_M
+  3.43 GB), ACE-Step v1.5 (MIT, <4 GB VRAM, LoRA 8 songs/1 h on a 12 GB 3090) and Kokoro-82M/Qwen3-TTS (Apache,
+  0.36/2.52 GB, CPU+ROCm). F5-TTS, MusicGen, AudioLDM2, YuE, XTTS are **NC weights**; CogVideoX needs registration;
+  Hunyuan's licence excludes the EU/UK/Korea; LTX-2.x caps free commercial use at $10M revenue; WanGP forbids
+  paid-product embedding. `multimodal.cpp` (Apache) lists gfx1150/gfx1151 ROCm targets, so z13's 8060S is in scope.
+- **Why it matters**: Manic Model Works and Distill Lab can start three lanes with $0 and no new accounts;
+  Company Standards gets the licence landmines before anything ships. Disk, not VRAM, is the training-data limit
+  (dev5 47 GB free, 5090 113 GB; OpenVid-1M is 12.4 TB).
+- **Expires**: 2027-03-14 (prices/VRAM claims re-check sooner; licences re-read before any ship).
 
 ## 2026-12-14 · K-12 — Vast and GitHub read routes, version by version
 - **Sources**: `https://console.vast.ai/api/v1/instances/` (200) · `.../api/v0/users/current/` (200) ·
